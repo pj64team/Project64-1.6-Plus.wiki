@@ -36,7 +36,7 @@ Or you can continue using the intergrated Game Information via the File/Game Inf
 - [**Game Guide / Walkthrough**](https://gamefaqs.gamespot.com/n64/914163-007-the-world-is-not-enough/faqs/37816)
 - **Video Playthrough** by [**LongplayArchive**](https://www.youtube.com/channel/UCM8XzXipyTsylZ_WsGKmdKQ)
 
-  - [![YouTube Playthrough](https://img.youtube.com/vi/2wcZ_gWbj-E/0.jpg)](https://www.youtube.com/watch?v=2wcZ_gWbj-E)
+[![YouTube Playthrough](https://img.youtube.com/vi/2wcZ_gWbj-E/0.jpg)](https://www.youtube.com/watch?v=2wcZ_gWbj-E)
 
 ---------------------------------------------------------------------------------------------------------------------------
 
@@ -44,21 +44,23 @@ Or you can continue using the intergrated Game Information via the File/Game Inf
 
 ![](https://www.project64-legacy.com/data/uploads/RDX/TWINE_%28Prototype_2020_Release%29.png)
 
-Developer:  [](https://en.wikipedia.org/wiki/Eurocom "Eurocom")  [Eurocom](https://en.wikipedia.org/wiki/Eurocom "Eurocom")
+**Developer**:  [](https://en.wikipedia.org/wiki/Eurocom "Eurocom")  [Eurocom](https://en.wikipedia.org/wiki/Eurocom "Eurocom")
 
-Publisher:  [Electronic Arts](https://en.wikipedia.org/wiki/Electronic_Arts)
+**Publisher**:  [Electronic Arts](https://en.wikipedia.org/wiki/Electronic_Arts)
+
+*Release Date**:
 
 NTSC (USA) Scene Release Date:  September 22, 2020  (Prototype 2020 - Togemet2) 
 
-Genre:  Action/First-Person Shooter
+*Genre*:  Action/First-Person Shooter
 
-Players:  1 - 4
+*Players*:  1 - 4
 
-Force Feedback:  Yes 
+*Force Feedback*:  Yes 
 
 **Game Description:**
 
-_**The World Is Not Enough**_ **_(U) (Prototype 2020)_** is a first-person shooter video game developed by [Eurocom](https://en.wikipedia.org/wiki/Eurocom "Eurocom") for the Nintendo 64 and based on the 1999 _James Bond_ film of the same name. It was published by [Electronic Arts](https://en.wikipedia.org/wiki/Electronic_Arts "Electronic Arts") and Scene Released on September 22, 2020 by  Togemet2. It is however a  pretty early development build and appears to be quite unfinished and has many differences and bugs. It is as you will see in thge Showcase Video below, nothing like the end product: [007: The World Is Not Enough](https://github.com/pj64team/Project64-1.6-Plus/wiki/Online%E2%80%90RDX-%E2%80%90-007:-The-World-Is-Not-Enough) released in 2000.
+**The World Is Not Enough**_ **_(U) (Prototype 2020)_** is a first-person shooter video game developed by [Eurocom](https://en.wikipedia.org/wiki/Eurocom "Eurocom") for the Nintendo 64 and based on the 1999 _James Bond_ film of the same name. It was published by [Electronic Arts](https://en.wikipedia.org/wiki/Electronic_Arts "Electronic Arts") and Scene Released on September 22, 2020 by  Togemet2. It is however a  pretty early development build and appears to be quite unfinished and has many differences and bugs. It is as you will see in thge Showcase Video below, nothing like the end product: [007: The World Is Not Enough](https://github.com/pj64team/Project64-1.6-Plus/wiki/Online%E2%80%90RDX-%E2%80%90-007:-The-World-Is-Not-Enough) released in 2000.
 
 **Full Video Showcase Playthrough:**
 
@@ -78,17 +80,19 @@ Developer:  [Nintendo EAD](https://en.wikipedia.org/wiki/Nintendo_Entertainment
 
 Publisher:  [Nintendo](https://en.wikipedia.org/wiki/Nintendo "Nintendo")
 
+*Release Dates*:
+
 NTSC (JP) Release Date:  February 28th, 1998
 
 NTSC (USA) Release Date:  April 1st, 1998
 
- PAL (Europe) Release Date:  October 9th, 1998
+PAL (Europe) Release Date:  October 9th, 1998
 
-Genre:  Sports/Snowboarding
+*Genre*:  Sports/Snowboarding
 
-Players:  1 - 2
+*Players*:  1 - 2
 
-Force Feedback:  Yes 
+*Force Feedback*:  Yes 
 
 **Game Description:**
 
@@ -96,6 +100,6 @@ _**1080° Snowboarding**_ is a snowboard racing game developed by [Nintendo EAD]
 
 [**Game Guide / Walkthrough**](https://gamefaqs.gamespot.com/n64/196500-1080-teneighty-snowboarding/faqs/13645)
 
-  - [![YouTube Playthrough](https://img.youtube.com/vi/qdi0XKVOUlE/0.jpg)](https://www.youtube.com/watch?v=qdi0XKVOUlE)
+[![YouTube Playthrough](https://img.youtube.com/vi/qdi0XKVOUlE/0.jpg)](https://www.youtube.com/watch?v=qdi0XKVOUlE)
 
 
