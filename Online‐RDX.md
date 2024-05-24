@@ -69,3 +69,37 @@ _**The World Is Not Enough**_ **_(U) (Prototype 2020)_** is a first-person shoot
 [![Video Playthrough](https://www.project64-legacy.com/data/uploads/RDX/TWINE_%28Prototype_2020_Release%29.png)](https://www.project64-legacy.com/data/uploads/Video/TWINE\_(Prototype\_2020\_Release).mp4)
 
 Special thanks to [Graslu00](https://www.youtube.com/channel/UCGInMxYIVrl23nLjDAIMknw)  for this amazing Video Showcase
+
+---------------------------------------------------------------------------------------------------------------------------------
+
+# 1080° Snowboarding
+
+![](https://upload.wikimedia.org/wikipedia/en/0/04/1080snowboardingbox.jpg)
+
+---------------------------------------------------------------------------
+
+Developer:  [Nintendo EAD](https://en.wikipedia.org/wiki/Nintendo_Entertainment_Analysis_&_Development)
+
+Publisher:  [Nintendo](https://en.wikipedia.org/wiki/Nintendo "Nintendo")
+
+NTSC (JP) Release Date:  February 28th, 1998
+
+NTSC (USA) Release Date:  April 1st, 1998
+
+ PAL (Europe) Release Date:  October 9th, 1998
+
+Genre:  Sports/Snowboarding
+
+Players:  1 - 2
+
+Force Feedback:  Yes 
+
+**Game Description:**
+
+_**1080° Snowboarding**_ is a snowboard racing game developed by [Nintendo EAD](https://en.wikipedia.org/wiki/Nintendo_Entertainment_Analysis_&_Development "Nintendo Entertainment Analysis & Development") and published by [Nintendo](https://en.wikipedia.org/wiki/Nintendo "Nintendo"). It was released on the Nintendo 64 in 1998.  In the game, the player controls one of five snowboarders from a third-person perspective, using a combination of buttons to jump and perform tricks over eight levels.
+
+[**Game Guide / Walkthrough**](https://gamefaqs.gamespot.com/n64/196500-1080-teneighty-snowboarding/faqs/13645)
+
+  - [![YouTube Playthrough](https://img.youtube.com/vi/qdi0XKVOUlE/0.jpg)](https://www.youtube.com/watch?v=qdi0XKVOUlE)
+
+
