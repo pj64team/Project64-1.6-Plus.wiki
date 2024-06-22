@@ -1,0 +1,148 @@
+### Project64 1.6 Plus User Guide
+
+![](https://www.project64-legacy.com/data/uploads/PJ64Plus_Clear.png)
+
+
+### Preparing your system for Project64 1.6 Plus
+
+To prepare your system for Project64 1.6 Plus Ideally do this before you start using Project64, if you haven't, please read this page now anyway.
+
+Make sure you have a clean and stable system, which means: 
+
+
+- Have all the latest drivers installed for all your hardware, especially video hardware.
+- Have as few applications running as possible the emulator needs a lot of resources, the more you free the better it will perform.
+- Defragment your hard drive - this could speed ROM loading and improve swap file performance.
+- Temporarily disable any virus checkers or scheduled tasks - if these start while you're playing performance could suffer badly.
+
+
+If you know your PC is not stable generally (maybe it locks up occasionally while playing PC games, or applications quit or crash for no apparent reason), stop right here and get it fixed! The emulator pushes system components hard and although it will not cause any damage, any existing stability problems that your PC may have are likely to show up when you start using the emulator.
+
+
+### What is included in the package release
+
+In simple terms, you get:
+
+- The application (Project64 1.6 Plus.exe)
+- the settings files in Config Folder:
+  - Jabo.ini (Jabo video plugins specific settings)
+  - Jabo's Direct3D8 1.7.0.47a Hide Advance Settings.reg (This puts the plugin in Basic Mode)
+  - Jabo's Direct3D8 1.7.0.47a Unhide Advance Settings.reg (This puts the plugin in Advance Mode)
+  - Project64.cdb (Cheat Database)
+  - Project64.rdi (Rom Database Information)
+  - Project64.rds (Rom Database Settings)
+- The plugin in Plugin folder
+  - AziAudio Legacy.dll (Default Audio plugin)
+  - Icepir8sLegacyLLE.dll (Default Video plugin)
+  - Icepir8sLegacyRSP.dll (Default RSP plugin)
+  - Jabo DInput.dll (Jabo's Direct Input plugin)
+  - Jabo Direct3D6.dll (Jabo's Direct3D6 Video plugin)
+  - Jabo Direct3D8.dll (Jabo's Direct3D8 Video plugin)
+  - Jabo Dsound.dll (Jabo's Direct Sound Audio plugin)
+  - Jabo's Direct3D8 1.7.0.47a.dll (Jabo's 1.7 D3D8 Video plugin created for Project64 1.7 with Texture Pack Support)
+  - No audio.dll (A dummy audio plugin for use if you wish to use without any audio)
+  - NRage Legacy Input.dll (NRage's Input plugin that supports both Direct and XInput)
+  - RSP.dll (Jabo & Zilmar's Reality Signal Processor)
+- ReadMe text file
+
+You do not get any games included! Please oo not ask us for games! 
+
+### Standard Installation
+
+Since you are reading this, you've probably done this already, but it will included here for the sake of completeness.
+
+Project64 1.6 Plus is provided as a zip file. This is very simple, as there is no installation to do.
+
+- Place the zip file where you intend to keep it.
+- Right click on the zip file and select extract here
+- Open the newly created folder
+- Run Project64 1.6 Plus.exe to start the first setup for use.
+
+All the necessary files to get you started and playing N64 games are included apart from the games themselves.
+
+
+### Installing games (ROMs)
+
+N. B. There are no games supplied with Project64! It is your responsibility to acquire games.
+The Project64 team cannot help you find commercial games, for legal reasons. Requests for ROMs are not welcome in official Project64 areas of the Internet.
+
+To use a game in Project64, the ROM file of that game simply needs to be available locally on your system. This could be your hard drive (recommended) or a CD-ROM or other removable media (since removable media is generally slower, loading times will increase but performance of the emulation itself will not be affected). It is not recommended to try to load games across a network, because apart from the increased time taken, there are possibilities of corruption, although this has been found to work.
+
+To view a ROM or collection of ROMs in the Project64 ROM browser, simply tell Project64 where your ROMs are by selecting the folder via the File menu or by right clicking in the Browser.
+
+Points:
+- Make sure that your ROMs are either uncompressed or are compressed in standard Zip file format. No other file compression format is supported.
+- The ROM file must have a standard N64 ROM file extension, such as .z64, .v64, .rom or in the case of a compressed ROM, one of these extensions inside a .zip file.
+- The byte order of your ROMs is not important, Project64 can read all standard byte orders. Byte order makes no difference to emulation performance.
+- If you are using zipped ROMs, there must be only one ROM per zip file, so compress your files individually (there are tools available to do this).
+- ROMs in subfolders, are on by default and you can include all games in a folder and sub-folders. Project64 will search through all the subfolders and list all the ROMs together for you.
+- You cannot add ROMs in seperate trees. For example, if you have some ROMS on one hard drive and some more on another drive, you will have to pick one or move them together.
+- There is no practical limit AFAIK to the number of ROMs you can have in your folder(s), except for the amount of storage space you have.
+- Having zipped ROMs does not effect the speed a game runs at, only the loading time (which may actually be faster, depending on your system).
+
+### Backing Up Project64 1.6 Plus
+
+If you want to backup your Project64 installation (before formatting your hard drive for example) or move your Project64 installation to another computer etc., you need to know where all your personal settings are stored.
+
+The Windows Registry is used for most application settings and plugin settings. You could save this data if you wanted to (although its probably easier and quicker just to set up the application and plugins again) by exporting the relevant registry keys (function of Windows built in Registry Editor).
+
+- [-HKEY_CURRENT_USER\Software\JaboSoft\Project64 DLL]
+- [-HKEY_CURRENT_USER\Software\N64 Emulation]
+
+Changes to ROM Settings are saved in the ROM Database (Project64.rdb) This applies to you if you have added any ROMs to the file or changed any entries for existing ROMs.
+
+Any cheat codes you added are saved the Cheat Code file (Project64.cht), so back that up aswell if you want to keep them.
+
+Your input configuration profiles can be saved to a file by using Save as with NRage or Save with Jabo.
+
+Don't forget to also backup:
+
+- Any 3rd party plugins in your plugins folder.
+- Any save files in your Saves folder,
+- Any ROM files you may have put in your Project64 folder. 
+
+
+### Uninstalling or Reinstalling Project64 1.6 Plus
+
+As mentioned during installation, Project64 does not have an install program. But it does have the ability to uninstall application settings via the Main Window Help/Uninstall Application Settings (This will removed all Project64 settings from the registry and delete the Project64.cache file) & Help/Uninstall Jabo Plugin Settings (This will removed all Jabo settings from the registry).
+
+The following instructions will completely remove all traces of Project64 from your system, in case you ever wish to do this (although they shouldn't do any harm if not removed).
+
+You may wish to read backing up before you begin. 
+
+Project64 does not scatter files around your system. The only files it creates are those in its own folder, and the folders you define - there are no files added to your system folders or ROM folders, for example.
+
+
+You will find the following access point in the Main Application Window Help Tab
+
+- Help/Uninstall Application Settings
+  - You will then be prompted to uninstall and close the application. Once it has closed, it is safe to re-open the application as a fresh install.
+
+- Help/Uninstal Jabo Plugin Settings
+  - You will then be prompted to uninstall and close the message dialog. No need to restart, all Jabo registry settings have been deleted.
+
+Note that these files do NOT delete your Project64 folder on your hard drive, ONLY the Project64 registry entries. You can delete your Project64 folder with your delete key.
+
+The Uninstall process has been tested and should pose no risk to your system but backing up your Windows registry is general good practice. We, the Project64 team are not responsible for any harm that results from your use or incorrect use of these files.
+
+Instructions to completely uninstall Project64:
+
+- Backup anything you want saved
+- When Project64 is open, use the Help Tab options as shown above.
+- You will be prompted to uninstall the settings of choice from the registry.
+- You must answer "Yes"
+- You will be told "Information and prompted to finish the procedure.
+- Remove any 3rd party plugins you installed as per their instructions
+- Remove any shortcuts you have to Project64 (Start menu etc.)
+- Delete your root Project64 folder (e.g. C:\Project64 1.6 Plus) and you're done. 
+
+You may need to restart your system for the file associations to clear (if you were using Shell Integration)
+
+A re-installation of Project64 is just as easy to install, except that you carry out by launching Project64 1.6 Plus.exe and going through the set-up process again.
+
+
+
+
+### Configuration
+
+Coming soon.
