@@ -110,7 +110,7 @@ The following instructions will completely remove all traces of Project64 from y
 
 You may wish to read backing up before you begin. 
 
-Project64 does not scatter files around your system. The only files it creates are those in its own folder, and the folders you define - there are no files added to your system folders or ROM folders, for example.
+Project64 does not scatter files around your system. The only files it creates are those in its own folder, and the folders you define - there are no files added to your system folders or ROM folders, for example.[
 
 
 You will find the following access point in the Main Application Window Help Tab
@@ -173,7 +173,7 @@ Each plugin type has an "About" button next to the menu. When pressed, this open
 
 Points:
 
-1. The video plugin interfaces with Project64's RSP. You must have the [RSP configuration](rsp-configuration) correct for the type of video plugin (HLE or LLE) you wish to use. Even if you are using an HLE video plugin, the RSP can still be pre-processing some graphics, for example the 2D backdrops in Zelda, this is the default situation. At the time of writing, all N64 emulators are using HLE video, there is no true LLE available.
+1. The video plugin interfaces with Project64's RSP. You must have the RSP configuration correct for the type of video plugin (HLE or LLE) you wish to use. Even if you are using an HLE video plugin, the RSP can still be pre-processing some graphics, for example the 2D backdrops in Zelda, this is the default situation. At the time of writing, all N64 emulators are using HLE video, there is no true LLE available.
 
 Choose a non-default video plugin if:
 
@@ -185,9 +185,9 @@ Choose a non-default video plugin if:
 
 Points
 
-1. The audio plugin interfaces with Project64's RSP. You must have the [RSP configuration](rsp-configuration) correct for the type of audio plugin (HLE or 'LLE') you wish to use.
+1. The audio plugin interfaces with Project64's RSP. You must have the RSP configuration correct for the type of audio plugin (HLE or 'LLE') you wish to use.
 
-Open the [configuration dialogue of the current audio plugin](https://www.project64-legacy.com/manual/config_audio.html) from the Options menu.
+Open the configuration dialogue of the current audio plugin from the Options menu.
 
 Choose the No audio plugin if:
 
@@ -209,7 +209,7 @@ Points
 1. The input plugin interfaces with the core of the emulator (it is independent of other plugins)
 2. The input plugin is responsible for handling input (obviously), but also optionally MemPak (depending on plugin capability and configuration) and any other type of N64 controller accessory such as the Transfer Pak or Voice Pak.
 
-Open the [configuration dialogue of the current input plugin ](config-input)from the Options menu.
+Open the configuration dialogue of the current input plugin ](config-input)from the Options menu.
 
 Choose a non-default input plugin if:
 
@@ -230,7 +230,7 @@ Points:
 2. There are 2 RSP plugins provided with Project64 Legacy, which contains two cores.
 3. The RSP plugin interfaces with the core, and the audio and video plugins (a three stage system).
 
-Open the [configuration dialogue of the current RSP plugin](config-rsp) from the Options menu in the Project64 GUI.plugin configuration dialogue from the Options menu in the Project64 GUI.
+Open the configuration dialogue of the current RSP plugin from the Options menu in the Project64 GUI.plugin configuration dialogue from the Options menu in the Project64 GUI.
 
 Saving your plugin selection
 
