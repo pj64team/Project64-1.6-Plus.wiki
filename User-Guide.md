@@ -160,10 +160,10 @@ You will have to read up about the other plugins, try them, ask knowledgable peo
 There are three types of plugin that can be selected in Project64. One plugin of each type can be selected at a time via the Project64 Settings dialog. (It is not possible to assign specific plugins to specific games).
 
 
-1. [Video plugin](https://www.project64-legacy.com/manual/app_plugins.html#Video_Plugin_Selection) (also called Graphics Plugin)
-2. [Audio plugin](https://www.project64-legacy.com/manual/app_plugins.html#Audio_Plugin_Selection) (also called Sound Plugin)
-3. [Input plugin](https://www.project64-legacy.com/manual/app_plugins.html#Input_plugin_selection) (also called Controller Plugin)
-4. [RSP plugin](https://www.project64-legacy.com/manual/app_plugins.html#RSP_plugin_selection) (also called Reality Signal Processor Plugin)
+1. [Video plugin](https://github.com/pj64team/Project64-1.6-Plus/wiki/User-Guide#video-plugin-selection) (also called Graphics Plugin)
+2. [Audio plugin](https://github.com/pj64team/Project64-1.6-Plus/wiki/User-Guide#audio-plugin_selection) (also called Sound Plugin)
+3. [Input plugin](https://github.com/pj64team/Project64-1.6-Plus/wiki/User-Guide#input-plugin-selection) (also called Controller Plugin)
+4. [RSP plugin](https://github.com/pj64team/Project64-1.6-Plus/wiki/User-Guide#rsp-plugin-selection) (also called Reality Signal Processor Plugin)
 
 After reading those sections, if none of the reasons to change plugins apply to you, stick with the defaults! If you are not sure, try the default plugins first and see how you go. There are time tested reasons for this advice.
 
