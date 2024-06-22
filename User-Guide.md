@@ -155,7 +155,7 @@ It is impossible for me to state here exactly which plugins you should be using,
 * Your system specification
 * Your personal preferences
 
-You will have to read up about the other plugins, try them, ask knowledgable people on the internet for advice, and ultimately decide for yourself which plugins you should be using.
+You will have to read up about the other plugins, try them, ask knowledgeable people on the internet for advice, and ultimately decide for yourself which plugins you should be using.
 
 There are three types of plugin that can be selected in Project64. One plugin of each type can be selected at a time via the Project64 Settings dialog. (It is not possible to assign specific plugins to specific games).
 
@@ -173,7 +173,7 @@ Each plugin type has an "About" button next to the menu. When pressed, this open
 
 Points:
 
-1. The video plugin interfaces with Project64's RSP. You must have the [RSP configuration](https://www.project64-legacy.com/manual/config_rsp.html) correct for the type of video plugin (HLE or LLE) you wish to use. Even if you are using an HLE video plugin, the RSP can still be pre-processing some graphics, for example the 2D backdrops in Zelda, this is the default situation. At the time of writing, all N64 emulators are using HLE video, there is no true LLE available.
+1. The video plugin interfaces with Project64's RSP. You must have the [RSP configuration](rsp-configuration) correct for the type of video plugin (HLE or LLE) you wish to use. Even if you are using an HLE video plugin, the RSP can still be pre-processing some graphics, for example the 2D backdrops in Zelda, this is the default situation. At the time of writing, all N64 emulators are using HLE video, there is no true LLE available.
 
 Choose a non-default video plugin if:
 
@@ -185,7 +185,7 @@ Choose a non-default video plugin if:
 
 Points
 
-1. The audio plugin interfaces with Project64's RSP. You must have the [RSP configuration](https://www.project64-legacy.com/manual/config_rsp.html) correct for the type of audio plugin (HLE or 'LLE') you wish to use.
+1. The audio plugin interfaces with Project64's RSP. You must have the [RSP configuration](rsp-configuration) correct for the type of audio plugin (HLE or 'LLE') you wish to use.
 
 Open the [configuration dialogue of the current audio plugin](https://www.project64-legacy.com/manual/config_audio.html) from the Options menu.
 
@@ -198,7 +198,7 @@ Choose the No audio plugin if:
 * you want any filtering and advanced processing options
 * you want any controls that are not offered e.g. balance or reverse stereo
 
-Assuming all those capabilties are available in another plugin.
+Assuming all those capabilities are available in another plugin.
 
  Note that some games will not work with a dummy sound plugin selected, for technical reasons. For compatibility it is better to simply turn the volume all the way down.
 
@@ -206,10 +206,10 @@ Assuming all those capabilties are available in another plugin.
 
 Points
 
-1. The input plugin interfaces with the core of the emulator (it is independant of other plugins)
+1. The input plugin interfaces with the core of the emulator (it is independent of other plugins)
 2. The input plugin is responsible for handling input (obviously), but also optionally MemPak (depending on plugin capability and configuration) and any other type of N64 controller accessory such as the Transfer Pak or Voice Pak.
 
-Open the [configuration dialogue of the current input plugin ](https://www.project64-legacy.com/manual/config_input.html)from the Options menu.
+Open the [configuration dialogue of the current input plugin ](config-input)from the Options menu.
 
 Choose a non-default input plugin if:
 
@@ -230,8 +230,8 @@ Points:
 2. There are 2 RSP plugins provided with Project64 Legacy, which contains two cores.
 3. The RSP plugin interfaces with the core, and the audio and video plugins (a three stage system).
 
-Open the [configuration dialogue of the curren RSP plugin](https://www.project64-legacy.com/manual/config_rsp.html) from the Options menu in the Project64 GUI.plugin configuration dialogue from the Options menu in the Project64 GUI.
+Open the [configuration dialogue of the current RSP plugin](config-rsp) from the Options menu in the Project64 GUI.plugin configuration dialogue from the Options menu in the Project64 GUI.
 
 Saving your plugin selection
 
-After making your plugin selection, press OK. If a ROM is currently running, you will be prompted to reset the ROM, because plugins cannot be changed during execution. If you don't want to lose your game position, answer No, save your game, and go back to the configuration. Otherwise, answer Yes. Project64 will immediately attempt to initalise all the plugins, if this is successful the game will boot with the new plugin selection. Your plugin selection is permanently saved by Project64 until you go back to the configuration and change it. If any plugin fails to initialise, you will recieve an error message to this effect - consult the plugin documentation for help with 3rd party plugins.
+After making your plugin selection, press OK. If a ROM is currently running, you will be prompted to reset the ROM, because plugins cannot be changed during execution. If you don't want to lose your game position, answer No, save your game, and go back to the configuration. Otherwise, answer Yes. Project64 will immediately attempt to initialise all the plugins, if this is successful the game will boot with the new plugin selection. Your plugin selection is permanently saved by Project64 until you go back to the configuration and change it. If any plugin fails to initialise, you will receive an error message to this effect - consult the plugin documentation for help with 3rd party plugins.
