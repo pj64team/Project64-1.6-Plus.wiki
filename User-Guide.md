@@ -31,7 +31,7 @@ In simple terms, you get:
   - Project64.cdb (Cheat Database)
   - Project64.rdi (Rom Database Information)
   - Project64.rds (Rom Database Settings)
-- The plugin in Plugin folder
+- The plugins in Plugin folder
   - AziAudio Legacy.dll (Default Audio plugin)
   - Icepir8sLegacyLLE.dll (Default Video plugin)
   - Icepir8sLegacyRSP.dll (Default RSP plugin)
