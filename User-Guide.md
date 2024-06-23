@@ -341,9 +341,9 @@ Options > Settings > ROM Notes
 
 Controls available:
 
-1. ["Rom Status"](https://github.com/pj64team/Project64-1.6-Plus/wiki/User-Guide#rom-status) (menu)
-2. ["Core Note"](https://github.com/pj64team/Project64-1.6-Plus/wiki/User-Guide#core-note) (text box)
-3. ["Plugin Note"](https://github.com/pj64team/Project64-1.6-Plus/wiki/User-Guide#plugin-note) (text box)	
+1. [Rom Status](https://github.com/pj64team/Project64-1.6-Plus/wiki/User-Guide#rom-status) (menu)
+2. [Core Note](https://github.com/pj64team/Project64-1.6-Plus/wiki/User-Guide#core-note) (text box)
+3. [Plugin Note](https://github.com/pj64team/Project64-1.6-Plus/wiki/User-Guide#plugin-note) (text box)	
 
 Points
 
