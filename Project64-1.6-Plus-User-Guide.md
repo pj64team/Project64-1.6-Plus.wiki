@@ -649,9 +649,9 @@ This is a framebuffer control. Some games use the screen itself as a texture wit
 
 All settings on this tab are saved in the RDB and are specific to each ROM. The controls on this tab are only available when a ROM is loaded, and will only affect the currently loaded ROM. Unlike core ROM Settings, all changes take effect instantly. The emulator should be supplied with the correct settings for each ROM - do not make any changes here unless you understand what you are doing. If you mess up the settings, you must reinstall Project64 (or at least, revert to the original (or better yet, the latest official) RDB - there is no "return to defaults" button, so remember what you changed!
 
-[Emulated Width](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#emulated-width) (text box)
-[Emulated Height](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#emulated-height) (text box)
-[Direct3D Clear Mode](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#direct3d-clear-mode) (menu)
+1. [Emulated Width](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#emulated-width) (text box)
+2. [Emulated Height](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#emulated-height) (text box)
+3. [Direct3D Clear Mode](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#direct3d-clear-mode) (menu)
 
 Note that there is one further setting that you should be aware of that cannot be controlled from this tab, because it works not on a per-ROM basis but on a per-calculated-uCode-CRC basis: this is detection of the RSP code simulation, or uCode detect for short , i'll cover it [here](ttps://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#ucode) this page.
 
