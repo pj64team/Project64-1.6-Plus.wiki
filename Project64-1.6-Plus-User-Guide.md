@@ -972,10 +972,10 @@ The first thing to understand is what to expect. Games marked Compatible should 
 
 Before you ask for help, please take yourself through the following questions:
 
-1: Are you running the game at the correct speed*? If the answer to this question is no, and you are below the correct speed, you have a [performance problem](https://www.project64-legacy.com/manual/using_pj64_troubleshooting_stability.html#o4), not an audio problem. If the answer to this question is no, and you are above the correct speed, you have almost certainly turned off the speed limiter (system menu, shortcut: F4) and must turn it back on in order to get good audio.
+1: Are you running the game at the correct speed*? If the answer to this question is no, and you are below the correct speed, you have a performance problem, not an audio problem. If the answer to this question is no, and you are above the correct speed, you have almost certainly turned off the speed limiter (system menu, shortcut: F4) and must turn it back on in order to get good audio.
 2. Are there known game specific audio issues? Check the ROM browser and read the notes provided.
-3. Are you using the audio plugin or the RSP for audio emulation? Read [RSP configuration](https://www.project64-legacy.com/manual/config_jabo_rsp.html) if you don't understand the distinction. We recommend RSP low-level emulation.
-4. Are you using [Sync game to audio](https://www.project64-legacy.com/manual/config_jabo_direct_sound.html#o3)? This option may be exactly what you need or it may be a disaster, please read the information there carefully.
+3. Are you using the audio plugin or the RSP for audio emulation? Read RSP configuration if you don't understand the distinction. We recommend RSP low-level emulation.
+4. Are you using Sync game to audio? This option may be exactly what you need or it may be a disaster, please read the information there carefully.
 5. Has another application taken control of your sound card? Some cards can only play one stream at once, or another app may be interfering.
 
 NTSC games should be running at 60VI/s, PAL games at 50VI/s. If they are not running at exactly this speed or within a few VI/s of it (e.g. 57-61 is a reasonable range for an NTSC game) then there is no way you can get good audio (this is just a basic truth, not a flaw in the emulator).
