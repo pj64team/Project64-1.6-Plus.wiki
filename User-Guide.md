@@ -1,9 +1,9 @@
-### Project64 1.6 Plus User Guide
+# Project64 1.6 Plus User Guide
 
 ![](https://www.project64-legacy.com/data/uploads/PJ64Plus_Clear.png)
 
 
-### Preparing your system for Project64 1.6 Plus
+## Preparing your system for Project64 1.6 Plus
 
 To prepare your system for Project64 1.6 Plus Ideally do this before you start using Project64, if you haven't, please read this page now anyway.
 
