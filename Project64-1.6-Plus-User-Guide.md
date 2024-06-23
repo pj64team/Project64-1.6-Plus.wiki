@@ -405,7 +405,7 @@ To change languages at a later date, use the Language menu under the File menu i
 
 ![](https://www.project64-legacy.com/data/uploads/user_guide/config_settings02.png)  ![](https://www.project64-legacy.com/data/uploads/user_guide/plugins_small3.png)
 
-Options > Settings > Plugins > Video (graphics) plugins:
+Options > Configure Graphics Plugin:
 
 ![](https://www.project64-legacy.com/data/uploads/user_guide/jabo_d3d8_Plus_small3.png)  ![](https://www.project64-legacy.com/data/uploads/user_guide/Icepir8sLegacyLLE_small3.png)
 
@@ -901,9 +901,9 @@ Settings from the plugin are saved globally, in the Icepir8LLE-config.ini file.
 
 ![](https://www.project64-legacy.com/data/uploads/user_guide/config_settings02.png)  ![](https://www.project64-legacy.com/data/uploads/user_guide/config_audio2.png)
 
-Options > Settings > Plugins > Video (graphics) plugins:
+Options > Configure Audio Plugin
 
-![](https://www.project64-legacy.com/data/uploads/user_guide/Jabo_Dsound.png)  ![](https://www.project64-legacy.com/data/uploads/user_guide/azi_audio_small.png)
+![](https://www.project64-legacy.com/data/uploads/user_guide/Jabo_Dsound.png)  ![](https://www.project64-legacy.com/data/uploads/user_guide/azi_audo1_small.png)
 
 Here you can select between Jabo or Azïmer Audio Plugins. (No sound is for no audio at all)
 
@@ -916,10 +916,9 @@ Options > Configure Audio Plugin
 
 This page covers configuration of Jabo's DirectSound v1.6 Plus
 
-    [Volume](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#volume)
-    [Audio Logging](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#audio-logging)
-    [Sync game to Audio](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#sync-game-to-auddio)
-
+1. [Volume](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#volume)
+2. [Audio Logging](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#audio-logging)
+3. [Sync game to Audio](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#sync-game-to-auddio)
 
 Points
 
