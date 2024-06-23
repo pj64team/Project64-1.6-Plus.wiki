@@ -773,7 +773,7 @@ There are three settings to choose from:
 
 * Fast, most glitches
 * Moderate, some glitches (default)
-* Slow, most glitches.
+* Slow, few glitches.
 
 Compatibility lets you select to trade compatibility for speed of rendering. If your system can handle the more compatible setting, use it. You can see the effect of this setting in the Intro for Mario Tennis when the trophy is shown. When less compatible mode is selected the highlights on the trophy are not correct.
 
@@ -896,3 +896,18 @@ VSync (Vertical Synchronisation), Is the process of timing a graphics card sends
 When Enable VSync is checked, rendering speed can be impacted. If a frame finishes just after VSync occurs the plugin has to wait for the next VSync to display the frame. This adds time to render frames. Some roms this is very noticeable effect.
 
 Settings from the plugin are saved globally, in the Icepir8LLE-config.ini file.
+
+# Audio (Sound) Plugins
+
+![](https://www.project64-legacy.com/data/uploads/user_guide/config_settings02.png)  ![](https://www.project64-legacy.com/data/uploads/user_guide/plugins_small3.png)
+
+Options > Settings > Plugins > Video (graphics) plugins:
+
+![](https://www.project64-legacy.com/data/uploads/user_guide/Jabo_Dsound.png)  ![](https://www.project64-legacy.com/data/uploads/user_guide/azi1_small.png)
+
+Here you can select between Jabo or Azïmer Audio Plugins. (No sound is for no audio at all)
+
+
+
+
+
