@@ -1092,7 +1092,7 @@ The number of buffers available to buffer the audio.
 Emulate Audio Interface will always be enabled and will only be skipped when the emulator does it's own audio emulation.
  
 
-## Playback Tweaks: 
+## Playback Tweaks 
 
 ### Frequency
 
