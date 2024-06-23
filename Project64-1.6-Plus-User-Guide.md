@@ -411,7 +411,7 @@ Options > Settings > Plugins > Video (graphics) plugins:
 
 Here you can select between Jabo or icepir8 Video  Plugins.
 
-# Configuration: Jabo's Direct3D8 Grapichs plugin
+# Jabo's Direct3D8 Grapichs plugin
 
 
 ![](https://www.project64-legacy.com/data/uploads/user_guide/config_gfx2.png)  ![](https://www.project64-legacy.com/data/uploads/user_guide/jabo_d3d8_Plus_small3.png)
@@ -582,3 +582,4 @@ Before you ask for help, please take yourself through the following questions:
 
 Remember graphics problems are not necessarily the fault of the video plugin, they could also, though it less usual, be caused by faults in the core or RSP of the emulator you are using. If you are using Jabo's plugin with the core of another emulator, try with the complete Project64 package first.
 
+## Jabo D3D8 Video Configuration - Advanced tab
