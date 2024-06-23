@@ -336,3 +336,31 @@ The following customisations can be made from within the browser itself:
 
 This tab is only available when [Hide Advanced Settings](https://github.com/pj64team/Project64-1.6-Plus/wiki/User-Guide#hide-advanced-settings) is unchecked!
 
+![](https://www.project64-legacy.com/data/uploads/user_guide/config_settings02.png)  ![](https://www.project64-legacy.com/data/uploads/user_guide/shell_integration_small3.png)
+
+Options > Settings > Shell Integration
+
+Associating your ROM files with Project64 1.6 Plus
+
+In Windows 10 and higher, Make sure you right click on Project64 1.6 Plus.exe and start as Administrator. You will now be able to use the function as intended.
+
+1. Go Options menu > choose Settings > Shell Integration tab.
+2. Check each box that has a file extension your would like associated with Project64.
+    Press OK.
+3. All your file icons may flash a few times - this is normal.
+4. In Windows, you will see your ROM icons change to the Project64 1.6 Plus icon.
+5. You can now start a game by double clicking a ROM in Windows.
+
+Removing ROM file associations from Project64 1.6 Plus
+
+1. Go Options menu > choose Settings > Shell Integration tab.
+2. Uncheck each box that has a file extension you don't want associated with Project64.
+    Press OK.
+3. All your file icons may flash a few times - this is normal.
+4. In Windows, you will see your ROM files lose their Project64 Legacy icon.
+5. You cannot now start a game by double clicking a ROM in Windows.
+
+
+
+
+
