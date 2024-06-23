@@ -899,7 +899,7 @@ Settings from the plugin are saved globally, in the Icepir8LLE-config.ini file.
 
 # Audio (Sound) Plugins
 
-![](https://www.project64-legacy.com/data/uploads/user_guide/config_settings02.png)  ![](https://www.project64-legacy.com/data/uploads/user_guide/config_audio2.png)
+![](https://www.project64-legacy.com/data/uploads/user_guide/config_settings02.png)  ![](https://www.project64-legacy.com/data/uploads/user_guide/plugins_small3.png)
 
 Options > Configure Audio Plugin
 
