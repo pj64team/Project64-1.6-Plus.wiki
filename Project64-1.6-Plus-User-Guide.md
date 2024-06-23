@@ -562,7 +562,7 @@ Forces rendered primitives to be alpha tested for transparency, then blended wit
 
 When enabled both the Advanced and ROM Settings tabs of the video plugin configuration dialog are hidden from the user. This is to make Project64 easier and "safer" for beginners to use. You will probably find you need to disable this at some point to get access to the full range of controls, however note that casual fiddling with the options will cause problems, so don't touch anything you don't understand, and remember what you changed!
 
-## Jabo D3D8 Video Configuration - Advanced tab
+## Jabo D3D8 - Advanced tab
 
 This tab is only available when [Hide Advanced Settings](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#hide-advanced-settings) is unchecked!
 
@@ -643,7 +643,7 @@ This forces the relevant depth buffer operation to execute even if the N64 turns
 
 This is a framebuffer control. Some games use the screen itself as a texture within the game. A classic example is the board ("jumbotron?") above the bridge in the first level of Mario Kart 64. This has a very serious performance impact, due to PC architecture (data must be copied from video card back into system memory every frame) so if enabled it will make the game run very slow and you will be better off without that kind of loss to performance.
 
-## Jabo D3D8 Video Configuration - ROM Settings tab
+## Jabo D3D8 - ROM Settings tab
 
 ![](https://www.project64-legacy.com/data/uploads/user_guide/jabo_d3d8_Plus_Rom_Set_small3.png)
 
