@@ -905,6 +905,8 @@ Options > Configure Audio Plugin
 
 ![](https://www.project64-legacy.com/data/uploads/user_guide/Jabo_Dsound.png)  ![](https://www.project64-legacy.com/data/uploads/user_guide/azi_audo1_small.png)
 
+[Jabo Direct Sound Plugin](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#jabos-directsound-plugin) | [Azimer's Legacy Audio](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#azimers-legacy-audio)
+
 Here you can select between Jabo or Azïmer Audio Plugins. (No sound is for no audio at all)
 
 
@@ -1045,11 +1047,11 @@ If you mute and then click OK and close however, when you next load and un-check
 
 ##[Buffer Options](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#buffer-options)
 
-### [Prevent Buffer Overruns (https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#prevent-buffer-overruns)
-### [Force Old Audio Sync (https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#force-old-audio-sync)
-### [Buffer FPS] (https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#buffer-fps] (Slider)
-### [Backend FPS] (https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#backend-fps] (Slider)
-### [Buffers] (https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#buffers] (Slider)
+1. [Prevent Buffer Overruns (https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#prevent-buffer-overruns)
+2. [Force Old Audio Sync (https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#force-old-audio-sync)
+3. [Buffer FPS] (https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#buffer-fps] (Slider)
+4. [Backend FPS] (https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#backend-fps] (Slider)
+5. [Buffers] (https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#buffers] (Slider)
 
 ## [Emulation Options](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#emulation-options)
 
