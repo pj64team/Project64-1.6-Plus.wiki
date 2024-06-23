@@ -265,11 +265,10 @@ Press OK to save your changes.
 
 Options > Settings > Options
 
-    ["Pause emulation when window is not active"](https://github.com/pj64team/Project64-1.6-Plus/wiki/User-Guide#pause-emulation-when-window-is-not-active)
-    ["On loading a ROM go to full screen"](https://github.com/pj64team/Project64-1.6-Plus/wiki/User-Guide#on-loading-a-rom-go-to-full-screen)
-    ["Remember selected cheats"](https://github.com/pj64team/Project64-1.6-Plus/wiki/User-Guide#remember-selected-cheats)
-    ["Hide Advanced Settings"](https://github.com/pj64team/Project64-1.6-Plus/wiki/User-Guide#hide-advanced-settings)
-
+1. [Pause emulation when window is not active](https://github.com/pj64team/Project64-1.6-Plus/wiki/User-Guide#pause-emulation-when-window-is-not-active)
+2. [On loading a ROM go to full screen](https://github.com/pj64team/Project64-1.6-Plus/wiki/User-Guide#on-loading-a-rom-go-to-full-screen)
+3. [Remember selected cheats](https://github.com/pj64team/Project64-1.6-Plus/wiki/User-Guide#remember-selected-cheats)
+4. [Hide Advanced Settings](https://github.com/pj64team/Project64-1.6-Plus/wiki/User-Guide#hide-advanced-settings)
 ### Pause emulation when window is not active
 
 * default setting: disabled
