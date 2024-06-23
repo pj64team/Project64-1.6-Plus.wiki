@@ -1055,9 +1055,9 @@ If you mute and then click OK and close however, when you next load and un-check
 
 ### Emulation Options
 
-#### Emulate Audio Interface](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#emulate-audio-interface) (Checkbox)
+#### [Emulate Audio Interface](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#emulate-audio-interface) (Checkbox)
 
-### [Playback Tweaks](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#playback-tweaks)
+### Playback Tweaks
 
 * [Frequency] (https://www.project64-legacy.com/manual/config_azi_audio.html#frequency) (Greyed out)
 * [Disallow Thread Yielding DSB](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#disallow-thread-yielding-dsb) (Checkbox)
