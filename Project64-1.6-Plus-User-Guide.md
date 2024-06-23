@@ -1059,9 +1059,9 @@ If you mute and then click OK and close however, when you next load and un-check
 
 ### Playback Tweaks
 
-1. [Frequency] (https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#frequency) (Greyed out)
-2. [Disallow Thread Yielding DSB] (https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#disallow-thread-yielding-dsb) (Checkbox)
-3. [Disallow Thread Yielding XA2] (https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#disallow-thread-yielding-xa2) (Checkbox)
+1. [Frequency](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#frequency) (Greyed out)
+2. [Disallow Thread Yielding DSB](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#disallow-thread-yielding-dsb) (Checkbox)
+3. [Disallow Thread Yielding XA2](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#disallow-thread-yielding-xa2) (Checkbox)
 
 ## Buffer Options
 
