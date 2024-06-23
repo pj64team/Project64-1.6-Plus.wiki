@@ -444,11 +444,11 @@ Direct3D8 Video Configuration - Settings tab
 9. [Always use texture filter](https://github.com/pj64team/Project64-1.6-Plus/wiki/User-Guide#always-use-texture-filter) (checkbox)
 10. [Hide Advanced Settings](https://github.com/pj64team/Project64-1.6-Plus/wiki/User-Guide#hide-advanced-settings) (checkbox)
 
-### Video Card (label)
+### Video Card
 
 This is your graphics card name as known by Windows - in v1.6 the plugin is autodetecting a number of features based on your hardware capabilities, although the name is not used directly, this is simply here as a reminder for you when you are configuring the plugin.
 
-### Windowed Resolution (menu)
+### Windowed Resolution
 
 The menu lists all standard resolution from 320x240 up to 1600x1200.
 
@@ -474,7 +474,7 @@ Wide-Screen Window Resolutions
 
 848x480, 1024x576 and 1380x768 (depending on your desktop full screen resolution) will make pj64 GUI act like a WS view for a delightful new gaming concept and although still in its experimental stage! try playing Zelda OOT or MM without loving it.
 
-### Fullscreen Resolution (menu)
+### Fullscreen Resolution
 
 What is available in this menu depends on what is detected on your system. If a mode that you wish to use is not available, consult your graphics card documentation, because it's a problem with your graphics card or drivers, they either cannot do the mode or the drivers are reporting wrongly.
 
@@ -494,7 +494,7 @@ Changes take effect next time you go fullscreen.
 
 See points under "Windowed Resolution" above!
 
-### Full Screen Sync (menu)
+### Full Screen Sync
 
 What is available in this menu depends on what is detected on your system, out of a maximum 5 possible settings. If you want to use a setting not available, consult you graphics card documentation.
 
@@ -509,7 +509,7 @@ Transfer memory means use no extra buffering. This saves video card memory and m
 
 Changes take effect next time you go fullscreen. This control does not apply to windowed modes.
 
-### Anisotropic filtering (slider)
+### Anisotropic filtering
 
 If the checkbox is greyed out, the plugin has detected that your system (hardware/drivers) is not capable of any level of anisotropic filtering. If the slider remains greyed when the checkbox is enabled, the plugin has detected that your system is only capable of one level of anisotropic filtering (2x - this is true of all GeForce1 and GeForce2 class systems). The range of anisotropic filtering levels available depends on your hardware and drivers. Consult system documentation if you need further assistance.
 
@@ -520,7 +520,7 @@ If enabled, the plugin instructs your graphics card drivers to use anisotopic fi
 
 If disabled, you will get standard bilinear texture filtering from your graphics card.
 
-### Full Scene Antialiasing (slider)
+### Full Scene Antialiasing
 
 If this option is greyed out, the plugin has detected that your system (hardware/drivers) is not capable of any level of anti-aliasing. Consult system documentation if you need assistance.
 
@@ -537,26 +537,26 @@ Notes:
 
 Setting may require restart of ROM or App for changes to take effect
 
-### Brightness (slider)
+### Brightness
 
 * default setting: Off (100% game default)
 * generally recommended setting: user preference (ideal for dark games likes Doom64, Quake II etc) GF2 cards or lower are not supported on this function.
 
-### Super2xSaI textures (checkbox)
+### Super2xSaI textures
 
 * default setting: disabled
 * generally recommended setting: disabled \ user preference
 
 doubles the size of textures using a special enhancement filter so you can get the best overall experience with it. there may be a small performance hit when you use this enhancement but the effect in most cases would be worth it.
 
-### Always use texture filter (checkbox)
+### Always use texture filter
 
 * default setting: disabled
 * generally recommended setting: disabled, for most games
 
 Forces rendered primitives to be alpha tested for transparency, then blended with the frame buffer. Generally, this causes more problems than it fixes, even within one game, but it can sometimes help, particularly with sprite edges. See browser notes for occasional advice as to when this is required (rare).
 
-#### Hide Advanced Settings (checkbox)
+#### Hide Advanced Settings
 
 * default setting: enabled
 * generally recommended setting: disabled once you have read all this documentation!
