@@ -347,7 +347,7 @@ Controls available:
 
 Points
 
-    When you make changes here, you are actually editing the Project64 ROM Database Settings (the file Project64.rds). You can also edit this file directly in a text editor - advanced users only! If you get in a mess, the only way to go back to the supplied settings is to replace Project64.rdb (from the original downloaded archive). There is no "reset to defaults" button or similar.
+1. When you make changes here, you are actually editing the Project64 ROM Database Settings (the file Project64.rds). You can also edit this file directly in a text editor - advanced users only! If you get in a mess, the only way to go back to the supplied settings is to replace Project64.rdb (from the original downloaded archive). There is no "reset to defaults" button or similar.
 
 ### Rom Status
 
