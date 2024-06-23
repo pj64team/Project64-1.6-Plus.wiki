@@ -1014,12 +1014,12 @@ This enables you to output the sound to whatever device may be listed in the dro
 
 ## Backend Sound Driver
 
-1. DirectSound 8 Driver ((Sound output through DirectSound 8 API - Recommended default for Windows XP))
-3. No Sound Driver  (Sound emulation without any sound output - Recommended if you do not have sound.)
-4. WASAPI Driver (experimental) -  (Sound output through Windows Audio Session API - Recommended for Windows Vista or better)
-5. WaveOut Driver (Sound output through WaveOut Audio API - Not Recommended but is most Windows compatible)
-6. XAudio 2 Driver (default setting) -  (Sound output through XAudio 2.7 API - Recommended fallback when WASAPI is not available - Required DirectX components installed)
-7. XAudio 2 Legacy Driver (XAudio 2.7 driver using the Legacy driver - Not Recommended)
+1. DirectSound 8 Driver ((Sound output through DirectSound 8 API - Recommended default for Windows XP
+3. No Sound Driver  (Sound emulation without any sound output - Recommended if you do not have sound.
+4. WASAPI Driver (experimental) -  (Sound output through Windows Audio Session API - Recommended for Windows Vista or better
+5. WaveOut Driver (Sound output through WaveOut Audio API - Not Recommended but is most Windows compatible
+6. XAudio 2 Driver (default setting) -  (Sound output through XAudio 2.7 API - Recommended fallback when WASAPI is not available - Required DirectX components installed
+7. XAudio 2 Legacy Driver (XAudio 2.7 driver using the Legacy driver - Not Recommended
 
 By default the XAudio2 Driver is selected. But the user can use any option via a dropdown menu.
 
@@ -1045,7 +1045,7 @@ If you mute and then click OK and close however, when you next load and un-check
 
 ![](https://www.project64-legacy.com/data/uploads/user_guide/azi_audo2_small.png)
 
-##[Buffer Options](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#buffer-options)
+## [Buffer Options](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#buffer-options)
 
 1. [Prevent Buffer Overruns (https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#prevent-buffer-overruns)
 2. [Force Old Audio Sync (https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#force-old-audio-sync)
