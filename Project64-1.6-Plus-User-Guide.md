@@ -138,7 +138,7 @@ You may need to restart your system for the file associations to clear (if you w
 
 A re-installation of Project64 is just as easy to install, except that you carry out by launching Project64 1.6 Plus.exe and going through the set-up process again.
 
-## Selecting Plugins
+# Selecting Plugins
  
 ![](https://www.project64-legacy.com/data/uploads/user_guide/config_settings02.png)  ![](https://www.project64-legacy.com/data/uploads/user_guide/plugins_small3.png)
 
