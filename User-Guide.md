@@ -423,5 +423,5 @@ Because the video plugin has so many options, I have divided the topic by the ta
 
 ![](https://www.project64-legacy.com/data/uploads/user_guide/jabo_d3d8_Plus_small3.png)
 
-[Jabo D3D8 Settings](https://github.com/pj64team/Project64-1.6-Plus/wiki/User-Guide#jabo-d3d8-settings) 	[Jabo-D3D8-Advanced](https://github.com/pj64team/Project64-1.6-Plus/wiki/User-Guide#jabo-d3d8-advanced) 	[Jabo D3D8 ROM Settings](https://github.com/pj64team/Project64-1.6-Plus/wiki/User-Guide#jabo-d3d8-settings) 	[Jabo D3D8 Troubleshooting](https://github.com/pj64team/Project64-1.6-Plus/wiki/User-Guide#jabo-d3d8-troubleshooting)
+[Jabo D3D8 Settings](https://github.com/pj64team/Project64-1.6-Plus/wiki/User-Guide#jabo-d3d8-settings) | [Jabo-D3D8-Advanced](https://github.com/pj64team/Project64-1.6-Plus/wiki/User-Guide#jabo-d3d8-advanced) | [Jabo D3D8 ROM Settings](https://github.com/pj64team/Project64-1.6-Plus/wiki/User-Guide#jabo-d3d8-settings) | [Jabo D3D8 Troubleshooting](https://github.com/pj64team/Project64-1.6-Plus/wiki/User-Guide#jabo-d3d8-troubleshooting)
 
