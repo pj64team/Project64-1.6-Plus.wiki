@@ -404,7 +404,7 @@ To change languages at a later date, use the Language menu under the File menu i
 
 ### Video (Graphics) Plugins
 
-![](https://www.project64-legacy.com/data/uploads/user_guide/config_settings02.png)  ![](https://www.project64-legacy.com/data/uploads/user_guide/plugins_small3.png.png)
+![](https://www.project64-legacy.com/data/uploads/user_guide/config_settings02.png)  ![](https://www.project64-legacy.com/data/uploads/user_guide/plugins_small3.png)
 
 Options > Settings > Plugins > Video (graphics) plugins:
 
