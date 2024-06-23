@@ -402,4 +402,15 @@ The first time Project64 is started, it asks you to choose a language. The choic
 
 To change languages at a later date, use the Language menu under the File menu in Project64. Simply click an entry in the list and you should see the GUI text update immediately.
 
+### Video (Graphics) Plugins
+
+![](https://www.project64-legacy.com/data/uploads/user_guide/config_settings02.png)  ![](https://www.project64-legacy.com/data/uploads/user_guide/plugins_small3.png.png)
+
+Options > Settings > Plugins > Video (graphics) plugins:
+
+![](https://www.project64-legacy.com/data/uploads/user_guide/jabo_d3d8_Plus_small3.png)  ![](https://www.project64-legacy.com/data/uploads/user_guide/Icepir8sLegacyLLE_small3.png)
+
+Here you can select between Jabo or icepir8 Video  Plugins.
+
+
 
