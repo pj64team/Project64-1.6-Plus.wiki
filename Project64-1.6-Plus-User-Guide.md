@@ -903,7 +903,7 @@ Settings from the plugin are saved globally, in the Icepir8LLE-config.ini file.
 
 Options > Settings > Plugins > Video (graphics) plugins:
 
-![](https://www.project64-legacy.com/data/uploads/user_guide/Jabo_Dsound.png)  ![](https://www.project64-legacy.com/data/uploads/user_guide/azi1_small.png)
+![](https://www.project64-legacy.com/data/uploads/user_guide/Jabo_Dsound.png)  ![](https://www.project64-legacy.com/data/uploads/user_guide/azi_audio_small.png)
 
 Here you can select between Jabo or Azïmer Audio Plugins. (No sound is for no audio at all)
 
