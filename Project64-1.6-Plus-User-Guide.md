@@ -713,7 +713,7 @@ These are all the different microcodes supported by the graphics plugin. Note
   uCode - you either know, you ask someone who knows, or you find out by trial 
   and error
 
-# Jabo D3D8 Troubleshooting
+## Jabo D3D8 Troubleshooting
 
 Troubleshooting graphics problems
 
