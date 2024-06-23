@@ -1053,7 +1053,7 @@ If you mute and then click OK and close however, when you next load and un-check
 4. [Backend FPS](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#backend-fps) (Slider)
 5. [Buffers](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#buffers) (Slider)
 
-### Emulation Options
+### [Emulation Options](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#emulation-options)
 
 #### [Emulate Audio Interface](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#emulate-audio-interface) (Checkbox)
 
