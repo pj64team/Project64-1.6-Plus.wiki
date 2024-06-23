@@ -158,10 +158,10 @@ You will have to read up about the other plugins, try them, ask knowledgeable pe
 There are three types of plugin that can be selected in Project64. One plugin of each type can be selected at a time via the Project64 Settings dialog. (It is not possible to assign specific plugins to specific games).
 
 
-1. [Video plugin](https://github.com/pj64team/Project64-1.6-Plus/wiki/User-Guide#video-plugin-selection) (also called Graphics Plugin)
-2. [Audio plugin](https://github.com/pj64team/Project64-1.6-Plus/wiki/User-Guide#audio-plugin_selection) (also called Sound Plugin)
-3. [Input plugin](https://github.com/pj64team/Project64-1.6-Plus/wiki/User-Guide#input-plugin-selection) (also called Controller Plugin)
-4. [RSP plugin](https://github.com/pj64team/Project64-1.6-Plus/wiki/User-Guide#rsp-plugin-selection) (also called Reality Signal Processor Plugin)
+1. [Video plugin](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#video-plugin-selection) (also called Graphics Plugin)
+2. [Audio plugin](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#audio-plugin_selection) (also called Sound Plugin)
+3. [Input plugin](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#input-plugin-selection) (also called Controller Plugin)
+4. [RSP plugin](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#rsp-plugin-selection) (also called Reality Signal Processor Plugin)
 
 After reading those sections, if none of the reasons to change plugins apply to you, stick with the defaults! If you are not sure, try the default plugins first and see how you go. There are time tested reasons for this advice.
 
@@ -263,10 +263,10 @@ Press OK to save your changes.
 
 Options > Settings > Options
 
-1. [Pause emulation when window is not active](https://github.com/pj64team/Project64-1.6-Plus/wiki/User-Guide#pause-emulation-when-window-is-not-active)
-2. [On loading a ROM go to full screen](https://github.com/pj64team/Project64-1.6-Plus/wiki/User-Guide#on-loading-a-rom-go-to-full-screen)
-3. [Remember selected cheats](https://github.com/pj64team/Project64-1.6-Plus/wiki/User-Guide#remember-selected-cheats)
-4. [Hide Advanced Settings](https://github.com/pj64team/Project64-1.6-Plus/wiki/User-Guide#hide-advanced-settings)
+1. [Pause emulation when window is not active](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#pause-emulation-when-window-is-not-active)
+2. [On loading a ROM go to full screen](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#on-loading-a-rom-go-to-full-screen)
+3. [Remember selected cheats](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#remember-selected-cheats)
+4. [Hide Advanced Settings](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#hide-advanced-settings)
 
 ## Pause emulation when window is not active
 
@@ -310,7 +310,7 @@ This is a very important control and new in v1.5. When enabled, most of Project6
 
 # Configuration: ROM Selection
 
-This tab is only available when [Hide Advanced Settings](https://github.com/pj64team/Project64-1.6-Plus/wiki/User-Guide#hide-advanced-settings) is unchecked!
+This tab is only available when [Hide Advanced Settings](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#hide-advanced-settings) is unchecked!
 
 ![](https://www.project64-legacy.com/data/uploads/user_guide/config_settings02.png)  ![](https://www.project64-legacy.com/data/uploads/user_guide/rom_selection_small3.png)
 
@@ -332,7 +332,7 @@ The following customisations can be made from within the browser itself:
 
 # Configuring ROM Notes
 
-This tab is only available when [Hide Advanced Settings](https://github.com/pj64team/Project64-1.6-Plus/wiki/User-Guide#hide-advanced-settings) is unchecked!
+This tab is only available when [Hide Advanced Settings](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#hide-advanced-settings) is unchecked!
 
 ![](https://www.project64-legacy.com/data/uploads/user_guide/config_settings02.png)  ![](https://www.project64-legacy.com/data/uploads/user_guide/rom_notes_small3.png)
 
@@ -340,9 +340,9 @@ Options > Settings > ROM Notes
 
 Controls available:
 
-1. [Rom Status](https://github.com/pj64team/Project64-1.6-Plus/wiki/User-Guide#rom-status) (menu)
-2. [Core Note](https://github.com/pj64team/Project64-1.6-Plus/wiki/User-Guide#core-note) (text box)
-3. [Plugin Note](https://github.com/pj64team/Project64-1.6-Plus/wiki/User-Guide#plugin-note) (text box)	
+1. [Rom Status](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#rom-status) (menu)
+2. [Core Note](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#core-note) (text box)
+3. [Plugin Note](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#plugin-note) (text box)	
 
 Points
 
@@ -365,7 +365,7 @@ You must refresh the ROM Browser for any changes to any of these fields to take 
 
 # Configuration: Shell Integration
 
-This tab is only available when [Hide Advanced Settings](https://github.com/pj64team/Project64-1.6-Plus/wiki/User-Guide#hide-advanced-settings) is unchecked!
+This tab is only available when [Hide Advanced Settings](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#hide-advanced-settings) is unchecked!
 
 ![](https://www.project64-legacy.com/data/uploads/user_guide/config_settings02.png)  ![](https://www.project64-legacy.com/data/uploads/user_guide/shell_integration_small3.png)
 
@@ -422,7 +422,7 @@ Because the video plugin has so many options, I have divided the topic by the ta
 
 ![](https://www.project64-legacy.com/data/uploads/user_guide/jabo_d3d8_Plus_small3.png)
 
-[Jabo D3D8 Settings](https://github.com/pj64team/Project64-1.6-Plus/wiki/User-Guide#jabo-d3d8-settings) | [Jabo-D3D8-Advanced](https://github.com/pj64team/Project64-1.6-Plus/wiki/User-Guide#jabo-d3d8-advanced) | [Jabo D3D8 ROM Settings](https://github.com/pj64team/Project64-1.6-Plus/wiki/User-Guide#jabo-d3d8-settings) | [Jabo D3D8 Troubleshooting](https://github.com/pj64team/Project64-1.6-Plus/wiki/User-Guide#jabo-d3d8-troubleshooting)
+[Jabo D3D8 Settings](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#jabo-d3d8-settings) | [Jabo-D3D8-Advanced](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#jabo-d3d8-advanced) | [Jabo D3D8 ROM Settings](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#jabo-d3d8-settings) | [Jabo D3D8 Troubleshooting](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#jabo-d3d8-troubleshooting)
 
 Below all the tabs are three buttons, OK, Cancel and Apply. Hopefully the first two are self-explanatory - cancel closes discarding changes, OK closes keeping changes (but they aren't acutally written to registry (disk) until you close Project64. The Apply button (new in v1.4) is to allow you to see the effects of changes to graphics configuration in real time, while a game is running (only for controls which take effect instantly, which is most of them in 1.4; this is detailed with every control), without the awkwardness of having to go back to the dialogue every time. This button does not save changes to the registry - saving to the registry is done on application exit. Therefore its a good idea to restart Project64 once after making a lot of changes that you want to keep, just in case anything crashes.
 
@@ -432,16 +432,16 @@ Direct3D8 Video Configuration - Settings tab
 
 ![](https://www.project64-legacy.com/data/uploads/user_guide/jabo_d3d8_Plus_small3.png)
 
-1. [Video Card](https://github.com/pj64team/Project64-1.6-Plus/wiki/User-Guide#video-card) (label)
-2. [Windowed Resolution](https://github.com/pj64team/Project64-1.6-Plus/wiki/User-Guide#windowed-resolution) (menu)
-3. [Fullscreen Resolution](https://github.com/pj64team/Project64-1.6-Plus/wiki/User-Guide#fullscreen-resolution) (menu)
-4. [Full Screen Sync](https://github.com/pj64team/Project64-1.6-Plus/wiki/User-Guide#full-screen-sync]) (menu)
-5. [Anisotropic filtering](https://github.com/pj64team/Project64-1.6-Plus/wiki/User-Guide#anisotropic-filtering) (slider)
-6. [Full Scene Antialiasing](https://github.com/pj64team/Project64-1.6-Plus/wiki/User-Guide#full-scene-antialiasing) (slider)
-7. [Brightness](https://github.com/pj64team/Project64-1.6-Plus/wiki/User-Guide#brightness) (slider)
-8. [Super2xSaI textures](https://github.com/pj64team/Project64-1.6-Plus/wiki/User-Guide#super2xsai-textures) (checkbox)
-9. [Always use texture filter](https://github.com/pj64team/Project64-1.6-Plus/wiki/User-Guide#always-use-texture-filter) (checkbox)
-10. [Hide Advanced Settings](https://github.com/pj64team/Project64-1.6-Plus/wiki/User-Guide#hide-advanced-settings) (checkbox)
+1. [Video Card](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#video-card) (label)
+2. [Windowed Resolution](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#windowed-resolution) (menu)
+3. [Fullscreen Resolution](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#fullscreen-resolution) (menu)
+4. [Full Screen Sync](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#full-screen-sync]) (menu)
+5. [Anisotropic filtering](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#anisotropic-filtering) (slider)
+6. [Full Scene Antialiasing](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#full-scene-antialiasing) (slider)
+7. [Brightness](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#brightness) (slider)
+8. [Super2xSaI textures](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#super2xsai-textures) (checkbox)
+9. [Always use texture filter](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#always-use-texture-filter) (checkbox)
+10. [Hide Advanced Settings](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#hide-advanced-settings) (checkbox)
 
 ### Video Card
 
@@ -562,6 +562,86 @@ Forces rendered primitives to be alpha tested for transparency, then blended wit
 
 When enabled both the Advanced and ROM Settings tabs of the video plugin configuration dialog are hidden from the user. This is to make Project64 easier and "safer" for beginners to use. You will probably find you need to disable this at some point to get access to the full range of controls, however note that casual fiddling with the options will cause problems, so don't touch anything you don't understand, and remember what you changed!
 
+## Jabo D3D8 Video Configuration - Advanced tab
+
+This tab is only available when [Hide Advanced Settings](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#hide-advanced-settings) is unchecked!
+
+![](https://www.project64-legacy.com/data/uploads/user_guide/jabo_d3d8_Plus_Advance_small3.png)
+
+All settings on this tab are saved in the registry and apply globally i.e. to all games.
+
+Rendering:
+
+1. [Adjust game aspect ratio to match yours"](https://www.project64-legacy.com/manual/config_jabo_d3D8_advanced.html#o1) (checkbox)
+2. [Use legacy pixel pipeline](https://www.project64-legacy.com/manual/config_jabo_d3D8_advanced.html#o2) (checkbox)
+3. [Force alpha blending](https://www.project64-legacy.com/manual/config_jabo_d3D8_advanced.html#o3) (checkbox)
+4. [Wireframe Rasterization](https://www.project64-legacy.com/manual/config_jabo_d3D8_advanced.html#o4) (checkbox)
+5. [Use Direct3D transformation pipeline"](https://www.project64-legacy.com/manual/config_jabo_d3D8_advanced.html#o5) (menu)
+6. [Force Z compare](https://www.project64-legacy.com/manual/config_jabo_d3D8_advanced.html#o6) (checkbox)
+7. [Copy framebuffer to RDRAM](https://www.project64-legacy.com/manual/config_jabo_d3D8_advanced.html#o7) (checkbox)
+
+Points
+
+    As the tab name suggests, these options have some quite difficult to understand effects. Do not turn any of these option on unless you've first read and understoof the explanations below.
+    These options are all OFF by default for a good reason - in general they cause more problems than they fix!
+    If you turn any of these things on, don't forget that you've done it! What works in one game may cause problems in another.
+
+"Adjust game aspect ratio to match yours" [checkbox]
+
+    default setting: disabled
+    generally recommended setting: disabled.
+
+if the game doesn't support the aspect ratio for the display you have chosen this will change it manually but may cause problems
+
+"Use legacy pixel pipeline" [checkbox]
+
+    default setting: disabled
+    generally recommended setting: disabled
+
+Use this option on high end video cards if you experience problems with coloration or blending
+
+"Force alpha blending [checkbox]
+
+    default setting: disabled
+    generally recommended setting: disabled, for most games
+
+Forces rendered primitives to be alpha tested for transparency, then blended with the frame buffer. Generally, this causes more problems than it fixes, even within one game, but it can sometimes help, particularly with sprite edges. See browser notes for occasional advice as to when this is required (rare).
+
+"Wireframe Rasterization" [checkbox]
+
+    default setting: disabled
+    generally recommended setting: disabled
+
+If enabled, all graphics in the scene will be rendered as triangle edges only. This is mainly a novelty feature for the end user, with one particular use to gamers - it allows you to see objects that would normally be hidden behind others. Some games (e.g. Mario64) "smear" with Wireframe Rasterization, others work as expected.
+
+If disabled, graphics are rendered normally, i.e. solid with lighting etc.
+
+Setting only holds for the current session (until you End Emulation).
+
+"Use Direct3D transformation pipeline" [menu]
+
+    default setting: disabled
+    generally recommended setting: disable
+
+The internal pipeline has been improved to the point where it almost always works, therefore this control is reserved mostly for debugging purposes.
+
+If unchecked, the plugin will use it's own geometry transforms engine develeoped by the plugin author. This is usually more accurate (than the alternative, see below), and is required by some games, but it may be slower, depending on system. It is also missing some standard geometry engine features, and therefore requres your hardware to perform certain tasks that not all hardware can do (guard band etc.). The internal pipeliene has border control, meaning the edges of games with borders should be kept clean.
+
+If checked, the plugin will use standard DirectX transforms. This could be faster on some systems, and should work on all graphics cards, but it's less accurate, hence not recommended. Some games will not work at all with external transforms. The external pipeline does not have border control so the screen edges may get messy.
+
+"Force Z compare" [checkbox]
+
+    default setting: disabled
+    generally recommended setting: disabled
+
+This forces the relevant depth buffer operation to execute even if the N64 turns them off. This can solve some game or system compatibility issues. It is highly game and situation dependant, refer to browser notes for any games or situations that require this enabled (they are sometimes refered to as FDE/FDC). Try enabling if you notice depth problems, i.e. objects being front of objects that they should be hidden behind. Do not leave these controls enabled generally however, they are known to cause complications with many games.
+
+"Copy framebuffer to RDRAM" [checkbox]
+
+    default setting: disabled
+    generally recommended setting: disabled
+
+This is a framebuffer control. Some games use the screen itself as a texture within the game. A classic example is the board ("jumbotron?") above the bridge in the first level of Mario Kart 64. This has a very serious performance impact, due to PC architecture (data must be copied from video card back into system memory every frame) so if enabled it will make the game run very slow and you will be better off without that kind of loss to performance.
 
 
 # Jabo D3D8 Troubleshooting
@@ -582,4 +662,3 @@ Before you ask for help, please take yourself through the following questions:
 
 Remember graphics problems are not necessarily the fault of the video plugin, they could also, though it less usual, be caused by faults in the core or RSP of the emulator you are using. If you are using Jabo's plugin with the core of another emulator, try with the complete Project64 package first.
 
-## Jabo D3D8 Video Configuration - Advanced tab
