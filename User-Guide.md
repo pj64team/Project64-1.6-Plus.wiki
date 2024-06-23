@@ -554,7 +554,7 @@ doubles the size of textures using a special enhancement filter so you can get t
 
 Forces rendered primitives to be alpha tested for transparency, then blended with the frame buffer. Generally, this causes more problems than it fixes, even within one game, but it can sometimes help, particularly with sprite edges. See browser notes for occasional advice as to when this is required (rare).
 
-#### Hide Advanced Settings
+### Hide Advanced Settings
 
 * default setting: enabled
 * generally recommended setting: disabled once you have read all this documentation!
