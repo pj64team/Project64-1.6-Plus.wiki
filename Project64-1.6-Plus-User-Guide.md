@@ -234,7 +234,7 @@ Saving your plugin selection
 
 After making your plugin selection, press OK. If a ROM is currently running, you will be prompted to reset the ROM, because plugins cannot be changed during execution. If you don't want to lose your game position, answer No, save your game, and go back to the configuration. Otherwise, answer Yes. Project64 will immediately attempt to initialise all the plugins, if this is successful the game will boot with the new plugin selection. Your plugin selection is permanently saved by Project64 until you go back to the configuration and change it. If any plugin fails to initialise, you will receive an error message to this effect - consult the plugin documentation for help with 3rd party plugins.
 
-## Configuration: Directories
+# Configuration: Directories
 
 ![](https://www.project64-legacy.com/data/uploads/user_guide/config_settings02.png)  ![](https://www.project64-legacy.com/data/uploads/user_guide/directories_small3.png)
 
@@ -257,7 +257,7 @@ You can either type a path in directly, or browse to a folder by pushing the "..
 Press OK to save your changes.
 
 
-## Configuration: Options
+# Configuration: Options
 
 ![](https://www.project64-legacy.com/data/uploads/user_guide/config_settings02.png)  ![](https://www.project64-legacy.com/data/uploads/user_guide/app_options_defuult3_small.png)
 
@@ -308,7 +308,7 @@ If disabled, the cheat code selection is lost as soon as you load a new ROM, or 
 
 This is a very important control and new in v1.5. When enabled, most of Project64's other controls are hidden from the user. This is because casual fiddling by inexperienced users tends to result in people getting themselves into a mess. It is therefore highly recommended that new users, people with low technical/emulator expertise, and young children, to give a few examples, use the application with this option enabled - the emulator runs just as well with this on or off!Although somewhat limited!
 
-## Configuration: ROM Selection
+# Configuration: ROM Selection
 
 This tab is only available when [Hide Advanced Settings](https://github.com/pj64team/Project64-1.6-Plus/wiki/User-Guide#hide-advanced-settings) is unchecked!
 
@@ -330,7 +330,7 @@ The following customisations can be made from within the browser itself:
 * Resize the width of any column by dragging the edge of the column header
 * Sort by any column by clicking inside the column header. You can sort in either direction by repeated clicking.
 
-## Configuring ROM Notes
+# Configuring ROM Notes
 
 This tab is only available when [Hide Advanced Settings](https://github.com/pj64team/Project64-1.6-Plus/wiki/User-Guide#hide-advanced-settings) is unchecked!
 
@@ -363,7 +363,7 @@ This is simply a text field which edits the line Plugin Note= for the current RO
 You must refresh the ROM Browser for any changes to any of these fields to take effect.
 
 
-## Configuration: Shell Integration
+# Configuration: Shell Integration
 
 This tab is only available when [Hide Advanced Settings](https://github.com/pj64team/Project64-1.6-Plus/wiki/User-Guide#hide-advanced-settings) is unchecked!
 
@@ -391,7 +391,7 @@ Removing ROM file associations from Project64 1.6 Plus
 4. In Windows, you will see your ROM files lose their Project64 Legacy icon.
 5. You cannot now start a game by double clicking a ROM in Windows.
 
-## Configuration: Language
+# Configuration: Language
 
 ![](https://www.project64-legacy.com/data/uploads/user_guide/lang_1_small.png)
 
