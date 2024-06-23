@@ -412,5 +412,16 @@ Options > Settings > Plugins > Video (graphics) plugins:
 
 Here you can select between Jabo or icepir8 Video  Plugins.
 
+### Configuration: Jabo's Direct3D8 Grapichs plugin
 
+
+![](https://www.project64-legacy.com/data/uploads/user_guide/config_gfx2.png)  ![](https://www.project64-legacy.com/data/uploads/user_guide/jabo_d3d8_Plus_small3.png)
+
+Options > Configure Graphics Plugin
+
+Because the video plugin has so many options, I have divided the topic by the tab of the plugin config. dialogue. To access all tabs, you must uncheck the Hide Advance Settings checkbox.
+
+![](https://www.project64-legacy.com/data/uploads/user_guide/jabo_d3d8_Plus_small3.png)
+
+[Jabo D3D8 Settings](https://github.com/pj64team/Project64-1.6-Plus/wiki/User-Guide#jabo-d3d8-settings) 	[Jabo-D3D8-Advanced](https://github.com/pj64team/Project64-1.6-Plus/wiki/User-Guide#jabo-d3d8-advanced) 	[Jabo D3D8 ROM Settings](https://github.com/pj64team/Project64-1.6-Plus/wiki/User-Guide#jabo-d3d8-settings) 	[Jabo D3D8 Troubleshooting](https://github.com/pj64team/Project64-1.6-Plus/wiki/User-Guide#jabo-d3d8-troubleshooting)
 
