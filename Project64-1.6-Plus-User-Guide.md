@@ -980,7 +980,128 @@ Before you ask for help, please take yourself through the following questions:
 
 NTSC games should be running at 60VI/s, PAL games at 50VI/s. If they are not running at exactly this speed or within a few VI/s of it (e.g. 57-61 is a reasonable range for an NTSC game) then there is no way you can get good audio (this is just a basic truth, not a flaw in the emulator).
 
+# Azimer's Legacy Audio
 
+![](https://www.project64-legacy.com/data/uploads/user_guide/config_gfx2.png) ![](https://www.project64-legacy.com/data/uploads/user_guide/azi_audo1_small.png)
 
+Options > Configure Audio Plugin
+
+This page covers configuration of Azimer's Legacy Audio  0.70.10.c
+
+## Settings Tab (Default)
+
+![](https://www.project64-legacy.com/data/uploads/user_guide/azi_audo1_small.png)
+
+1. [Game Profile](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#game-profile)
+2. [Output Devices](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#output-devices)
+3. [Backend Sound Driver](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#backend-sound-drivers)
+4. [Volume](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#volume)
+5. [Mute](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#mute)
+
+Points
+
+* The audio plugin does not include an audio emulator! It must be used in conjunction with the RSP plugin. The RSP plugin must be configured with "send Audio Lists to Audio Plugin" disabled or the audio plugin will recieve no audio data and hence you will hear no sound!
+
+## Game Profile
+
+This setting is disabled (greyed out) and serves no function currently.
+
+## Output Devices
+
+This enables you to output the sound to whatever device may be listed in the dropdown list of available devices.
+
+## Backend Sound Driver
+
+1. DirectSound 8 Driver ((Sound output through DirectSound 8 API - Recommended default for Windows XP))
+3. No Sound Driver  (Sound emulation without any sound output - Recommended if you do not have sound.)
+4. WASAPI Driver (experimental) -  (Sound output through Windows Audio Session API - Recommended for Windows Vista or better)
+5. WaveOut Driver (Sound output through WaveOut Audio API - Not Recommended but is most Windows compatible)
+6. XAudio 2 Driver (default setting) -  (Sound output through XAudio 2.7 API - Recommended fallback when WASAPI is not available - Required DirectX components installed)
+7. XAudio 2 Legacy Driver (XAudio 2.7 driver using the Legacy driver - Not Recommended)
+
+By default the XAudio2 Driver is selected. But the user can use any option via a dropdown menu.
+
+## Volume
+
+* default setting: 50%
+* generally recommended setting: user preference!
+
+ It's function should be fairly obvious. You can use the Up and Down arrows and Page Up and Page Down keys and Mousewheel as shortcuts. Setting all the way down is equivalent to muting the emulator.
+
+This setting is global (applies to all ROMs), takes effect instantly, and is saved in the AzimersLegacyAudio.ini.
+
+## Mute
+
+This check box is a simple check on/off to mute or unmute sound. The only function it serves is as following:
+
+* Check to Mute
+* Un-check will return to original position when dialog is still open
+
+If you mute and then click OK and close however, when you next load and un-check, it will be still on the zero. Use the volume slider to adjust the volume once again to your desired setting. 
+
+## Advanced Tab 
+
+![](https://www.project64-legacy.com/data/uploads/user_guide/azi_audo2_small.png)
+
+##[Buffer Options](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#buffer-options)
+
+### [Prevent Buffer Overruns (https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#prevent-buffer-overruns)
+### [Force Old Audio Sync (https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#force-old-audio-sync)
+### [Buffer FPS] (https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#buffer-fps] (Slider)
+### [Backend FPS] (https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#backend-fps] (Slider)
+### [Buffers] (https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#buffers] (Slider)
+
+## [Emulation Options](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#emulation-options)
+
+#### [Emulate Audio Interface](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#emulate-audio-interface) (Checkbox)
+
+## [Playback Tweaks](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#playback-tweaks)
+
+* [Frequency] (https://www.project64-legacy.com/manual/config_azi_audio.html#frequency) (Greyed out)
+* [Disallow Thread Yielding DSB](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#disallow-thread-yielding-dsb) (Checkbox)
+* [Disallow Thread Yielding XA2](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#disallow-thread-yielding-xa2) (Checkbox)
+
+## Buffer Options
+
+### Prevent Buffer Overruns
+
+This will cause the emulation thread to slow down when the audio buffer overruns. It will pause the thread until the buffer isn't full.
+
+### Force Old Audio Sync
+
+This will cause the emulation thread to slow down when the audio buffer overruns. This is different from overrun as it will copy the entirety of the buffer into output locking the thread until it is able to.
+
+### Buffer FPS
+
+The number of milliseconds (frames) to buffer audio in the secondary buffer.
+
+### Backend FPS
+
+The number of milliseconds (frames) to buffer audio in the primary buffer (API level).
+
+### Buffers
+
+The number of buffers available to buffer the audio.
+
+## Emulation Options 
+
+### Emulate Audio Interface
+
+Emulate Audio Interface will always be enabled and will only be skipped when the emulator does it's own audio emulation.
+ 
+
+## Playback Tweaks: 
+
+### Frequency
+
+This setting is disabled (greyed out) and serves no function currently.
+
+### Disallow Thread  Yielding DSB
+
+A hack used to prevent the yielding of the audio thread for DirectSound8. This may smooth out audio issues.
+
+### Disallow Thread  Yielding XA2
+
+A hack used to prevent the yielding of the audio thread for XAudio2. This may smooth out audio issues.
 
 
