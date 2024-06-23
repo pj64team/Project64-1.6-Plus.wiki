@@ -908,7 +908,7 @@ Options > Configure Audio Plugin
 Here you can select between Jabo or Azïmer Audio Plugins. (No sound is for no audio at all)
 
 
-## Jabo's DirectSound plugin
+# Jabo's DirectSound plugin
 
 ![](https://www.project64-legacy.com/data/uploads/user_guide/config_audio2.png) ![](https://www.project64-legacy.com/data/uploads/user_guide/Jabo_Dsound.png)
 
@@ -925,7 +925,7 @@ Points
 1. The audio plugin does not include an audio emulator! It must be used in conjunction with the RSP plugin. The RSP plugin must be configured with "send Audio Lists to Audio Plugin" disabled or the audio plugin will recieve no audio data and hence you will hear no sound!
 2. The audio plugin uses a fixed audio buffer, size chosen carefully by the author.
 
-### Volume
+## Volume
 
 * default setting: 100%
 * generally recommended setting: user preference!
@@ -934,7 +934,7 @@ This control was added in v1.5 mainly as a way to balance Project64 against othe
 
 This setting is global (applies to all ROMs), takes effect instantly, and is saved in the registry.
 
-### Audio Logging
+## Audio Logging
 
 This control has two buttons, Start and Stop.
 
@@ -947,7 +947,7 @@ Notes:
 * Note that the file written is a simple waveform (datarate similar to a CD), so it uses a large amount of hard drive space.
 * You could edit the resulting file in any standard waveform editor, compress it to MP3 format, etc., as you wish.
 
-### Sync game to Audio
+## Sync game to Audio
 
 * default setting: disabled
 * generally recommended setting: disabled
@@ -966,7 +966,7 @@ Notes:
 * Sync game to Audio is very useful in one particular situation: if you want a clean logged audio file (see below).
 * In v1.5 the "Sync game to Audio" setting is saved per-ROM in the registry.
 
-### Troubleshooting sound problems
+## Troubleshooting sound problems
 
 The first thing to understand is what to expect. Games marked Compatible should sound generally good with only minimal and barely noticeable (to most people) cracking/popping/clicking. Major stuttering or distorted sound, or missing parts of sound, is not normal. Perfection is not realistic to expect - occasional stuttering at a few points in a game is normal (although not necessarily un-preventable), often as the core slows down. Also a mild general stutter may be noticeable in some background music etc... this sort of problem is usually fixed by sync (but read the warnings carefully!)
 
