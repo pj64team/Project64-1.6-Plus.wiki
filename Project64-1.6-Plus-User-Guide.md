@@ -1107,3 +1107,6 @@ A hack used to prevent the yielding of the audio thread for DirectSound8. This m
 A hack used to prevent the yielding of the audio thread for XAudio2. This may smooth out audio issues.
 
 
+## Input (Controller) Plugins
+
+Coming Next
