@@ -1,7 +1,7 @@
 ![](https://www.project64-legacy.com/data/uploads/PJ64Plus_Clear.png)
 
 
-# Preparing your system for Project64 1.6 Plus
+## Preparing your system for Project64 1.6 Plus
 
 To prepare your system for Project64 1.6 Plus Ideally do this before you start using Project64, if you haven't, please read this page now anyway.
 
@@ -17,7 +17,7 @@ Make sure you have a clean and stable system, which means:
 If you know your PC is not stable generally (maybe it locks up occasionally while playing PC games, or applications quit or crash for no apparent reason), stop right here and get it fixed! The emulator pushes system components hard and although it will not cause any damage, any existing stability problems that your PC may have are likely to show up when you start using the emulator.
 
 
-# What is included in the package release
+## What is included in the package release
 
 In simple terms, you get:
 
@@ -45,7 +45,7 @@ In simple terms, you get:
 
 You do not get any games included! Please oo not ask us for games! 
 
-# Standard Installation
+## Standard Installation
 
 Since you are reading this, you've probably done this already, but it will included here for the sake of completeness.
 
@@ -58,7 +58,7 @@ Project64 1.6 Plus is provided as a zip file. This is very simple, as there is n
 
 All the necessary files to get you started and playing N64 games are included apart from the games themselves.
 
-# Installing games (ROMs)
+## Installing games (ROMs)
 
 N. B. There are no games supplied with Project64! It is your responsibility to acquire games.
 The Project64 team cannot help you find commercial games, for legal reasons. Requests for ROMs are not welcome in official Project64 areas of the Internet.
@@ -77,7 +77,7 @@ Points:
 - There is no practical limit AFAIK to the number of ROMs you can have in your folder(s), except for the amount of storage space you have.
 - Having zipped ROMs does not effect the speed a game runs at, only the loading time (which may actually be faster, depending on your system).
 
-# Backing Up Project64 1.6 Plus
+## Backing Up Project64 1.6 Plus
 
 If you want to backup your Project64 installation (before formatting your hard drive for example) or move your Project64 installation to another computer etc., you need to know where all your personal settings are stored.
 
@@ -99,7 +99,7 @@ Don't forget to also backup:
 - Any ROM files you may have put in your Project64 folder. 
 
 
-# Uninstalling or Reinstalling Project64 1.6 Plus
+## Uninstalling or Reinstalling Project64 1.6 Plus
 
 As mentioned during installation, Project64 does not have an install program. But it does have the ability to uninstall application settings via the Main Window Help/Uninstall Application Settings (This will removed all Project64 settings from the registry and delete the Project64.cache file) & Help/Uninstall Jabo Plugin Settings (This will removed all Jabo settings from the registry).
 
@@ -166,7 +166,7 @@ After reading those sections, if none of the reasons to change plugins apply to 
 
 Each plugin type has an "About" button next to the menu. When pressed, this opens a dialogue from the selected the plugin, which the author of that plugin may use to display information such as his name, the version etc. (It is not compulsory for a plugin author to provide an About box, if not the button will be greyed out - it also not compulsory to provide a configuration dialog - if not, the appropriate menu item will be greyed out).
 
-# Video Plugin Selection
+## Video Plugin Selection
 
 Points:
 
@@ -307,7 +307,7 @@ If disabled, the cheat code selection is lost as soon as you load a new ROM, or 
 
 This is a very important control and new in v1.5. When enabled, most of Project64's other controls are hidden from the user. This is because casual fiddling by inexperienced users tends to result in people getting themselves into a mess. It is therefore highly recommended that new users, people with low technical/emulator expertise, and young children, to give a few examples, use the application with this option enabled - the emulator runs just as well with this on or off!Although somewhat limited!
 
-### Configuration: ROM Selection
+## Configuration: ROM Selection
 
 This tab is only available when [Hide Advanced Settings](https://github.com/pj64team/Project64-1.6-Plus/wiki/User-Guide#hide-advanced-settings) is unchecked!
 
@@ -329,7 +329,7 @@ The following customisations can be made from within the browser itself:
 * Resize the width of any column by dragging the edge of the column header
 * Sort by any column by clicking inside the column header. You can sort in either direction by repeated clicking.
 
-### Configuring ROM Notes
+## Configuring ROM Notes
 
 This tab is only available when [Hide Advanced Settings](https://github.com/pj64team/Project64-1.6-Plus/wiki/User-Guide#hide-advanced-settings) is unchecked!
 
@@ -347,22 +347,22 @@ Points
 
 1. When you make changes here, you are actually editing the Project64 ROM Database Settings (the file Project64.rds). You can also edit this file directly in a text editor - advanced users only! If you get in a mess, the only way to go back to the supplied settings is to replace Project64.rdb (from the original downloaded archive). There is no "reset to defaults" button or similar.
 
-### Rom Status
+## Rom Status
 
 This menu shows a list of all the status categories found in the RDS. You may choose any of these. To add or edit categories, you must edit the RDS in a text editor.
 
-### Core Note
+## Core Note
 
 This is simply a text field which edits the line Core Note= for the current ROM in the RDS.
 
-### Plugin Note
+## Plugin Note
 
 This is simply a text field which edits the line Plugin Note= for the current ROM in the RDS.
 
 You must refresh the ROM Browser for any changes to any of these fields to take effect.
 
 
-### Configuration: Shell Integration
+## Configuration: Shell Integration
 
 This tab is only available when [Hide Advanced Settings](https://github.com/pj64team/Project64-1.6-Plus/wiki/User-Guide#hide-advanced-settings) is unchecked!
 
@@ -390,7 +390,7 @@ Removing ROM file associations from Project64 1.6 Plus
 4. In Windows, you will see your ROM files lose their Project64 Legacy icon.
 5. You cannot now start a game by double clicking a ROM in Windows.
 
-### Configuration: Language
+## Configuration: Language
 
 ![](https://www.project64-legacy.com/data/uploads/user_guide/lang_1_small.png)
 
@@ -400,7 +400,7 @@ The first time Project64 is started, it asks you to choose a language. The choic
 
 To change languages at a later date, use the Language menu under the File menu in Project64. Simply click an entry in the list and you should see the GUI text update immediately.
 
-### Video (Graphics) Plugins
+# Video (Graphics) Plugins
 
 ![](https://www.project64-legacy.com/data/uploads/user_guide/config_settings02.png)  ![](https://www.project64-legacy.com/data/uploads/user_guide/plugins_small3.png)
 
@@ -410,7 +410,7 @@ Options > Settings > Plugins > Video (graphics) plugins:
 
 Here you can select between Jabo or icepir8 Video  Plugins.
 
-### Configuration: Jabo's Direct3D8 Grapichs plugin
+## Configuration: Jabo's Direct3D8 Grapichs plugin
 
 
 ![](https://www.project64-legacy.com/data/uploads/user_guide/config_gfx2.png)  ![](https://www.project64-legacy.com/data/uploads/user_guide/jabo_d3d8_Plus_small3.png)
@@ -425,7 +425,7 @@ Because the video plugin has so many options, I have divided the topic by the ta
 
 Below all the tabs are three buttons, OK, Cancel and Apply. Hopefully the first two are self-explanatory - cancel closes discarding changes, OK closes keeping changes (but they aren't acutally written to registry (disk) until you close Project64. The Apply button (new in v1.4) is to allow you to see the effects of changes to graphics configuration in real time, while a game is running (only for controls which take effect instantly, which is most of them in 1.4; this is detailed with every control), without the awkwardness of having to go back to the dialogue every time. This button does not save changes to the registry - saving to the registry is done on application exit. Therefore its a good idea to restart Project64 once after making a lot of changes that you want to keep, just in case anything crashes.
 
-### Jabo D3D8 Settings
+## Jabo D3D8 Settings
 
 Direct3D8 Video Configuration - Settings tab
 
