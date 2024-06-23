@@ -1098,11 +1098,11 @@ Emulate Audio Interface will always be enabled and will only be skipped when the
 
 This setting is disabled (greyed out) and serves no function currently.
 
-### Disallow Thread  Yielding DSB
+### Disallow Thread Yielding DSB
 
 A hack used to prevent the yielding of the audio thread for DirectSound8. This may smooth out audio issues.
 
-### Disallow Thread  Yielding XA2
+### Disallow Thread Yielding XA2
 
 A hack used to prevent the yielding of the audio thread for XAudio2. This may smooth out audio issues.
 
