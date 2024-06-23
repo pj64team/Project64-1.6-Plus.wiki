@@ -653,7 +653,7 @@ All settings on this tab are saved in the RDB and are specific to each ROM. The 
 2. [Emulated Height](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#emulated-height) (text box)
 3. [Direct3D Clear Mode](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#direct3d-clear-mode) (menu)
 
-Note that there is one further setting that you should be aware of that cannot be controlled from this tab, because it works not on a per-ROM basis but on a per-calculated-uCode-CRC basis: this is detection of the RSP code simulation, or uCode detect for short , i'll cover it [here](ttps://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#ucode) this page.
+Note that there is one further setting that you should be aware of that cannot be controlled from this tab, because it works not on a per-ROM basis but on a per-calculated-uCode-CRC basis: this is detection of the RSP code simulation, or uCode detect for short , i'll cover it [here](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#ucode) this page.
 
 ### Emulated Width
 
