@@ -317,18 +317,18 @@ This tab is only available when [Hide Advanced Settings](https://github.com/pj64
 
 Options > Settings > ROM Selection
 
-    Max # of Roms Remembered (Max 10) - These are shown in File>Recent Roms.
-    Max # of Rom Dirs Remembered (Max 10) - These are shown in File>Recent Rom Directories.
-    Enable/Disable the Browser completely by toggling the Use ROM Browser checkbox
-    Enable/Disable Directory Recursion by toggling the Directory Recursion checkbox
-    Add or Remove fields from the Browser by selecting (click on) the field you want to add or remove and clicking the Add or Remove button.
-    Change the order of fields by clicking the field you want to move and clicking Up or Down. Top to bottom in the window represent Left to Right in the browser.
+* Max # of Roms Remembered (Max 10) - These are shown in File>Recent Roms.
+* Max # of Rom Dirs Remembered (Max 10) - These are shown in File>Recent Rom Directories.
+* Enable/Disable the Browser completely by toggling the Use ROM Browser checkbox
+* Enable/Disable Directory Recursion by toggling the Directory Recursion checkbox
+* Add or Remove fields from the Browser by selecting (click on) the field you want to add or remove and clicking the Add or Remove button.
+* Change the order of fields by clicking the field you want to move and clicking Up or Down. Top to bottom in the window represent Left to Right in the browser.
 
 The following customisations can be made from within the browser itself:
 
-    Resize the browser window by dragging the window edges
-    Maximise/Restore the browser window with the maximise/restore button
-    Resize the width of any column by dragging the edge of the column header
-    Sort by any column by clicking inside the column header. You can sort in either direction by repeated clicking.
+* Resize the browser window by dragging the window edges
+* Maximise/Restore the browser window with the maximise/restore button
+* Resize the width of any column by dragging the edge of the column header
+* Sort by any column by clicking inside the column header. You can sort in either direction by repeated clicking.
 
 
