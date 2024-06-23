@@ -118,7 +118,7 @@ You will find the following access point in the Main Application Window Help Tab
 - Help/Uninstall Application Settings
   - You will then be prompted to uninstall and close the application. Once it has closed, it is safe to re-open the application as a fresh install.
 
-- Help/Uninstal Jabo Plugin Settings
+- Help/Uninstall Jabo Plugin Settings
   - You will then be prompted to uninstall and close the message dialog. No need to restart, all Jabo registry settings have been deleted.
 
 Note that these files do NOT delete your Project64 folder on your hard drive, ONLY the Project64 registry entries. You can delete your Project64 folder with your delete key.
@@ -227,7 +227,7 @@ Assuming all those capabilities are available in another plugin.
 Points:
 
 1. The Reality Signal Processor ("RSP") plugin processes most audio and some graphics (depends on game programming and also adjustable via configuration options).
-2. There are 2 RSP plugins provided with Project64 Legacy, which contains two cores.
+2. There are 2 RSP plugins provided with Project64 1.6 Plus, which contains two cores.
 3. The RSP plugin interfaces with the core, and the audio and video plugins (a three stage system).
 
 Open the configuration dialogue of the current RSP plugin from the Options menu in the Project64 GUI.plugin configuration dialogue from the Options menu in the Project64 GUI.
@@ -235,3 +235,81 @@ Open the configuration dialogue of the current RSP plugin from the Options menu 
 Saving your plugin selection
 
 After making your plugin selection, press OK. If a ROM is currently running, you will be prompted to reset the ROM, because plugins cannot be changed during execution. If you don't want to lose your game position, answer No, save your game, and go back to the configuration. Otherwise, answer Yes. Project64 will immediately attempt to initialise all the plugins, if this is successful the game will boot with the new plugin selection. Your plugin selection is permanently saved by Project64 until you go back to the configuration and change it. If any plugin fails to initialise, you will receive an error message to this effect - consult the plugin documentation for help with 3rd party plugins.
+
+### Configuration: Directories
+
+![](https://www.project64-legacy.com/data/uploads/user_guide/config_settings02.png)  ![](https://www.project64-legacy.com/data/uploads/user_guide/directories_small3.png)
+
+Options > Settings > Directories
+
+N.B. It is purely a matter of personal preference how you set these folders, but you must have the Plugin folder set correctly for Project64 1.6 Plus to start up properly, if valid (working) plugins aren't found at the configured path when Project64 1.6 Plus is started, you cannot start games. This is by design - plugins are an essential part of the system. You can of course still get into Options to correct the paths
+
+Project64 1.6 Plus allows you to set up to 5 different folders:
+
+1. Plugin Directory - all the plugins you want to be available to Project64 1.6 Plus must be placed together in one folder, by default \Plugin\ subfolder of main Project64 1.6 Plus folder
+2. Rom Directory - by default Project64 1.6 Plus remembers the last used folder and opens to this folder, but if you want to force it to always use the same folder you can.
+3. N64 Auto saves Directory - all the native save types generated will be placed together in this folde, by default \Save\ subfolder of main Project64 1.6 Plus folder
+4. Instant saves folder - if you use state slots, all files generated will be placed in this folder, by default the same folder as for native saves.
+5. Screen Shots Directory - this information is passed to the video plugin for its screenshot function, by default \Screenshots\ subfolder of main Project64 1.6 Plus folder
+
+Each folder can either use a default path, or one that you choose.
+
+You can either type a path in directly, or browse to a folder by pushing the "..." button. Press OK and it will fill in the path for you.
+
+Press OK to save your changes.
+
+
+### Configuration: Options
+
+![](https://www.project64-legacy.com/data/uploads/user_guide/config_settings02.png)  ![](https://www.project64-legacy.com/data/uploads/user_guide/app_options_defuult3_small.png)
+
+Options > Settings > Options
+
+    ["Pause emulation when window is not active"](https://github.com/pj64team/Project64-1.6-Plus/wiki/User-Guide#pause-emulation-when-window-is-not-active)
+    ["On loading a ROM go to full screen"](https://github.com/pj64team/Project64-1.6-Plus/wiki/User-Guide#on-loading-a-rom-go-to-full-screen)
+    ["Remember selected cheats"](https://github.com/pj64team/Project64-1.6-Plus/wiki/User-Guide#remember-selected-cheats)
+    ["Hide Advanced Settings"](https://github.com/pj64team/Project64-1.6-Plus/wiki/User-Guide#hide-advanced-settings)
+
+### Pause emulation when window is not active
+
+* default setting: disabled
+* generally recommended setting: user preference!
+
+If enabled, the emulator will pause when it detects that it no longer has focus in Windows. This is useful if you are multitasking and want the emulator to pause whenever you go to another application. (This can also cause issues when using dialogs like still paused when closing them)
+
+If disabled, the emulator will carry on running regardless of whether or not it has focus. Use this if you want Project64 to carry on running in the background while you do something else (you can still keep it always on top with the Always on Top option!). Note that if this option is unchecked the performance of Project64 will probably be lower while focus is lost because of the way Windows handles resources. This is normal and not a fault of Project64.
+
+### On loading a ROM go to full screen
+
+* default setting: disabled
+* generally recommended setting: disabled
+
+If enabled, Project64 will automatically instruct the video plugin to switch to fullscreen once after loading each ROM. This is good (saves you a key press) if you know a game works and doesn't need any configuration changes. You can still return to windowed mode in the usual ways (Escape, ALT+ENTER).
+
+If disabled, games will start windowed. You can switch to fullscreen mode yourself in the usuall ways (Escape, ALT+ENTER, Options menu). This is a little more work (one key press) but recommended, because you can make sure your configuration (particularly graphics plugin tabs) is correct before getting into your game.
+
+Notes:
+
+* The emulator actually goes fullscreen before starting emulation. This is so that plugins/hardware that only work in fullscreen can be supported. If you have such a plugin or hardware then you must enable this option!
+* Don't enable this option with "Start emulation after ROMs are opened" ([Advanced](https://www.project64-legacy.com/manual/app_advanced.html)) disabled! It will go fullscreen but you your games won't start, which could be confusing...
+* The RDB can override this option and prevent automatic fullscreen on a defined status (by default, games with status "Unsupported"). Hopefully it's obvious why this is done; if you don't like it you can either edit the RDB to remove the line from the status definition, or you could change the status of the game(s).
+
+### Remember selected cheats
+
+* default setting: enabled
+* generally recommended setting: enabled (as you have to keep re-enabling after closing the emulator and re-launching)
+
+If enabled, Project64 will save your cheat code selection between sessions. This is for your convenience, and it means that if you close the emulator and go away, then play some hours/weeks/anytime later, the same cheat codes will be applied as before... this is important to keep in mind if your games are acting strangely!
+
+If disabled, the cheat code selection is lost as soon as you load a new ROM, or quit the application, whichever happens first.
+
+### Hide Advanced Settings
+
+* default setting: disabled
+* generally recommended setting: For beginners this maybe should be enabled, but advanced users should leave it disabled.
+
+This is a very important control and new in v1.5. When enabled, most of Project64's other controls are hidden from the user. This is because casual fiddling by inexperienced users tends to result in people getting themselves into a mess. It is therefore highly recommended that new users, people with low technical/emulator expertise, and young children, to give a few examples, use the application with this option enabled - the emulator runs just as well with this on or off!Although somewhat limited!
+
+### Configuration: ROM Selection
+
+
