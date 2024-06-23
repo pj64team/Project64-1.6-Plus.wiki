@@ -1,5 +1,6 @@
 ![](https://www.project64-legacy.com/data/uploads/PJ64Plus_Clear.png)
 
+# Introduction Basics
 
 ## Preparing your system for Project64 1.6 Plus
 
