@@ -572,7 +572,7 @@ All settings on this tab are saved in the registry and apply globally i.e. to al
 
 Rendering:
 
-1. [Adjust game aspect ratio to match yours"](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#adjust-game-aspect-ratio-to-match-yours) (checkbox)
+1. [Adjust game aspect ratio to match yours](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#adjust-game-aspect-ratio-to-match-yours) (checkbox)
 2. [Use legacy pixel pipeline](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#use-legacy-pixel-pipeline) (checkbox)
 3. [Force alpha blending](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#force-alpha-blending) (checkbox)
 4. [Wireframe Rasterization](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#wireframe-rasterization) (checkbox)
