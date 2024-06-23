@@ -290,7 +290,7 @@ If disabled, games will start windowed. You can switch to fullscreen mode yourse
 Notes:
 
 * The emulator actually goes fullscreen before starting emulation. This is so that plugins/hardware that only work in fullscreen can be supported. If you have such a plugin or hardware then you must enable this option!
-* Don't enable this option with "Start emulation after ROMs are opened" ([Advanced](https://www.project64-legacy.com/manual/app_advanced.html)) disabled! It will go fullscreen but you your games won't start, which could be confusing...
+* Don't enable this option with "Start emulation after ROMs are opened" Advanced disabled! It will go fullscreen but you your games won't start, which could be confusing...
 * The RDB can override this option and prevent automatic fullscreen on a defined status (by default, games with status "Unsupported"). Hopefully it's obvious why this is done; if you don't like it you can either edit the RDB to remove the line from the status definition, or you could change the status of the game(s).
 
 ### Remember selected cheats
@@ -331,4 +331,8 @@ The following customisations can be made from within the browser itself:
 * Resize the width of any column by dragging the edge of the column header
 * Sort by any column by clicking inside the column header. You can sort in either direction by repeated clicking.
 
+
+### Configuration: Shell Integration
+
+This tab is only available when [Hide Advanced Settings](https://github.com/pj64team/Project64-1.6-Plus/wiki/User-Guide#hide-advanced-settings) is unchecked!
 
