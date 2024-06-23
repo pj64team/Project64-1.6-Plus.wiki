@@ -331,6 +331,38 @@ The following customisations can be made from within the browser itself:
 * Resize the width of any column by dragging the edge of the column header
 * Sort by any column by clicking inside the column header. You can sort in either direction by repeated clicking.
 
+### Configuring ROM Notes
+
+This tab is only available when [Hide Advanced Settings](https://github.com/pj64team/Project64-1.6-Plus/wiki/User-Guide#hide-advanced-settings) is unchecked!
+
+![](https://www.project64-legacy.com/data/uploads/user_guide/config_settings02.png)  ![](https://www.project64-legacy.com/data/uploads/user_guide/rom_notes_small3.png)
+
+Options > Settings > ROM Notes 
+
+Controls available:
+
+1. ["Rom Status"](https://github.com/pj64team/Project64-1.6-Plus/wiki/User-Guide#rom-status) (menu)
+2. ["Core Note"](https://github.com/pj64team/Project64-1.6-Plus/wiki/User-Guide#core-note) (text box)
+3. ["Plugin Note"](https://github.com/pj64team/Project64-1.6-Plus/wiki/User-Guide#plugin-note) (text box)	
+
+Points
+
+    When you make changes here, you are actually editing the Project64 ROM Database Settings (the file Project64.rds). You can also edit this file directly in a text editor - advanced users only! If you get in a mess, the only way to go back to the supplied settings is to replace Project64.rdb (from the original downloaded archive). There is no "reset to defaults" button or similar.
+
+### Rom Status
+
+This menu shows a list of all the status categories found in the RDS. You may choose any of these. To add or edit categories, you must edit the RDS in a text editor.
+
+### Core Note
+
+This is simply a text field which edits the line Core Note= for the current ROM in the RDS.
+
+### Plugin Note
+
+This is simply a text field which edits the line Plugin Note= for the current ROM in the RDS.
+
+You must refresh the ROM Browser for any changes to any of these fields to take effect.
+
 
 ### Configuration: Shell Integration
 
@@ -360,7 +392,14 @@ Removing ROM file associations from Project64 1.6 Plus
 4. In Windows, you will see your ROM files lose their Project64 Legacy icon.
 5. You cannot now start a game by double clicking a ROM in Windows.
 
+### Configuration: Language
 
+![](https://www.project64-legacy.com/data/uploads/user_guide/lang_1_small.png)
 
+File > Language
+
+The first time Project64 is started, it asks you to choose a language. The choices available depend on the contents of the \Lang folder. You can find them in Lang_Files folder provided. (Rename to Lang if you wish to use languages)
+
+To change languages at a later date, use the Language menu under the File menu in Project64. Simply click an entry in the list and you should see the GUI text update immediately.
 
 
