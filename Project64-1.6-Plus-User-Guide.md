@@ -785,8 +785,8 @@ Compatibility lets you select to trade compatibility for speed of rendering. If 
 There are three options to choose from:
 
 1. [Png](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#PNG) (.png) - (default)
-2. [Bitmap](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide##Bitmap) (.bmp)
-3. [Jpeg](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide##JPEG) (.jpg)
+2. [Bitmap](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#Bitmap) (.bmp)
+3. [Jpeg](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#JPEG) (.jpg)
 
 To take a screenshot you can use System>Screenshot Capture or F3 Shortcut when a game is running.
 
@@ -794,7 +794,7 @@ It is really up to the user to decide which format they prefer for Screenshots, 
 
 ## PNG (.png) PNG or Portable Network Graphics files are a lossless image format. It was designed to replace gif format as gif supported 256 colors unlike PNG which support 16 million colors.
 
-¤¤ Bitmap (.bmp) Bit Map Image file is developed by Microsoft for windows. It is same as TIFF due to lossless, no compression property. Due to BMP being a proprietary format, it is generally recommended to use TIFF files.
+## Bitmap (.bmp) Bit Map Image file is developed by Microsoft for windows. It is same as TIFF due to lossless, no compression property. Due to BMP being a proprietary format, it is generally recommended to use TIFF files.
 
 ## JPEG (.jpg, .jpeg) Joint Photographic Experts Group is a loss-prone (lossy) format in which data is lost to reduce the size of the image. Due to compression, some data is lost but that loss is very less. It is a very common format and is good for digital cameras, non-professional prints, E-Mail, PowerPoint, etc., making it ideal for web use.
 
