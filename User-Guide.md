@@ -3,7 +3,7 @@
 ![](https://www.project64-legacy.com/data/uploads/PJ64Plus_Clear.png)
 
 
-## Preparing your system for Project64 1.6 Plus
+# Preparing your system for Project64 1.6 Plus
 
 To prepare your system for Project64 1.6 Plus Ideally do this before you start using Project64, if you haven't, please read this page now anyway.
 
@@ -19,7 +19,7 @@ Make sure you have a clean and stable system, which means:
 If you know your PC is not stable generally (maybe it locks up occasionally while playing PC games, or applications quit or crash for no apparent reason), stop right here and get it fixed! The emulator pushes system components hard and although it will not cause any damage, any existing stability problems that your PC may have are likely to show up when you start using the emulator.
 
 
-### What is included in the package release
+# What is included in the package release
 
 In simple terms, you get:
 
@@ -47,7 +47,7 @@ In simple terms, you get:
 
 You do not get any games included! Please oo not ask us for games! 
 
-### Standard Installation
+# Standard Installation
 
 Since you are reading this, you've probably done this already, but it will included here for the sake of completeness.
 
@@ -60,8 +60,7 @@ Project64 1.6 Plus is provided as a zip file. This is very simple, as there is n
 
 All the necessary files to get you started and playing N64 games are included apart from the games themselves.
 
-
-### Installing games (ROMs)
+# Installing games (ROMs)
 
 N. B. There are no games supplied with Project64! It is your responsibility to acquire games.
 The Project64 team cannot help you find commercial games, for legal reasons. Requests for ROMs are not welcome in official Project64 areas of the Internet.
@@ -80,7 +79,7 @@ Points:
 - There is no practical limit AFAIK to the number of ROMs you can have in your folder(s), except for the amount of storage space you have.
 - Having zipped ROMs does not effect the speed a game runs at, only the loading time (which may actually be faster, depending on your system).
 
-### Backing Up Project64 1.6 Plus
+# Backing Up Project64 1.6 Plus
 
 If you want to backup your Project64 installation (before formatting your hard drive for example) or move your Project64 installation to another computer etc., you need to know where all your personal settings are stored.
 
@@ -102,7 +101,7 @@ Don't forget to also backup:
 - Any ROM files you may have put in your Project64 folder. 
 
 
-### Uninstalling or Reinstalling Project64 1.6 Plus
+# Uninstalling or Reinstalling Project64 1.6 Plus
 
 As mentioned during installation, Project64 does not have an install program. But it does have the ability to uninstall application settings via the Main Window Help/Uninstall Application Settings (This will removed all Project64 settings from the registry and delete the Project64.cache file) & Help/Uninstall Jabo Plugin Settings (This will removed all Jabo settings from the registry).
 
@@ -140,7 +139,7 @@ You may need to restart your system for the file associations to clear (if you w
 
 A re-installation of Project64 is just as easy to install, except that you carry out by launching Project64 1.6 Plus.exe and going through the set-up process again.
 
-### Selecting Plugins
+# Selecting Plugins
  
 ![](https://www.project64-legacy.com/data/uploads/user_guide/config_settings02.png)  ![](https://www.project64-legacy.com/data/uploads/user_guide/plugins_small3.png)
 
@@ -169,7 +168,7 @@ After reading those sections, if none of the reasons to change plugins apply to 
 
 Each plugin type has an "About" button next to the menu. When pressed, this opens a dialogue from the selected the plugin, which the author of that plugin may use to display information such as his name, the version etc. (It is not compulsory for a plugin author to provide an About box, if not the button will be greyed out - it also not compulsory to provide a configuration dialog - if not, the appropriate menu item will be greyed out).
 
-### Video Plugin Selection
+# Video Plugin Selection
 
 Points:
 
@@ -181,7 +180,7 @@ Choose a non-default video plugin if:
 * if a 3rd party plugin better supports your (probably legacy) hardware
 * video plugins are extremely complicated, there could be many reasons why you would want to change.
 
-### Audio Plugin Selection
+# Audio Plugin Selection
 
 Points
 
@@ -202,7 +201,7 @@ Assuming all those capabilities are available in another plugin.
 
  Note that some games will not work with a dummy sound plugin selected, for technical reasons. For compatibility it is better to simply turn the volume all the way down.
 
-### Input plugin selection
+# Input plugin selection
 
 Points
 
@@ -222,7 +221,7 @@ Choose a non-default input plugin if:
 
 Assuming all those capabilities are available in another plugin.
 
-### RSP plugin selection
+## RSP plugin selection
 
 Points:
 
@@ -236,7 +235,7 @@ Saving your plugin selection
 
 After making your plugin selection, press OK. If a ROM is currently running, you will be prompted to reset the ROM, because plugins cannot be changed during execution. If you don't want to lose your game position, answer No, save your game, and go back to the configuration. Otherwise, answer Yes. Project64 will immediately attempt to initialise all the plugins, if this is successful the game will boot with the new plugin selection. Your plugin selection is permanently saved by Project64 until you go back to the configuration and change it. If any plugin fails to initialise, you will receive an error message to this effect - consult the plugin documentation for help with 3rd party plugins.
 
-### Configuration: Directories
+## Configuration: Directories
 
 ![](https://www.project64-legacy.com/data/uploads/user_guide/config_settings02.png)  ![](https://www.project64-legacy.com/data/uploads/user_guide/directories_small3.png)
 
@@ -259,7 +258,7 @@ You can either type a path in directly, or browse to a folder by pushing the "..
 Press OK to save your changes.
 
 
-### Configuration: Options
+## Configuration: Options
 
 ![](https://www.project64-legacy.com/data/uploads/user_guide/config_settings02.png)  ![](https://www.project64-legacy.com/data/uploads/user_guide/app_options_defuult3_small.png)
 
@@ -269,7 +268,8 @@ Options > Settings > Options
 2. [On loading a ROM go to full screen](https://github.com/pj64team/Project64-1.6-Plus/wiki/User-Guide#on-loading-a-rom-go-to-full-screen)
 3. [Remember selected cheats](https://github.com/pj64team/Project64-1.6-Plus/wiki/User-Guide#remember-selected-cheats)
 4. [Hide Advanced Settings](https://github.com/pj64team/Project64-1.6-Plus/wiki/User-Guide#hide-advanced-settings)
-### Pause emulation when window is not active
+
+## Pause emulation when window is not active
 
 * default setting: disabled
 * generally recommended setting: user preference!
@@ -278,7 +278,7 @@ If enabled, the emulator will pause when it detects that it no longer has focus 
 
 If disabled, the emulator will carry on running regardless of whether or not it has focus. Use this if you want Project64 to carry on running in the background while you do something else (you can still keep it always on top with the Always on Top option!). Note that if this option is unchecked the performance of Project64 will probably be lower while focus is lost because of the way Windows handles resources. This is normal and not a fault of Project64.
 
-### On loading a ROM go to full screen
+## On loading a ROM go to full screen
 
 * default setting: disabled
 * generally recommended setting: disabled
@@ -293,7 +293,7 @@ Notes:
 * Don't enable this option with "Start emulation after ROMs are opened" Advanced disabled! It will go fullscreen but you your games won't start, which could be confusing...
 * The RDB can override this option and prevent automatic fullscreen on a defined status (by default, games with status "Unsupported"). Hopefully it's obvious why this is done; if you don't like it you can either edit the RDB to remove the line from the status definition, or you could change the status of the game(s).
 
-### Remember selected cheats
+## Remember selected cheats
 
 * default setting: enabled
 * generally recommended setting: enabled (as you have to keep re-enabling after closing the emulator and re-launching)
@@ -302,7 +302,7 @@ If enabled, Project64 will save your cheat code selection between sessions. This
 
 If disabled, the cheat code selection is lost as soon as you load a new ROM, or quit the application, whichever happens first.
 
-### Hide Advanced Settings
+## Hide Advanced Settings
 
 * default setting: disabled
 * generally recommended setting: For beginners this maybe should be enabled, but advanced users should leave it disabled.
