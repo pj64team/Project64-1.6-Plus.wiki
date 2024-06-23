@@ -411,7 +411,7 @@ Options > Settings > Plugins > Video (graphics) plugins:
 
 Here you can select between Jabo or icepir8 Video  Plugins.
 
-## Configuration: Jabo's Direct3D8 Grapichs plugin
+# Configuration: Jabo's Direct3D8 Grapichs plugin
 
 
 ![](https://www.project64-legacy.com/data/uploads/user_guide/config_gfx2.png)  ![](https://www.project64-legacy.com/data/uploads/user_guide/jabo_d3d8_Plus_small3.png)
