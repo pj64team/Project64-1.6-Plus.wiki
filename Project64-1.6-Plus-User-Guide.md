@@ -1045,7 +1045,7 @@ If you mute and then click OK and close however, when you next load and un-check
 
 ![](https://www.project64-legacy.com/data/uploads/user_guide/azi2_small.png)
 
-### Buffer Options
+### [Buffer Options] (https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#buffer-options-1)
 
 1. [Prevent Buffer Overruns](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#prevent-buffer-overruns)
 2. [Force Old Audio Sync](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#force-old-audio-sync)
@@ -1059,9 +1059,9 @@ If you mute and then click OK and close however, when you next load and un-check
 
 ### Playback Tweaks
 
-1. [Frequency](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#frequency) (Greyed out)
-2. [Disallow Thread Yielding DSB](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#disallow-thread-yielding-dsb) (Checkbox)
-3. [Disallow Thread Yielding XA2](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#disallow-thread-yielding-xa2) (Checkbox)
+1. [Frequency] (https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#frequency) (Greyed out)
+2. [Disallow Thread Yielding DSB] (https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#disallow-thread-yielding-dsb) (Checkbox)
+3. [Disallow Thread Yielding XA2] (https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#disallow-thread-yielding-xa2) (Checkbox)
 
 ## Buffer Options
 
