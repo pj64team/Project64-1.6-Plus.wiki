@@ -1049,9 +1049,9 @@ If you mute and then click OK and close however, when you next load and un-check
 
 1. [Prevent Buffer Overruns](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#prevent-buffer-overruns)
 2. [Force Old Audio Sync](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#force-old-audio-sync)
-3. [Buffer FPS] (https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#buffer-fps) (Slider)
-4. [Backend FPS] (https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#backend-fps) (Slider)
-5. [Buffers] (https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#buffers) (Slider)
+3. [Buffer FPS](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#buffer-fps) (Slider)
+4. [Backend FPS](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#backend-fps) (Slider)
+5. [Buffers](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#buffers) (Slider)
 
 ## [Emulation Options](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#emulation-options)
 
