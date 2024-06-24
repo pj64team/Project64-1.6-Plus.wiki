@@ -1919,11 +1919,11 @@ Now click on the checkbox left of that cheat to enable it.
 
 ![](https://www.project64-legacy.com/data/uploads/user_guide/cheat_8_small.png) ![](https://www.project64-legacy.com/data/uploads/user_guide/cheat_9_small.png)
 
-Cheats with a + at the left hand side of the name is a Tree or Grouping of many cheats under the same section. Click on the + and it will open that section to then select whatever you would like to. You just do what we did before and click on the check box to enable your selection.
+Cheats with a + at the left hand side of the name is a Tree or Grouping of many cheats under the same section. Click on the + and it will open that section to then select whatever you would like to. Just do what you did before and click on the check box to enable your selection.
 
  ![](https://www.project64-legacy.com/data/uploads/user_guide/cheat_10_small.png)  ![](https://www.project64-legacy.com/data/uploads/user_guide/cheat_11_small.png)
 
 
-For cheats with just a check box, simple click on the cheat you would like to enable and then when you are done, click on or the top right hand side X to close.
+For cheats with just a check box, simply click on the cheat you would like to enable and then when you are done, click on the top right hand side X to close the menu.
 
-If you wanted to disable all cheats for a game, just open the cheat menu and clikc on the Unmark all button and then close the menu.
+If you wanted to disable all cheats for a game, just open the cheat menu and click on the Unmark all button and then close the menu.
