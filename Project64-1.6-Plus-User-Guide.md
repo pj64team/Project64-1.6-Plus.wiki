@@ -1280,7 +1280,7 @@ This page covers configuration of N-Rage Legacy Input 1.6.2 plugin.
 
 Because the input plugin has so many options, they have been divided by the plugins tabs, config. dialogue. To access all tabs, you must uncheck the Hide Advance Settings checkbox.
 
-[Controls](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#n-rage-legacy-input-configuration---controls-tab) | [Devices](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#devices-configuration) | [Modifiers](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#modifiers-configurations) | [Controller Pak](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#controller-paks-configuration) | [Shortcuts](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#shortcuts)
+[Controls](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#n-rage-legacy-input-controls-tab) | [Devices](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#n-rage-legacy-input-devices-tab) | [Modifiers](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#modifiers-configurations) | [Controller Pak](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#controller-paks-configuration) | [Shortcuts](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#shortcuts)
 
 ## N-Rage Legacy Input Controls Tab
 
@@ -1348,7 +1348,7 @@ Keyboard Absolute X and Y are a different way of handling N64 analog stick input
 
 Finally, Gamepad Deadzone controls how far you can move a gamepad control before it registers as having moved. If you're using a high quality gamepad, you can theoretically move this to 0%. If your character is having spasms without you touching the controller, set this higher. Setting it too high sacrifices fine grain control, making it harder to sneak around in games that require you to press the joystick just a little bit.
 
-## N-Rage Legacy Input Configuration - Modifiers Tab
+## N-Rage Legacy Input Modifiers Tab
 
 ![](https://www.project64-legacy.com/data/uploads/user_guide/NRage_Legacy_Input_Modifiers.png)
 
