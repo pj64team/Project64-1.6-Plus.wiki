@@ -1284,7 +1284,7 @@ Because the input plugin has so many options, they have been divided by the plug
 
 ## N-Rage Legacy Input Configuration - Controls Tab
 
-![](https://www.project64-legacy.com/data/uploads/user_guide/NRage_Legacy_Input_Controls_small.png)
+![](https://www.project64-legacy.com/data/uploads/user_guide/NRage_Legacy_Input_Controls.png)
 
 
 ### Basic Configuration
