@@ -1,4 +1,4 @@
-![](https://www.project64-legacy.com/data/uploads/PJ64Plus_Clear.png)
+¨![](https://www.project64-legacy.com/data/uploads/PJ64Plus_Clear.png)
 
 # Introduction Basics
 
@@ -1028,7 +1028,7 @@ By default the XAudio2 Driver is selected. But the user can use any option via a
 
 ## Volume
 
-* default setting: 50%
+* default setting: 100%
 * generally recommended setting: user preference!
 
  It's function should be fairly obvious. You can use the Up and Down arrows and Page Up and Page Down keys and Mousewheel as shortcuts. Setting all the way down is equivalent to muting the emulator.
