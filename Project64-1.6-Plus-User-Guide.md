@@ -1133,12 +1133,12 @@ This page covers configuration of Jabo's Legacy DirectInput 1.6 Plus plugin.
 2. [Game Device](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#game-device) (drop down box)
 3. [deadzone of X%](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#deadzone-of-x) (slider)
 4. [Plugged In](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#plugged-in) (checkbox)
-5. [Controller Pak](https://www.project64-legacy.com/manual/config_jabo_direct_input.html#o5) (drop down box)
-6. [Range](https://www.project64-legacy.com/manual/config_jabo_direct_input.html#o5) (drop down box)
-7. [Load Profile](https://www.project64-legacy.com/manual/config_jabo_direct_input.html#o6) (button)
-8. [Save Profile](https://www.project64-legacy.com/manual/config_jabo_direct_input.html#o7) (button)
-9. [Defaults](https://www.project64-legacy.com/manual/config_jabo_direct_input.html#default) (button)
-10. [Setup](https://www.project64-legacy.com/manual/config_jabo_direct_input.html#default) (button)
+5. [Controller Pak](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#controller-pak) (drop down box)
+6. [Range](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#range) (drop down box)
+7. [Load Profile](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#load-profile) (button)
+8. [Save Profile](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#save-profile) (button)
+9. [Defaults](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#default) (button)
+10. [Setup](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#setup) (button)
 
 ### Player1|Player2|Player3|Player4
 
