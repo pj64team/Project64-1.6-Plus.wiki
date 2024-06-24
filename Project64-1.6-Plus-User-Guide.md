@@ -1146,8 +1146,8 @@ The system supports four independant simultaneous sets of input, select the one 
 
 ### Game Device
 
-    default setting: None
-    generally recommended setting: whichever input device (gamepad etc.) you wish the current player to use!
+* default setting: None
+* generally recommended setting: whichever input device (gamepad etc.) you wish the current player to use!
 
 ### deadzone of X%
 
