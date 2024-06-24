@@ -1327,3 +1327,97 @@ Real N64 Range also emulates a quirk of the physical N64 controller. The range o
 
 Finally, you'll see Config 1 and Config 2 bubbles. For the analog stick (and only the analog stick) you can set two different controls and switch between them with modifiers. We'll discuss how this can be useful later on in the Modifiers section. If you're not using modifiers, just make sure it's set to Config 1.
 
+## N-Rage Legacy Input Configuration - Devices Tab
+
+![](https://www.project64-legacy.com/data/uploads/user_guide/NRage_Legacy_Input_Devices.png)
+
+
+### Devices Configuration
+
+This tab lets you set some device-specific settings. You can leave it alone, or you can tweak things. Here's what each slider and button does.
+
+Mouse Sensitivity X and Y adjust how sensitive the mouse is in each direction. People who want a small movement of the mouse to translate to a large movement on screen should move these sliders to the right. People who want a less twitchy mouse should move them to the left.
+
+The bubbles for Deadpan, Buffered, and Absolute take a bit of explanation. Each changes how the mouse inputs are translated to joystick inputs.
+
+Deadpan: the joystick is set off-center as long as the mouse is in motion. As soon as you stop moving the mouse, the joystick immediately centers itself.
+Buffered: similar to deadpan, except that large mouse movements are "distributed" over several frames. It works quite well for first-person shooters, but tends to feel more "drifty" than a native PC game. This is the default.
+Absolute: an imaginary "center point" is chosen. Moving the mouse away from this point holds the joystick in that direction. If you're moving an onscreen cursor (like the aiming mode of GoldenEye) you want to use this mode.
+
+Keyboard Absolute X and Y are a different way of handling N64 analog stick inputs. Normally, the joystick is held in a direction as long as you press the keyboard key. Using Absolute Keyboard settings, the keys will control the absolute position of the joystick. This means if you hold the "right" key for a while, the virtual N64 joystick moves to the right. When you let go, it stays there. To move it back to the center, you have to press and hold the "left" key for a short time (but if you hold it too long, the joystick will be pressed left).
+
+Finally, Gamepad Deadzone controls how far you can move a gamepad control before it registers as having moved. If you're using a high quality gamepad, you can theoretically move this to 0%. If your character is having spasms without you touching the controller, set this higher. Setting it too high sacrifices fine grain control, making it harder to sneak around in games that require you to press the joystick just a little bit.
+
+## N-Rage Legacy Input Configuration - Modifiers Tab
+
+![](https://www.project64-legacy.com/data/uploads/user_guide/NRage_Legacy_Input_Modifiers.png)
+
+### Modifiers Configuration
+
+This tab can be a bit confusing, but allows you to do very powerful things once you figure it out.
+
+At first, everything will be grayed out except New Modifier and Delete Modifier . Let's start by playing around a bit.
+
+New Modifier creates a modifier, obviously. So let's try that. Click it once. Now select the modifier you've just created. The right half labelled "Adjust Modifier " should activate to let you know you've selected a modifier. It should look like this:
+
+![](https://www.project64-legacy.com/data/uploads/user_guide/NRage_Legacy_Input_Modifiers_None.png)
+
+Okay, we've got a modifier, but it's not assigned to any key and it doesn't do anything. Let's take a look at what we can change.
+
+First off, there's the "Assign Mod " button. This lets us bind a key to the modifier. It works exactly like binding a button in the Controls tab.
+
+Then there's Mod Type , which is now set to "None". This lets you select different types of modifiers; we'll get into this shortly.
+
+To the right of that is a checkbox marked "Toggle". If this is unchecked, the modifier will only activate as long as the button is held down. If it is checked, one press of the button will activate it and the next will deactivate it.
+
+Below that is the Apply Changes button. If you change anything in the Adjust Modifier panel, you must click Apply Changes for the changes to take effect. Before selecting another modifier, or selecting another tab, or clicking Save, make sure that you've applied the changes! When you apply changes, the list of modifiers will update to let you know that the changes took effect.
+
+Reset will revert all changes to the modifier since you've pressed the "Apply Changes" button. It has the same effect as deselecting the modifier from the list and selecting it again.
+
+Here are the types of Modifiers and what they do:
+
+Movement: lets you set a multiplier for analog stick movements, or invert axes
+Macro: lets you press multiple N64 buttons and/or axes with one input, and also lets you create rapid-fire buttons
+Configuration: lets you change N64 analog stick configurations. You can switch between Config 1 and Config 2 (from the Controls tab). The "Switch ?-Mode" under "Mouse" switches between Buffered and Absolute mouse modes (under Devices), and the "Switch ?-Mode" under "Keyboard" toggles Absolute Keyboard modes.
+
+Let's try something. Select the new modifier that we created before. Assign the modifier to the "Shift" key, set the mod type to Configuration, and toggle the "Switch X-mode" and "Switch Y-mode" buttons. Now hit Apply Changes. If you've done it right, the modifier in the list should change to match, and it should look like this:
+
+![](https://www.project64-legacy.com/data/uploads/user_guide/NRage_Legacy_Input_Modifiers_Config.png)
+
+What we've done is created a modifier that when held down will change the mouse mode from Buffered to Absolute, and when released will change it back. I use this modifier (along with the R-trigger assigned to the same Shift key) in Perfect Dark, so that when I hold down the "aim" key I can use the mouse to target a point on the screen. It makes sniping a breeze.
+
+Modifiers let you do things like bind a keyboard key AND a gamepad button to the same N64 button (bind one in Controls and create a Macro Modifier for the other). There are no limits on how many modifiers you can have bound to a single key or button, but you are limited to a maximum of 255 modifiers total per controller. There are a lot of things you can do with modifiers, and I'll leave it up to you to experiment!
+
+## N-Rage Legacy Input Configuration - Controller Paks Tab
+
+![](https://www.project64-legacy.com/data/uploads/user_guide/NRage_Legacy_Input_Controller_Pak_1.png)
+
+### Controller Paks Configuration
+
+One of the coolest features on the original N64 was the addition of modules that plugged into a port on the bottom of each controller. NRage DirectInput natively supports Memory Paks, the Rumble Pak, and the Transfer Pak; it also should support any pak through a real N64 controller hooked up to your computer through an Adaptoid. You can select the type of controller pak you want the emulator to see as plugged in to your controller.
+
+There is one setting common to all controller paks, and that is the "RawMode " checkbox. If this is checked, it means that the NRage plugin will handle all controller pak data. If it is not checked, it means that your N64 emulator is responsible for handling all controller pak data. Most people will want to leave this checked. It is also probably a very bad idea to toggle this while a game is running, so if you do want to change it, use a save state, stop emulation, and then change it.
+
+If "RawMode" is unchecked, you won't be able to set anything here besides the pak type. If it's checked, you'll see some options for the pak type you've selected (if you've selected one).
+
+None means that no pak will be plugged in. The N64 will see that there is no peripheral connected to the controller.
+
+![](https://www.project64-legacy.com/data/uploads/user_guide/NRage_Legacy_Input_Controller_Pak_2.png)
+
+#### Mem Pak
+
+Mem Pak lets you choose a memory pak directory, choose a mempak (by clicking on it in the list), create new mempaks in the selected directory, and delete mempaks. If you select a mempak in the box on the left, the box on the right will show what savegames are present on that pak, as well as how many blocks each one uses (out of a maximum 123 blocks) and the region of the game that saved it. In the example above, I've selected a mempak with Japanese savegames; as you can see, the names still show up properly. Format MemPak will completely erase the mempak, so be careful. The other three buttons allow you to export and import "notes" in a64 format, and also delete them. A "note" is like a game save file on a mempak; each mempak can have at most 16 notes. Be aware that a few games have certain expectations about their savegames being stored in a certain order or in a set. Messing around with individual notes shouldn't cause problems in most cases, but has the potential to crash games and at worst delete your savegames; to be safe, make a backup of your mempak file before you try to modify it.
+
+![](https://www.project64-legacy.com/data/uploads/user_guide/NRage_Legacy_Input_Controller_Pak_3.png)
+
+#### Rumble Pak
+
+Rumble Pak lets you set options for force feedback, if you have a device that supports it. The drop-down list will show any detected force feedback devices compatible with DirectInput. As you can see from the picture, if you haven't selected a compatible device then only Visual Rumble can be toggled. After selecting a device, the relevant options will become available. Constant Force uses one fixed value for the rumble strength, while Ramp Force starts with a fixed value and quickly drops off. "Constant Force" is closer to the original N64 controller, but some people like the feel of "Ramp Force" better. Direct Rumble will only be enabled if you have an Adaptoid plugged in, and sends rumble commands directly to the Adaptoid driver; if you're using a real N64 controller, you should use this or set the pak type to Adaptoid. The "Visual Rumble" tickbox flashes the LEDs on your keyboard if possible when a rumble command is sent by the N64. Rumble Strength sets the relative strength of the controller rumble, and Test Rumble tries to send a rumble command to make sure your controller is set up properly. DirectInput force feedback can be a bit quirky, so if you have trouble please see the separate troubleshooting section
+
+![](https://www.project64-legacy.com/data/uploads/user_guide/NRage_Legacy_Input_Controller_Pak_4.png)
+
+#### Transfer Pak
+
+Transfer Pak lets you choose Gameboy files for transfer pak emulation. The transfer pak is used to allow you to load character data or enable special features in certain N64 games. Select matching ROM (Gameboy cart) and RAM (savedata) files. For some games, like Perfect Dark, you only need the ROM, but for games that read character data you will need both, because the N64 game reads from the ROM header to figure out what game pak you have plugged in. You will need to use a separate Gameboy emulator to play the Gameboy games (and they should create the RAM files when they first run.) Transfer pak emulation works quite well, but as with memory pak files you should always keep backups, just in case.
+
+Adaptoid Pak will only appear if you have an Adaptoid plugged in when the configuration screen is opened. It lets you use your real N64 controller with real native paks. Why wouldn't you just use the Adaptoid plugin built into your emulator? Well, because with NRage you can use an Adaptoid on controller 1, a PC gamepad on controller 2, and a keyboard and mouse on controller 3.
