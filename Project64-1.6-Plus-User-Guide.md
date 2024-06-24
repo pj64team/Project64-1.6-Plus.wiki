@@ -1445,7 +1445,7 @@ There are two RSP plugins provided with Project64 Legacy, which contains two cor
 
 ### Reality Signal Processor plugin
 
-![](https://www.project64-legacy.com/data/uploads/user_guide/config_rsp2.png)  ![](https://www.project64-legacy.com/data/uploads/user_guide/Jabo_RSP_small.png)
+![](https://www.project64-legacy.com/data/uploads/user_guide/config_rsp2.png)  ![](https://www.project64-legacy.com/data/uploads/user_guide/Jabo_RSP.png)
 
 Options > Configure RSP Plugin
 
