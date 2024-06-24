@@ -1748,23 +1748,23 @@ There are several ways to start a game in Project64 Legacy:
 1. [The ROM Browser](https://www.project64-legacy.com/manual/start_stop_reset_games.html#browser)
 2. [File > Open ROM](https://www.project64-legacy.com/manual/start_stop_reset_games.html#file_open)
 3. [Recent ROM menu](https://www.project64-legacy.com/manual/start_stop_reset_games.html#recent)
-4. [Shell integration](https://www.project64-legacy.com/manual/start_stop_reset_games.html#shell)
+4. [ROM Shell integration](https://www.project64-legacy.com/manual/start_stop_reset_games.html#shell)
 
-The ROM Browser
+### The ROM Browser
 
 This is the generally recommended method of starting games, for many reasons, [read about the ROM Browser here](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#using-the-rom-browser).
 
-File > Open ROM
+### File > Open ROM
 
 It is possible to use a standard Windows file open dialogue to start games. Go File > Open ROM, browse to your ROM file and double click the file - with the default settings the game will load and emulation will start automatically. If you are using this method, you won't have the feedback provided by the Browser, so you should be sure that you are opening a supported game and be aware of possible issues etc.
 
-Recent ROM menu
+### Recent ROM menu
 
 Most users will have a small number of games that they play regularly. To make it easy for you to access these games without wading through all your games, Project64 Legacy saves a list of the most recently opened ROMs in the File menu, under "Recent ROMs". Every time a game is started, (unless it's already the most recent) it's added to the top of the list, and the others are all pushed down one place, so the most recent game will always be at the top, the second most recent second in the list, and so on.
 
 By default the list shows 10 most recently started games, but this is [adjustable](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#configuration-rom-selection)
 
-Shell integration
+### ROM Shell integration
 
 If you have [associated your ROM files with Project64 1.6 Plus](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#configuration-shell-integration) you can start a game simply by double clicking the ROM file you want to start in Windows Explorer. Project64 will start and load the appropriate ROM automatically, bypassing the Project64 1.6 Plus ROM Browser.
 Stopping & changing games
@@ -1777,7 +1777,6 @@ If you want to play a different game,you can go back to the ROM browser to make 
 Resetting games
 
 In case you are not familiar with the N64 console, it has a reset button. Pressing this is equivalent to turning the power off and back on - it's just smoother and quicker. Of course there is no direct power button equivalent on Project64, but the reset is emulated - go System > Reset ROM.
-
 Keyboard shortcut: F1
 
 Some points to note about reset
