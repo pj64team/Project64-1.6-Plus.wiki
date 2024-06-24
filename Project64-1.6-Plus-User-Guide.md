@@ -358,11 +358,11 @@ Options > Settings > Advanced
 * default setting: Recompiler
 * generally recommended setting: Recompiler (should not matter if using RDS)
 
-Setting explained under [ROM Settings](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#). This setting can be overriden on a per-ROM basis (by the RDS, see [ROM settings](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#), if [Overwrite default settings with ones from RDB?](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#) is enabled and a value is set in the RDS - this control will then be ignored.
+Setting explained under [ROM Settings](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#configuration-rom-settings). This setting can be overriden on a per-ROM basis (by the RDS, see [ROM settings](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#configuration-rom-settings), if [Overwrite default settings with ones from RDB?](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#) is enabled and a value is set in the RDS - this control will then be ignored.
 
 Notes:
 
-* Project64 1.6 Plus was only tested extensively on the Recompiler, with the Interpreter used as a backup if the Recompiler failed - if you set this to Interpreter, there is a (small but real) chance that some games with not work - be prepared to put games back to using the Recompiler on a [per ROM basis](https://www.project64-legacy.com/manual/app_rom_settings.html).
+* Project64 1.6 Plus was only tested extensively on the Recompiler, with the Interpreter used as a backup if the Recompiler failed - if you set this to Interpreter, there is a (small but real) chance that some games with not work - be prepared to put games back to using the Recompiler on a [per ROM basis](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#configuration-rom-settings).
 
 This is almost always set by the RDS, therefore this control is not normally used.
 
@@ -371,7 +371,7 @@ This is almost always set by the RDS, therefore this control is not normally use
 * default setting: Check Memory Advance
 * generally recommended setting: Check Memory Advance (should not matter if using RDS)
 
-Setting explained under [ROM Settings](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#). This setting can be overriden on a per-ROM basis (by the RDB, see [ROM settings](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#)), if [Overwrite default settings with ones from RDB?](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#) is enabled and a value is set in the RDS - this control will then be ignored.
+Setting explained under [ROM Settings](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#configuration-rom-settings). This setting can be overriden on a per-ROM basis (by the RDB, see [ROM settings](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#configuration-rom-settings)), if [Overwrite default settings with ones from RDB?](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#) is enabled and a value is set in the RDS - this control will then be ignored.
 
 Self.-mod code method is almost always set by the RDB because the optimal value should be known by the RDB author. It won't be set (in Official files) if the RDB author couldn't determine the correct value (prompting you to find it yourself). Therefore it should not matter what you set this control to.
 
@@ -448,23 +448,23 @@ This page covers configuration of the core for each individual ROM. Some of thes
 
 [General Settings:](https://www.project64-legacy.com/manual/app_rom_settings.html#General_Settings)
 
-    ["CPU core style"](https://www.project64-legacy.com/manual/app_rom_settings.html#o1)
-    ["Memory size"](https://www.project64-legacy.com/manual/app_rom_settings.html#o2)
-    ["Default save type"](https://www.project64-legacy.com/manual/app_rom_settings.html#o3)
-    "[Counter Factor"](https://www.project64-legacy.com/manual/app_rom_settings.html#o4)
-    ["Vertical Interrupts per Second"](https://www.project64-legacy.com/manual/app_rom_settings.html#o5)
-    ["Emulate AI"](https://www.project64-legacy.com/manual/app_rom_settings.html#o6)
-    ["Use TLB"](https://www.project64-legacy.com/manual/app_rom_settings.html#o7)
-    ["RSP Audo Signal"](https://www.project64-legacy.com/manual/app_rom_settings.html#o8)
-    ["Delay SI interrupt"](https://www.project64-legacy.com/manual/app_rom_settings.html#o9)
+1. [CPU core style](https://www.project64-legacy.com/manual/app_rom_settings.html#o1)
+2. [Memory size](https://www.project64-legacy.com/manual/app_rom_settings.html#o2)
+3. [Default save type](https://www.project64-legacy.com/manual/app_rom_settings.html#o3)
+4. [Counter Factor](https://www.project64-legacy.com/manual/app_rom_settings.html#o4)
+5. [Vertical Interrupts per Second](https://www.project64-legacy.com/manual/app_rom_settings.html#o5)
+6. [Emulate AI](https://www.project64-legacy.com/manual/app_rom_settings.html#o6)
+7. [Use TLB](https://www.project64-legacy.com/manual/app_rom_settings.html#o7)
+8. [RSP Audo Signal](https://www.project64-legacy.com/manual/app_rom_settings.html#o8)
+9. [Delay SI interrupt](https://www.project64-legacy.com/manual/app_rom_settings.html#o9)
 
 Recopiler Settings:
 
-    ["Self -mod. code method"](https://www.project64-legacy.com/manual/app_rom_settings.html#r1)
-   [ "Advanced Block Linking"](https://www.project64-legacy.com/manual/app_rom_settings.html#r2)
-   [ "Larger Compiler Buffer"](https://www.project64-legacy.com/manual/app_rom_settings.html#r3)
-    ["SP Hack"](https://www.project64-legacy.com/manual/app_rom_settings.html#r4)
-   [ "Register Caching"](https://www.project64-legacy.com/manual/app_rom_settings.html#r5)
+1. [Self-mod code method](https://www.project64-legacy.com/manual/app_rom_settings.html#r1)
+2. [Advanced Block Linking](https://www.project64-legacy.com/manual/app_rom_settings.html#r2)
+3. [Larger Compiler Buffer](https://www.project64-legacy.com/manual/app_rom_settings.html#r3)
+4. [SP Hack](https://www.project64-legacy.com/manual/app_rom_settings.html#r4)
+5. [Register Caching](https://www.project64-legacy.com/manual/app_rom_settings.html#r5)
 
 Points
 
@@ -2102,7 +2102,7 @@ This type of problem refers to an actual crash or hang in the Project64 applicat
 This type of error refers to an error in the Project64 application or plugin(s) that is handled succesfuly by the application or plugin error handlers. a good example of this is the "UnHandled OpCode" error (OK, the OpCode itself is unhandled, but the situation is handled - you can end emulation, reboot the game, or play another game, without Project64 crashing). Another example is a graphics Access Violation. This type of error neary always indicates a bug or a configuration error in the emulator.
 
 * Are you running a supported game with the correct ROM settings? Almost any game will crash without the correct configuration.
-* Anything you can do to improve core security ([ROM Settings](https://www.project64-legacy.com/manual/app_rom_settings.html)) may prevent the problem
+* Anything you can do to improve core security ([ROM Settings](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#configuration-rom-settings) may prevent the problem
 
 ### Troubleshooting speed problems
 
