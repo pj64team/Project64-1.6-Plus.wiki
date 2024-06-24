@@ -1280,7 +1280,7 @@ This page covers configuration of N-Rage Legacy Input 1.6.2 plugin.
 
 Because the input plugin has so many options, they have been divided by the plugins tabs, config. dialogue. To access all tabs, you must uncheck the Hide Advance Settings checkbox.
 
-[Controls](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#controls) | [Devices] (https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#devices] | [Modifiers](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#modifiers) | [Controller Pak](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#controller-pak) | [Shortcuts](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#shortcuts)
+[Controls](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#n-rage-legacy-input-configuration---controls-tab) | [Devices](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#devices-configuration) | [Modifiers](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#modifiers-configurations) | [Controller Pak](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#controller-paks-configuration) | [Shortcuts](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#shortcuts)
 
 ## N-Rage Legacy Input Configuration - Controls Tab
 
@@ -1421,3 +1421,14 @@ Rumble Pak lets you set options for force feedback, if you have a device that su
 Transfer Pak lets you choose Gameboy files for transfer pak emulation. The transfer pak is used to allow you to load character data or enable special features in certain N64 games. Select matching ROM (Gameboy cart) and RAM (savedata) files. For some games, like Perfect Dark, you only need the ROM, but for games that read character data you will need both, because the N64 game reads from the ROM header to figure out what game pak you have plugged in. You will need to use a separate Gameboy emulator to play the Gameboy games (and they should create the RAM files when they first run.) Transfer pak emulation works quite well, but as with memory pak files you should always keep backups, just in case.
 
 Adaptoid Pak will only appear if you have an Adaptoid plugged in when the configuration screen is opened. It lets you use your real N64 controller with real native paks. Why wouldn't you just use the Adaptoid plugin built into your emulator? Well, because with NRage you can use an Adaptoid on controller 1, a PC gamepad on controller 2, and a keyboard and mouse on controller 3.
+
+## N-Rage Legacy Input Configuration - Shortcuts Tab
+
+![](https://www.project64-legacy.com/data/uploads/user_guide/NRage_Legacy_Input_Shortcuts.png
+
+
+### Shortcuts Configuration
+
+To the right of the four controller tabs is a tab labelled "Shortcuts ". Shortcuts are generic buttons you can use for changing pak types on the fly, and for "locking" the mouse. The former are pretty self-explanatory; they change the paktype to the indicated type. For the buttons that "switch" between mempak and another type of pak, pressing the button while a mempak is plugged in will switch to that other pak; if any other pak is plugged in, the key will switch to the mempak. Mouse locking is set whenever any control is assigned to the mouse; it ensures that when you're clicking madly in windowed mode you won't inadvertently click on any menus. However, to turn it off to select from the menus in your emulator you'll need to use it, defaulted to the TAB key. Finally, there's a tickbox labelled "Show messages ". If it is on, a message box will overlay on top of the emulator window when a shortcut is used. It can cause graphical anomalies and crashes with some graphics plugins, so if this happens turn it off.
+
+You can also save and load your shortcuts to files, as well as restore their defaults, just like controller configurations. 
