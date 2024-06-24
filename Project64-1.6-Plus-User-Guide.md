@@ -1129,16 +1129,16 @@ Options > Configure Controller Plugin
 
 This page covers configuration of Jabo's Legacy DirectInput 1.6 Plus plugin.
 
-    [Player1|Player2|Player3|Player4](https://www.project64-legacy.com/manual/config_jabo_direct_input.html#) (tabs)
-    [Game Device](https://www.project64-legacy.com/manual/config_jabo_direct_input.html#o2) (drop down box)
-    [deadzone of X%](https://www.project64-legacy.com/manual/config_jabo_direct_input.html#o3) (slider)
-    [Plugged In](https://www.project64-legacy.com/manual/config_jabo_direct_input.html#o4) (checkbox)
-    [Controller Pak](https://www.project64-legacy.com/manual/config_jabo_direct_input.html#o5) (drop down box)
-    [Range](https://www.project64-legacy.com/manual/config_jabo_direct_input.html#o5) (drop down box)
-    [Load Profile](https://www.project64-legacy.com/manual/config_jabo_direct_input.html#o6) (button)
-    [Save Profile](https://www.project64-legacy.com/manual/config_jabo_direct_input.html#o7) (button)
-    [Defaults](https://www.project64-legacy.com/manual/config_jabo_direct_input.html#default) (button)
-    [Setup](https://www.project64-legacy.com/manual/config_jabo_direct_input.html#default) (button)
+1. [Player1|Player2|Player3|Player4](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#player1player2player3player4) (tabs)
+2. [Game Device](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#game-device) (drop down box)
+3. [deadzone of X%](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#deadzone-of-x) (slider)
+4. [Plugged In](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#plugged-in) (checkbox)
+5. [Controller Pak](https://www.project64-legacy.com/manual/config_jabo_direct_input.html#o5) (drop down box)
+6. [Range](https://www.project64-legacy.com/manual/config_jabo_direct_input.html#o5) (drop down box)
+7. [Load Profile](https://www.project64-legacy.com/manual/config_jabo_direct_input.html#o6) (button)
+8. [Save Profile](https://www.project64-legacy.com/manual/config_jabo_direct_input.html#o7) (button)
+9. [Defaults](https://www.project64-legacy.com/manual/config_jabo_direct_input.html#default) (button)
+10. [Setup](https://www.project64-legacy.com/manual/config_jabo_direct_input.html#default) (button)
 
 ### Player1|Player2|Player3|Player4
 
@@ -1171,7 +1171,7 @@ If enabled, the plugin indicates to the core (which indicates to the game) that 
 
 If disabled, the game will not find a controller present on the relevant port and any settings for that player are ignored.
 
-### Controller Pak" [drop down menu]
+### Controller Pak
 
 * default setting: Memory Pak
 * recommended setting: enabled
