@@ -1698,40 +1698,40 @@ Notes:
 
 ### Available in browser and during emulation
 
-* open ROM dialog | CTRL+O
-* settings dialog | CTRL+T
-* quit application | ALT+F4
-* start emulation | F11
-* end emulation | F12
+* Open ROM dialog | CTRL+O
+* Settings dialog | CTRL+T
+* Quit application | ALT+F4
+* Start emulation | F11
+* End emulation | F12
 
 ### Available during emulation
 
-* switch fullscreen/windowed | Esc (Escape) / ALT+ENTER
-* reboot ROM | F1
-* pause/resume emulation | F2
-* generate screen shot | F3*
-* enable/disable speed limiter | F4*
-* state quick save | F5
-* state save dialog | CTRL+S
-* state quick load | F7
-* state load dialog | CTRL+L
-* select quick state save slot | 0-9
-* always on top toggle | CTRL+A
-* cheat dialog | CTRL+C
-* edit cheats | right mouse button*
-* gameshark button | F9
+* Switch fullscreen/windowed | Esc (Escape) / ALT+ENTER
+* Reboot ROM | F1
+* Pause/resume emulation | F2
+* Generate screen shot | F3*
+* Enable/disable speed limiter | F4*
+* State quick save | F5
+* State save dialog | CTRL+S
+* State quick load | F7
+* State load dialog | CTRL+L
+* Select quick state save slot | 0-9
+* Always on top toggle | CTRL+A
+* Cheat dialog | CTRL+C
+* Edit cheats | right mouse button*
+* Gameshark button | F9
 
 ### Available in ROM Browser
 
-* refresh | F5
-* jump to top | Home
-* jump to bottom | End
-* up one page | Page Up
-* down one page | Page Down
-* up one line | Up arrow
-* down one line | Down arrow
-* jump to ROM starting with... | 0-9 A-Z
-* start selected game | Enter
-* open menu | right mouse button
+* Refresh | F5
+* Jump to top | Home
+* Jump to bottom | End
+* Up one page | Page Up
+* Down one page | Page Down
+* Up one line | Up arrow
+* Down one line | Down arrow
+* Jump to ROM starting with... | 0-9 A-Z
+* Start selected game | Enter
+* Open menu | right mouse button
 
 '*' is only available in Advanced mode
