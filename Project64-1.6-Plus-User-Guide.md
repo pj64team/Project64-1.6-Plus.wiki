@@ -1862,3 +1862,68 @@ It is normal for the system to pause for a short while while generating, compres
 * to and from a real N64 system
 
 Project64 is compatible with the N64 saves (not necessarily state saves) from other N64 emulators and a real N64 system, but you may need to byteswapp the files (use e.g. [Azimer's saveswapper utility](http://www.apollo64.com/files/saveswap.zip)) and you will definitely need to rename the files to what Project64 expects (see your existing save folder for the correct file name - if you are not sure what the filename should be, save in the game anywhere a file will be created and you can use that name). The format is also explained under "native saves" above.
+
+## Taking Screenhots
+
+This section will take you through taking screenhots in Project64 1.6 Plus
+
+There are two ways to capture screenshots from Project64:
+
+1. The standard Windows Printscreen function (PRTSCRN or ALT+PRTSCRN, these are keys on your keyboard!)
+2. The internal Project64 screenshot function (System > Screen Capture, shortcut F3)
+
+What's the difference?
+
+* The Windows function copies the whole desktop (PRTSCRN) or the current window (ALT+PRTSCRN) to the clipboard, you must then paste the data into a suitable application such as Paint or Photoshop. The "clipboard" as it's known can only (usually) hold one shot at a time, so if you take another you overwrite the first. If you take shots while windowed, ALT+PRTSCRN will include the Project64 GUI.
+* The Project64 D3D6 F3 function writes sequentially numbered Bitmap Image files (snap0000.bmp, snap0001.bmp ... snap9999.bmp) and D3D8 F3 function writes sequentially numbered JPEG Image files (ROM File Name snap0000.jpg, ROM file name snap0001.jpg ... ROM file name snapsnap9999.jpg) into the [current Screenshots folder](https://www.project64-legacy.com/manual/app_directories.html). If you take shots while windowed, it will not include the Project64 GUI. You can press the button as many times as you like (given enough storage space, up to 10,000 captures!)
+
+Points:
+
+1. There is no included way to capture a video clip or animation sequence from Project64. You could try an external capture utility such as is provided by Microsoft.
+2. Bitmap and JPEG Image files written from the internal function will have the same colour depth as Project64 is currently running in.
+3. All screenshots from Project64 or the video plugin(s) published should credit Project64 and contain a link to the [Project64 1.6 Plus GitHub page](https://github.com/pj64team/Project64-1.6-Plus)
+
+## Multiple instances
+
+This section will take you through multiple instances of Project64 1.6 Plus
+
+
+You can have more than one copy of Project64 open and running at the same time!
+
+The ability to have multiple instances can be a good thing, if you want to compare two windows side by side for example, or a bad thing, if you don't understand that there can be complications, or do it accidently! (i.e. if you start another instance without noticing you already have one running).
+
+Points:
+
+1. Only one instance can have access to a particular save file at a time. So if you try to open the same game twice, you can expect the second instance to be denied access to the save data.
+2. Plugins could act in unexpected ways, depending on how they are written, for example, an audio plugin may only give sound from the first instance, or an input plugin may only send keypresses to the instance that has focus. The default plugins should work with all instances.
+3. Following on from the point above, this could also be complicated by your DirectX and hardware and driver capabilties, for example, the number of 3D rendering surfaces your graphics card can manage, or the number of audio streams your sound card can handle. These may or may not be issues on your system.
+4. Because the application uses a centralised database, you cannot keep configurations seperate for multiple instances of the same version of Project64. (This was partly an intended effect).
+5. Clearly, running more than one instance of Project64 increases the system requirements dramatically. Don't expect any instance to run as well as it would on its own, unless you pause the others (if you only have one instance actually running at a time, and have sufficient memory, you shouldn't notice performance problems).
+
+## Using Cheats
+
+![](https://www.project64-legacy.com/data/uploads/user_guide/cheat_1_small.png) ![](https://www.project64-legacy.com/data/uploads/user_guide/cheat_2_small.png)
+
+On the Rom Browser you can right click on the game you want to play and select edit cheats. This will then open the cheat menu ready to enable or disable cheats before you even start the game!
+
+![](https://www.project64-legacy.com/data/uploads/user_guide/cheat_3_small.png) ![](https://www.project64-legacy.com/data/uploads/user_guide/cheat_4_small.png)
+
+You can also load the game you want to play and then press Ctrl C or go to System > Cheats to open the cheat menu!
+
+![](https://www.project64-legacy.com/data/uploads/user_guide/cheat_5_small.png) ![](https://www.project64-legacy.com/data/uploads/user_guide/cheat_6_small.png) ![](https://www.project64-legacy.com/data/uploads/user_guide/cheat_7_small.png)
+
+
+Cheats with (=> ?) at the end of them, they are called Options and they allow you to select a pre determined selection.
+Just double click on that cheat (anywhere on the name) and it will open another pop-up window. Make you selection and then click OK.
+Now click on the checkbox left of that cheat to enable it.
+
+![](https://www.project64-legacy.com/data/uploads/user_guide/cheat_8_small.png) ![](https://www.project64-legacy.com/data/uploads/user_guide/cheat_9_small.png)
+
+Cheats with a + at the left hand side of the name is a Tree or Grouping of many cheats under the same section. Click on the + and it will open that section to then select whatever you would like to. You just doi what we did before and click on the check box to enable your selection.
+
+ ![](https://www.project64-legacy.com/data/uploads/user_guide/cheat_10_small.png)  ![](https://www.project64-legacy.com/data/uploads/user_guide/cheat_11_small.png)
+
+
+For cheats with just a check box, simple click on the cheat you would like to enable and then when you are done, click on or the top right hand side X to close.
+
+If you wanted to disable all cheats for a game, just open the cheat menu and clikc on the Unmark all button and then close the menu.
