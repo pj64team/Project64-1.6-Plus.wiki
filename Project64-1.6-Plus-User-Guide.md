@@ -1424,7 +1424,7 @@ Adaptoid Pak will only appear if you have an Adaptoid plugged in when the config
 
 ## N-Rage Legacy Input Configuration - Shortcuts Tab
 
-![](https://www.project64-legacy.com/data/uploads/user_guide/NRage_Legacy_Input_Shortcuts.png
+![](https://www.project64-legacy.com/data/uploads/user_guide/NRage_Legacy_Input_Shortcuts.png)
 
 
 ### Shortcuts Configuration
