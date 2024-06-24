@@ -1200,28 +1200,28 @@ press to save the complete configuration for the current player to a file. you w
 
 After installing Project64 you will find Player1 already given a basic keyboard control setup:
 
-Analogue
+* Analogue
 
     L - left arrow
     R - right arrow
     U - up arrow
     D - down arrow
 
-C-buttons
+* C-buttons
 
     L - delete
     R - page down
     U - home
     D - end
 
-Digital
+* Digital
 
     L - Numpad 4
     R - Numpad 6
     U - Numpad 8
     D - Numpad 2
 
-Buttons
+* Buttons
 
 A - X
 B - C
