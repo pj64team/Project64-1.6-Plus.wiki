@@ -1512,8 +1512,8 @@ Options > Configure RSP Plugin
 This page covers configuration of Icepir8's Legacy RSP plugin. 
 
 1. [Core](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#core)
-2. [Use HLE Graphics](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#use-hle-grapgics)
-3. [Use HLE Audio](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#use-hle.audio)
+2. [Use HLE Graphics](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#use-hle-graphics)
+3. [Use HLE Audio](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#use-hle-audio)
 4. [Enable Cycle Count](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#enable-cycle-count)
 
 Points:
