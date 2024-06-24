@@ -1789,9 +1789,7 @@ Some points to note about reset
 
 This section will take you through saving & loading game progress in Project64 1.6 Plus
 
-[native saves](https://www.project64-legacy.com/manual/save_load_games.html#native)
-[state saves](https://www.project64-legacy.com/manual/save_load_games.html#state)
-[importing and exporting](https://www.project64-legacy.com/manual/save_load_games.html#import)
+[native saves](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#native-saves) | [state saves](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#state-saves) | [importing and exporting](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#importing-and-exporting-saves)
 
 Points
 
