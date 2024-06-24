@@ -1280,7 +1280,7 @@ This page covers configuration of N-Rage Legacy Input 1.6.2 plugin.
 
 Because the input plugin has so many options, they have been divided by the plugins tabs, config. dialogue. To access all tabs, you must uncheck the Hide Advance Settings checkbox.
 
-[Controls](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#n-rage-legacy-input-controls-tab) | [Devices](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#n-rage-legacy-input-devices-tab) | [Modifiers](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#modifiers-configurations) | [Controller Pak](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#controller-paks-configuration) | [Shortcuts](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#shortcuts)
+[Controls](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#n-rage-legacy-input-controls-tab) | [Devices](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#n-rage-legacy-input-devices-tab) | [Modifiers](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#n-rage-legacy-input-modifiers-tab) | [Controller Pak](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#n-rage-legacy-input-controller-paks-tab) | [Shortcuts](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#n-rage-legacy-input-shortcuts-tab)
 
 ## N-Rage Legacy Input Controls Tab
 
