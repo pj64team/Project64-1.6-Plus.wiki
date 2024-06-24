@@ -1745,10 +1745,10 @@ This section will take you through starting, stopping, changing & resetting game
 
 There are several ways to start a game in Project64 Legacy:
 
-1. [The ROM Browser](https://www.project64-legacy.com/manual/start_stop_reset_games.html#browser)
-2. [File > Open ROM](https://www.project64-legacy.com/manual/start_stop_reset_games.html#file_open)
-3. [Recent ROM menu](https://www.project64-legacy.com/manual/start_stop_reset_games.html#recent)
-4. [ROM Shell integration](https://www.project64-legacy.com/manual/start_stop_reset_games.html#shell)
+1. [The ROM Browser](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#the-rom-browser)
+2. [File > Open ROM](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#file--open-rom)
+3. [Recent ROM menu](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#recent-rom-menu)
+4. [ROM Shell integration](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#rom-shell-integration)
 
 ### The ROM Browser
 
