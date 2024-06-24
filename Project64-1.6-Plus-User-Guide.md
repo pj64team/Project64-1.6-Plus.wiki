@@ -1441,11 +1441,11 @@ Options > Settings:
 
 There are two RSP plugins provided with Project64 Legacy, which contains two cores.
 
-![](https://www.project64-legacy.com/data/uploads/user_guide/Jabo_RSP.png)  ![](https://www.project64-legacy.com/data/uploads/user_guide/Icepir8sLegacyRSP_1.png)
+![](https://www.project64-legacy.com/data/uploads/user_guide/Jabo_RSP_small.png)  ![](https://www.project64-legacy.com/data/uploads/user_guide/Icepir8sLegacyRSP_1.png)
 
 ### Reality Signal Processor plugin
 
-![](https://www.project64-legacy.com/data/uploads/user_guide/config_rsp2.png)  ![](https://www.project64-legacy.com/data/uploads/user_guide/Jabo_RSP.png)
+![](https://www.project64-legacy.com/data/uploads/user_guide/config_rsp2.png)  ![](https://www.project64-legacy.com/data/uploads/user_guide/Jabo_RSP_small.png)
 
 Options > Configure RSP Plugin
 
