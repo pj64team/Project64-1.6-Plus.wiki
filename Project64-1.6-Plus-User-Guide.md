@@ -996,7 +996,7 @@ This page covers configuration of Azimer's Legacy Audio  0.70.10.c
 
 1. [Game Profile](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#game-profile)
 2. [Output Devices](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#output-devices)
-3. [Backend Sound Driver](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#backend-sound-drivers)
+3. [Backend Sound Driver](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#backend-sound-driver)
 4. [Volume](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#volume-1)
 5. [Mute](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#mute)
 
