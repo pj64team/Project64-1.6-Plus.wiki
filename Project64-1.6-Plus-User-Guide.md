@@ -1678,7 +1678,7 @@ some common abbreviations:
 * "PAL" means Europe, Australia etc.
 * ? = RDS author was not sure about something!
 
-Navigation, Sorting, Configuration
+## Navigation, Sorting, Configuration
 
 In addition to using the mouse to move around the Browser (scroll bars, mouse wheel and buttons), you may find the [shortcut keys](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#keyboard-shortcuts) speed up your navigation.
 
