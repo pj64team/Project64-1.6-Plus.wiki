@@ -1914,7 +1914,7 @@ You can also load the game you want to play and then press Ctrl C or go to Syste
 
 
 Cheats with (=> ?) at the end of them, they are called Options and they allow you to select a pre determined selection.
-Just double click on that cheat (anywhere on the name) and it will open another pop-up window. Make you selection and then click OK.
+Just double click on that cheat (anywhere on the name) and it will open another pop-up window. Make your selection and then click OK.
 Now click on the checkbox left of that cheat to enable it.
 
 ![](https://www.project64-legacy.com/data/uploads/user_guide/cheat_8_small.png) ![](https://www.project64-legacy.com/data/uploads/user_guide/cheat_9_small.png)
