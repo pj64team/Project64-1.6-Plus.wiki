@@ -1919,7 +1919,7 @@ Now click on the checkbox left of that cheat to enable it.
 
 ![](https://www.project64-legacy.com/data/uploads/user_guide/cheat_8_small.png) ![](https://www.project64-legacy.com/data/uploads/user_guide/cheat_9_small.png)
 
-Cheats with a + at the left hand side of the name is a Tree or Grouping of many cheats under the same section. Click on the + and it will open that section to then select whatever you would like to. You just doi what we did before and click on the check box to enable your selection.
+Cheats with a + at the left hand side of the name is a Tree or Grouping of many cheats under the same section. Click on the + and it will open that section to then select whatever you would like to. You just do what we did before and click on the check box to enable your selection.
 
  ![](https://www.project64-legacy.com/data/uploads/user_guide/cheat_10_small.png)  ![](https://www.project64-legacy.com/data/uploads/user_guide/cheat_11_small.png)
 
