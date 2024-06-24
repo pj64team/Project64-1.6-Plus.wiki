@@ -1282,7 +1282,7 @@ Because the input plugin has so many options, they have been divided by the plug
 
 [Controls](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#n-rage-legacy-input-configuration---controls-tab) | [Devices](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#devices-configuration) | [Modifiers](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#modifiers-configurations) | [Controller Pak](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#controller-paks-configuration) | [Shortcuts](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#shortcuts)
 
-## N-Rage Legacy Input Configuration - Controls Tab
+## N-Rage Legacy Input Controls Tab
 
 ![](https://www.project64-legacy.com/data/uploads/user_guide/NRage_Legacy_Input_Controls.png)
 
@@ -1327,7 +1327,7 @@ Real N64 Range also emulates a quirk of the physical N64 controller. The range o
 
 Finally, you'll see Config 1 and Config 2 bubbles. For the analog stick (and only the analog stick) you can set two different controls and switch between them with modifiers. We'll discuss how this can be useful later on in the Modifiers section. If you're not using modifiers, just make sure it's set to Config 1.
 
-## N-Rage Legacy Input Configuration - Devices Tab
+## N-Rage Legacy Input Devices Tab
 
 ![](https://www.project64-legacy.com/data/uploads/user_guide/NRage_Legacy_Input_Devices.png)
 
@@ -1388,7 +1388,7 @@ What we've done is created a modifier that when held down will change the mouse 
 
 Modifiers let you do things like bind a keyboard key AND a gamepad button to the same N64 button (bind one in Controls and create a Macro Modifier for the other). There are no limits on how many modifiers you can have bound to a single key or button, but you are limited to a maximum of 255 modifiers total per controller. There are a lot of things you can do with modifiers, and I'll leave it up to you to experiment!
 
-## N-Rage Legacy Input Configuration - Controller Paks Tab
+## N-Rage Legacy Input Controller Paks Tab
 
 ![](https://www.project64-legacy.com/data/uploads/user_guide/NRage_Legacy_Input_Controller_Pak_1.png)
 
@@ -1422,7 +1422,7 @@ Transfer Pak lets you choose Gameboy files for transfer pak emulation. The trans
 
 Adaptoid Pak will only appear if you have an Adaptoid plugged in when the configuration screen is opened. It lets you use your real N64 controller with real native paks. Why wouldn't you just use the Adaptoid plugin built into your emulator? Well, because with NRage you can use an Adaptoid on controller 1, a PC gamepad on controller 2, and a keyboard and mouse on controller 3.
 
-## N-Rage Legacy Input Configuration - Shortcuts Tab
+## N-Rage Legacy Input Shortcuts Tab
 
 ![](https://www.project64-legacy.com/data/uploads/user_guide/NRage_Legacy_Input_Shortcuts.png)
 
