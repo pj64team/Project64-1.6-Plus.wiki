@@ -1601,6 +1601,7 @@ Using the ROM Browser
 1. [Status and colour coding](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#status-and-colour-coding)
 2. [Notes fields](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#notes-fields)
 3. [Navigation, Sorting, Configuration](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#navigation-sorting-configuration)
+4. [Shortcut keys](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#shortcut-keys) 
 
 Points:
 
