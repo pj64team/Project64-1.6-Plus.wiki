@@ -1202,10 +1202,10 @@ After installing Project64 you will find Player1 already given a basic keyboard 
 
 * Analogue
 
- * L - left arrow
- * R - right arrow
- * U - up arrow
- * D - down arrow
+ * * L - left arrow
+ * *  R - right arrow
+ * * U - up arrow
+ * * D - down arrow
 
 * C-buttons
 
