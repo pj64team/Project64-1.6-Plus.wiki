@@ -997,12 +997,12 @@ This page covers configuration of Azimer's Legacy Audio  0.70.10.c
 1. [Game Profile](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#game-profile)
 2. [Output Devices](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#output-devices)
 3. [Backend Sound Driver](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#backend-sound-drivers)
-4. [Volume](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#volume)
+4. [Volume](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#volume-1)
 5. [Mute](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#mute)
 
 Points
 
-* The audio plugin does not include an audio emulator! It must be used in conjunction with the RSP plugin. The RSP plugin must be configured with "send Audio Lists to Audio Plugin" disabled or the audio plugin will recieve no audio data and hence you will hear no sound!
+* The audio plugin includes a high-level emulator for RSP audio. The RSP plugin may be configured with "send Audio Lists to Audio Plugin" to enable HLE or disabled to use LLE.
 
 ## Game Profile
 
@@ -1014,12 +1014,15 @@ This enables you to output the sound to whatever device may be listed in the dro
 
 ## Backend Sound Driver
 
-1. DirectSound 8 Driver ((Sound output through DirectSound 8 API - Recommended default for Windows XP
-3. No Sound Driver  (Sound emulation without any sound output - Recommended if you do not have sound.
-4. WASAPI Driver (experimental) -  (Sound output through Windows Audio Session API - Recommended for Windows Vista or better
-5. WaveOut Driver (Sound output through WaveOut Audio API - Not Recommended but is most Windows compatible
-6. XAudio 2 Driver (default setting) -  (Sound output through XAudio 2.7 API - Recommended fallback when WASAPI is not available - Required DirectX components installed
-7. XAudio 2 Legacy Driver (XAudio 2.7 driver using the Legacy driver - Not Recommended
+
+1. DirectSound 8 Driver (Sound output through DirectSound 8 API - Recommended default for Windows XP)
+2. DirectSound 8 Legacy Driver (Windows XP using the Legacy driver - Use only if DirectSound 8 does not work properly)
+3. No Sound Driver  (Sound emulation without any sound output - Recommended if you do not have sound.)
+4. WASAPI Driver (experimental) -  (Sound output through Windows Audio Session API - Not the recommended as default)
+5. WaveOut Driver (Sound output through WaveOut Audio API - Not Recommended but is most Windows compatible)
+6. XAudio 2 Driver (default setting) -  (Sound output through XAudio 2.7 API - Recommended for Windows Vista or better Recommended - Required DirectX components installed)
+7. XAudio 2 Legacy Driver (XAudio 2.7 driver using the Legacy driver - Not Recommended)
+
 
 By default the XAudio2 Driver is selected. But the user can use any option via a dropdown menu.
 
