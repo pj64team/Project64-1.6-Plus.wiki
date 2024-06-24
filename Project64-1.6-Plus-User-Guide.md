@@ -1680,10 +1680,57 @@ some common abbreviations:
 
 ## Navigation, Sorting, Configuration
 
-In addition to using the mouse to move around the Browser (scroll bars, mouse wheel and buttons), you may find the [shortcut keys](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#keyboard-shortcuts) speed up your navigation.
-
 You can sort by any column by clicking in the header of that column - click once to sort descending, subsequent clicks reverse the direction of sort.
 
 The browser is highly [configurable](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#configuration-rom-selection).
 
+In addition to using the mouse to move around the Browser (scroll bars, mouse wheel and buttons), you may find the [shortcut keys](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#keyboard-shortcuts) speed up your navigation.
 
+## Shortcut keys
+
+Notes:
+
+1. Remember you can also navigate the menus with the ALT+(key) indicators, e.g. by default ALT+F opens the file menu, then pressing S would
+2. Start Emulation (these keys are set up by the language file so they depend on the file and your current language selection).
+3. Note that CTRL+ key combinations open dialogues while F(function) keys have instant effects. F-key shortcuts are available while fullscreen but CTRL+keys are not.
+4. You cannot change the shortcut keys in Project64 (but if you have a gamepad with lots of buttons and good software you could map to those).
+
+### Available in browser and during emulation
+
+* open ROM dialog | CTRL+O
+* settings dialog | CTRL+T
+* quit application | ALT+F4
+* start emulation | F11
+* end emulation | F12
+
+### Available during emulation
+
+* switch fullscreen/windowed | Esc (Escape) / ALT+ENTER
+* reboot ROM | F1
+* pause/resume emulation | F2
+* generate screen shot | F3*
+* enable/disable speed limiter | F4*
+* state quick save | F5
+* state save dialog | CTRL+S
+* state quick load | F7
+* state load dialog | CTRL+L
+* select quick state save slot | 0-9
+* always on top toggle | CTRL+A
+* cheat dialog | CTRL+C
+* edit cheats | right mouse button*
+* gameshark button | F9
+
+### Available in ROM Browser
+
+* refresh | F5
+* jump to top | Home
+* jump to bottom | End
+* up one page | Page Up
+* down one page | Page Down
+* up one line | Up arrow
+* down one line | Down arrow
+* jump to ROM starting with... | 0-9 A-Z
+* start selected game | Enter
+* open menu | right mouse button
+
+'*' is only available in Advanced mode
