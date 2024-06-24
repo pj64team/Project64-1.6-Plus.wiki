@@ -1856,11 +1856,9 @@ Save As... just means you can choose a filename and location for your state save
 
 It is normal for the system to pause for a short while while generating, compressing and writing the save file. The quicker your system, the shorter the pause.
 
+### Importing and Exporting saves
 
+* to and from other emulators
+* to and from a real N64 system
 
-Importing and Exporting saves....
-
-    ...to and from other emulators
-    ...to and from a real N64 system
-
-MiB64 is compatible with the N64 saves (not necessarily state saves) from other N64 emulators and a real N64 system, but you may need to byteswapp the files (use e.g. [Azimer's saveswapper utility](http://www.apollo64.com/files/saveswap.zip)) and you will definitely need to rename the files to what MiB64 expects (see your existing save folder for the correct file name - if you are not sure what the filename should be, save in the game anywhere a file will be created and you can use that name). The format is also explained under "native saves" above.
+Project64 is compatible with the N64 saves (not necessarily state saves) from other N64 emulators and a real N64 system, but you may need to byteswapp the files (use e.g. [Azimer's saveswapper utility](http://www.apollo64.com/files/saveswap.zip)) and you will definitely need to rename the files to what Project64 expects (see your existing save folder for the correct file name - if you are not sure what the filename should be, save in the game anywhere a file will be created and you can use that name). The format is also explained under "native saves" above.
