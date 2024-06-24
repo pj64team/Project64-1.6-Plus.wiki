@@ -330,6 +330,146 @@ The following customisations can be made from within the browser itself:
 * Resize the width of any column by dragging the edge of the column header
 * Sort by any column by clicking inside the column header. You can sort in either direction by repeated clicking.
 
+# Configuration: Advanced
+
+![](https://www.project64-legacy.com/data/uploads/user_guide/config_settings02.png)  ![](https://www.project64-legacy.com/data/uploads/user_guide/advanced_small3.png)
+
+Options > Settings > Advanced
+
+[Advanced Upper Tab](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#advanced-upper-tab)
+
+1. [CPU core style](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#cpu-core-style) (drop down menu)
+2. [Self-mod code method](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#self--mod-code-method) (drop down menu)
+3. [Default Memory Size](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#default-memory-size) (drop down menu)
+4. [Advanced Block Linking](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#advanced-block-linking]) (drop down menu) <- Important control, read this!
+
+[Advanced Lower Tab](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#advanced-lower-tab)
+
+1. [Start emulation when ROM is opened](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#start-emulation-when-rom-is-opened)  (checkboxe)
+2. [Overwrite default settings with ones from RDB?](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#overwrite-default-settings-with-ones-from-rdb?)  (checkboxe)
+3. [Automatically compress instant saves](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#automatically-compress-instant-saves)  (checkboxe)
+
+## Advanced Upper Tab
+
+### CPU core style
+
+* default setting: Recompiler
+* generally recommended setting: Recompiler (should not matter if using RDS)
+
+Setting explained under [ROM Settings](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#). This setting can be overriden on a per-ROM basis (by the RDS, see [ROM settings](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#), if [Overwrite default settings with ones from RDB?](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#) is enabled and a value is set in the RDS - this control will then be ignored.
+
+Notes:
+
+* Project64 1.6 Plus was only tested extensively on the Recompiler, with the Interpreter used as a backup if the Recompiler failed - if you set this to Interpreter, there is a (small but real) chance that some games with not work - be prepared to put games back to using the Recompiler on a [per ROM basis](https://www.project64-legacy.com/manual/app_rom_settings.html).
+
+This is almost always set by the RDS, therefore this control is not normally used.
+
+### Self-mod code method
+
+* default setting: Check Memory Advance
+* generally recommended setting: Check Memory Advance (should not matter if using RDS)
+
+Setting explained under [ROM Settings](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#). This setting can be overriden on a per-ROM basis (by the RDB, see [ROM settings](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#)), if [Overwrite default settings with ones from RDB?](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#) is enabled and a value is set in the RDS - this control will then be ignored.
+
+Self.-mod code method is almost always set by the RDB because the optimal value should be known by the RDB author. It won't be set (in Official files) if the RDB author couldn't determine the correct value (prompting you to find it yourself). Therefore it should not matter what you set this control to.
+
+### Advanced Block Linking
+
+* default setting: On
+* generally recommended setting: Off, unless you need the speed (see below)
+
+Advanced Block Linking is one of Project64 Legacy's speed optimisation techniques, although this is available in [ROM Settings](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#), the setting on this tab will be in effect most of the time. Where this is the case (i.e. where ABL is not being forced by the RDB) this control is a performance option for the recompiler, where setting On gives more speed (higher maximum and overall average speed) and setting Off gives better "smoothness" (higher consistency of speed, less variation from one part of a game to another, fewer jerks and slowdowns, but a lower overall speed). The effect of having ABL on vs. off is probably most noticeable in fast moving racing games such as Didddy Kong Racing and Mario Kart.
+
+This setting can be overriden on a per-ROM basis (by the RDB, see [ROM settings](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#)), if [Overwrite default settings with ones from RDB?](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#) is enabled and a value is set in the RDB - this control will then be ignored.
+
+Notes:
+
+* Project64 1.6 Plus game compatibility was only thoroughly tested with ABL enabled, due to time constraints. If you turn ABL off, there is a possibility that some ROMs may need their settings adjusted - occasionally a higher self-mod code method is needed. There is also a chance that some games will not work at all with ABL turned off, so be prepared to turn it back on [on a per-ROM basis](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#l).
+* Some background info: ABL is not new to Project64 1.4+. The emulator was always using ABL, what is new in 1.4+ is the ability for you to turn it off! During the early stages of Project64 development performance was a major concern, but we expect Project64 to perform better on future PCs without ABL.
+
+This is NOT normally set by the RDS, therecore this control IS normally used! (unlike all the other controls on Advanced tab)
+
+### Advaned Lower Tab
+
+### Start emulation after ROMs are opened"
+
+* default setting: enabled
+* generally recommended setting: enabled, unless you want to edit RDS before boot (see below)
+
+If enabled, Project64 Legacy will (always) begin emulation immediately after a ROM has finished loading. This is usually what you would want to happen, it saves you having to press "Start Emulation" in the file menu every time you want to play a new game.
+
+If disabled, the emulator will wait, with the ROM loaded, until you press Start Emulation to boot the ROM, or do something else. This is to allow you to edit ROM settings before booting the ROM (otherwise you would need to edit settings while the ROM is running and then reset it, which is normally OK but creates a catch-22 if, with the current settings, the ROM is not bootable!).
+
+Changes take effect at next ROM boot.
+
+### Overwrite default settings with ones from RDB?
+
+* default setting: enabled
+* generally recommended setting: enabled
+
+If enabled, the Project64 core will use the settings defined in the RDB for each ROM, unless no entry exists, or the settings in the RDB are "Default" or "Global", in which case the settings defined on the lower half of this tab will still be used.
+
+If disabled, the core settings defined in the RDB will be ignored, and all the default settings defined on the lower half of this tab will be used, for every game. Settings that cannot be defined on this tab will take the default values as explained in [ROM Settings][https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#).
+
+Notes:
+
+* If you want to see which value is actually being used at any particular time, check the ROM Settings tab while the game is running.
+*There is little reason why you should ever turn this option off - Project64 requires carefully considered per-game settings for good results, and many important options (e.g. Register Caching) can only be set by the RDB file. This option is included mainly for the developers and advanced users testing games.Changes take effect on the next ROM boot, or when current ROM is reset.
+
+### Automatically compress instant saves
+
+* default setting: enabled
+* generally recommended setting: enabled
+
+If enabled, Project64 Legacy will zip compress state save files (Slots and Save As...). This may increase the time taken to complete save operations, but the advantage is the reduced hard drive space usage per save (typically half to a third the space).
+
+If disabled, Project64 Legacy will write normal (uncompressed) state save files. This may be quicker, depending on your system, but will definately use more storage space (files will be 4MB or 8MB depending on whether or not the Expansion Pak is enabled).
+
+Notes
+
+* this setting makes no difference to the loading of state saves - you can still load a compressed state if this is disabled.
+* you cannot adjust the level of compression, a medium level was chosen by the authors.
+* there is no compression for native saves, the files are so small the authors decided it wasn't worth the extra hassle for them or the user.
+
+Changes take effect immediately, or when the next state save is made.
+
+
+# Configuration: ROM Settings
+
+![](https://www.project64-legacy.com/data/uploads/user_guide/config_settings02.png)  ![](https://www.project64-legacy.com/data/uploads/user_guide/rom_settings_small3.png)
+
+Options > Settings > ROM Settings
+
+This page covers configuration of the core for each individual ROM. Some of these settings are also available under the General tab, and although the settings have the same meaning there, they have a slightly different purpose.
+
+[General Settings:](https://www.project64-legacy.com/manual/app_rom_settings.html#General_Settings)
+
+    ["CPU core style"](https://www.project64-legacy.com/manual/app_rom_settings.html#o1)
+    ["Memory size"](https://www.project64-legacy.com/manual/app_rom_settings.html#o2)
+    ["Default save type"](https://www.project64-legacy.com/manual/app_rom_settings.html#o3)
+    "[Counter Factor"](https://www.project64-legacy.com/manual/app_rom_settings.html#o4)
+    ["Vertical Interrupts per Second"](https://www.project64-legacy.com/manual/app_rom_settings.html#o5)
+    ["Emulate AI"](https://www.project64-legacy.com/manual/app_rom_settings.html#o6)
+    ["Use TLB"](https://www.project64-legacy.com/manual/app_rom_settings.html#o7)
+    ["RSP Audo Signal"](https://www.project64-legacy.com/manual/app_rom_settings.html#o8)
+    ["Delay SI interrupt"](https://www.project64-legacy.com/manual/app_rom_settings.html#o9)
+
+Recopiler Settings:
+
+    ["Self -mod. code method"](https://www.project64-legacy.com/manual/app_rom_settings.html#r1)
+   [ "Advanced Block Linking"](https://www.project64-legacy.com/manual/app_rom_settings.html#r2)
+   [ "Larger Compiler Buffer"](https://www.project64-legacy.com/manual/app_rom_settings.html#r3)
+    ["SP Hack"](https://www.project64-legacy.com/manual/app_rom_settings.html#r4)
+   [ "Register Caching"](https://www.project64-legacy.com/manual/app_rom_settings.html#r5)
+
+Points
+
+    It is highly recommended that you do not make any changes here unless you understand exactly what you are doing. Understanding what you are doing takes experience that cannot be obtained from this manual alone. You are likely to reduce performance and/or stability.
+    The emulator is (hopefully!) supplied with the optimal configuration for (almost) every game!
+    When you make changes here, you are actually editing the Project64 ROM Database (the file Project64.rds). You can also edit this file directly in a text editor - advanced users only! If you get in a mess, the only way to go back to the supplied settings is to replace Project64.rds (from the original downloaded archive). There is no "reset to defaults" button or similar.
+
+
+
 # Configuring ROM Notes
 
 This tab is only available when [Hide Advanced Settings](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#hide-advanced-settings) is unchecked!
@@ -1927,3 +2067,121 @@ Cheats with a + at the left hand side of the name is a Tree or Grouping of many 
 For cheats with just a check box, simply click on the cheat you would like to enable and then when you are done, click on the top right hand side X to close the menu.
 
 If you wanted to disable all cheats for a game, just open the cheat menu and click on the Unmark all button and then close the menu.
+
+## Troubleshooting stability problems
+
+Stability problems can be broadly broken down into four categories, reflecting the complex nature of an emulator:
+
+1. [System failures](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#system-failures)
+2. [Application failures](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#application-failures)
+3. [Game failures](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#game-failures)
+4. [Troubleshooting speed problems](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#troubleshooting-speed-problems)
+
+### System failures
+
+This type of problem refers to a complete lock up of your PC or an operating system STOP error (BSOD), usually requiring a hard reset of the system.
+
+There are no known bugs in Project64 (we cannot vouch for 3rd party plugins, of course) that would cause a system crash/lockup/other form of operating system failure. If you experience such a problem while using Project64, it is very likely that you have a hardware or driver or directx or operating system problem. Run diagnostic software and check that your system is stable in other Direct3D applications, games, benchmark utilities etc. Find some torture-testing utilities. Consult hardware documentation if you need further help. You could try changing plugins, and use dummy plugins to see if you can narrow down to one area thats causing the problem (doesn't mean its necessarily a fault in that area of the emulator, but that area of the complete system).
+
+* Check that other applications are not leaving your system (particularly video and DirectX) in an unusable state, by starting the OS with no other applications.
+* Check that the problem is not bad drivers, for example we have seen STOP errors being caused by drivers froma specific hardware company - use Project64 on any other company's hardware and in the same situation it works fine. Contact the appropriate organisation for technical support.
+
+### Application failures
+
+This type of problem refers to an actual crash or hang in the Project64 application, resulting in a generic Windows error messsage "this program has peformed an illegal operation" or "this program is not responding" etc. The exact type of message depends on your version of Windows, but the point is that you are seeing a Windows error message not a Project64 error message - in other words, Project64 has failed to handle an error, which could indicate a bug in Project64 or a system failure:
+
+* Are you running a supported game with the correct ROM settings? A small number of games can cause Project64 to fail under some conditions.
+* Is your hardware OK? Memory problems, overclocking etc. can cause applications to fail.
+
+### Game failures
+
+This type of error refers to an error in the Project64 application or plugin(s) that is handled succesfuly by the application or plugin error handlers. a good example of this is the "UnHandled OpCode" error (OK, the OpCode itself is unhandled, but the situation is handled - you can end emulation, reboot the game, or play another game, without Project64 crashing). Another example is a graphics Access Violation. This type of error neary always indicates a bug or a configuration error in the emulator.
+
+* Are you running a supported game with the correct ROM settings? Almost any game will crash without the correct configuration.
+* Anything you can do to improve core security ([ROM Settings](https://www.project64-legacy.com/manual/app_rom_settings.html)) may prevent the problem
+
+### Troubleshooting speed problems
+
+The first thing to understand is what speed to expect from Project64 - as a rough guide, the following specifications should be just fast enough for each game at full speed with the default configuration:
+
+* Mario64 - P2-450Mhz ?
+* Zelda - Athlon 800Mhz ?
+* Perfect Dark - Athlon 1.2Ghz ?
+
+Points:
+
+1. Not all the suggestions below will improve performance for you. Some will only reduce quality, stability etc. You have to try them and see the effects for yourself.
+2. Some of these suggestions have the potential to do damage to your hardware or software or data or all three. Any such damage that results from your following the suggestions listed on this page is entirely your own responsiblity - take care and don't do anything you are no confident you understand - seek advice from hardware internet sites etc. if you need to.
+3. As a general rule, FPS in Project64 depends on your CPU, not your graphics card, because most users are CPU limited, not graphics card limited, but the graphics card can become the limiting factor at high resolutions with high levels of FSAA, or if you have a below[ minimum spec](https://www.project64-legacy.com/manual/min_spec.html). graphics card.
+4. The generally most significant factors are listed first, descending to the least significant (i.e. the most to the least likely to help, in my opinion and experience).
+
+Check problem is not being caused by one of your plugins - plugins can stall the emulator by design or due to bugs in their coding.
+
+#### Hardware level
+
+* increase CPU clock rate or upgrade CPU
+* increase font side bus/RAM clock rate
+* add RAM if you are short*
+* choose a CPU with SSE (& MMX!) capability
+* adjust RAM timings, cache timings etc.*
+* increase graphics card clock rates*
+* use PCI rather than ISA sound card
+* disable any unneeded ports/hardware
+* avoid IRQ sharing*
+* use USB rather than Gameport input devices
+
+#### Driver level
+
+* update drivers, video card drivers, chipset drivers, sound drivers*
+* use 16 bit colour desktop rather than 24/32*
+* use lower level of anti-aliasing, or none at all*
+* disable Vsync
+* disable multi-display if your system supports it*
+* use 16 bit z buffer (rather than 24/32)*
+* use texture compression*
+* lower or raise monitor refresh rate*
+
+#### Operating System level
+
+* shut down all non essential (background) processes
+* disable findfast/file indexing/system restore/task scheduler etc.
+* adjust process priorities
+* use Win2K/XP series OS if you have enough RAM (192MB+)
+* update DirectX version
+* just rebooting Windows can help free resources
+* clean reinstall Windows in extreme problem cases
+* compact memory
+* fix pagefile size
+* move pagefile to fastest drive*
+* defragment hard drive
+* lower debug levels on DirectX
+* don't use debug (usually beta) builds of drivers or DirectX
+
+#### Application level
+
+* don't run[ multiple instances](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#multiple-instances) of Project64
+* fullscreen modes may be considerably faster than windowed modes*
+
+#### Emulator core
+
+* use [Recompiler](https://www.project64-legacy.com/manual/app_rom_settings.html#o1) instead of Interpreter**
+* disable Limit FPS - System > Limit FPS (This will uncap the speed to that specific region)
+* enable[ Register Caching](https://www.project64-legacy.com/manual/app_rom_settings.html#r5)**
+* enable[ Advanced Block Linking](https://www.project64-legacy.com/manual/app_rom_settings.html#r2)**
+* enable[ Larger Compiler Buffer](https://www.project64-legacy.com/manual/app_rom_settings.html#r3)**
+* use less secure[ method to handle self-modifying code](https://www.project64-legacy.com/manual/pp_rom_settings.html#r1)**
+* don't enable the[ expansion pack](https://www.project64-legacy.com/manual/app_rom_settings.html#o2) if it's not needed**
+* [ state saving and loading](https://www.project64-legacy.com/manual/save_load_games.html) sometimes helps the recompiler**
+* disable[ TLB](https://www.project64-legacy.com/manual/app_rom_settings.html#o7) (but only if not needed!)**
+
+#### Plugins
+
+* use the RSP recompiler core rather than interpreter core
+* don't use any form of Framebuffer emulation
+* don't enable Audio Sync on either audio plugin
+* use a lower resolution
+* use 16 bit colour modes rather than 24/32
+* if you want true colour, use 32 bit rather than 24*
+
+* '*' effectiveness depends on system (hardware)
+* '**' effectiveness depends on game
