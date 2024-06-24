@@ -1202,33 +1202,33 @@ After installing Project64 you will find Player1 already given a basic keyboard 
 
 * Analogue
 
-    L - left arrow
-    R - right arrow
-    U - up arrow
-    D - down arrow
+ * L - left arrow
+ * R - right arrow
+ * U - up arrow
+ * D - down arrow
 
 * C-buttons
 
-    L - delete
-    R - page down
-    U - home
-    D - end
+ * L - delete
+ * R - page down
+ * U - home
+ * D - end
 
 * Digital
 
-    L - Numpad 4
-    R - Numpad 6
-    U - Numpad 8
-    D - Numpad 2
+ * L - Numpad 4
+ * R - Numpad 6
+ * U - Numpad 8
+ * D - Numpad 2
 
 * Buttons
 
-A - X
-B - C
-S - Enter
-L - A
-R - S
-Z - Z
+ * A - X
+ * B - C
+ * S - Enter
+ * L - A
+ * R - S
+ * Z - Z
 
 Players 2-4 are not pre-configured (or enabled)
 
