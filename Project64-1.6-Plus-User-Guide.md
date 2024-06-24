@@ -1432,3 +1432,143 @@ Adaptoid Pak will only appear if you have an Adaptoid plugged in when the config
 To the right of the four controller tabs is a tab labelled "Shortcuts ". Shortcuts are generic buttons you can use for changing pak types on the fly, and for "locking" the mouse. The former are pretty self-explanatory; they change the paktype to the indicated type. For the buttons that "switch" between mempak and another type of pak, pressing the button while a mempak is plugged in will switch to that other pak; if any other pak is plugged in, the key will switch to the mempak. Mouse locking is set whenever any control is assigned to the mouse; it ensures that when you're clicking madly in windowed mode you won't inadvertently click on any menus. However, to turn it off to select from the menus in your emulator you'll need to use it, defaulted to the TAB key. Finally, there's a tickbox labelled "Show messages ". If it is on, a message box will overlay on top of the emulator window when a shortcut is used. It can cause graphical anomalies and crashes with some graphics plugins, so if this happens turn it off.
 
 You can also save and load your shortcuts to files, as well as restore their defaults, just like controller configurations. 
+
+## RSP (Reality Signal Processor) Plugins
+
+![](https://www.project64-legacy.com/data/uploads/user_guide/config_settings02.png)  ![](https://www.project64-legacy.com/data/uploads/user_guide/plugins_small3.png)
+
+Options > Settings:
+
+There are two RSP plugins provided with Project64 Legacy, which contains two cores.
+
+![](https://www.project64-legacy.com/data/uploads/user_guide/Jabo_RSP_small.png)  ![](https://www.project64-legacy.com/data/uploads/user_guide/Icepir8sLegacyRSP_1.png)
+
+### Reality Signal Processor plugin
+
+![](https://www.project64-legacy.com/data/uploads/user_guide/config_rsp2.png)  ![](https://www.project64-legacy.com/data/uploads/user_guide/Jabo_RSP_small.png)
+
+Options > Configure RSP Plugin
+
+This page covers configuration of Jabo's Project64 1.6  Reality Signal Processor plugin.
+
+1. [send Audio Lists to Audio Plugin](https://www.project64-legacy.com/manual/config_jabo_rsp.html#o1)
+2. [send Display Lists to Display Plugin](https://www.project64-legacy.com/manual/config_jabo_rsp.html#o2)
+3. [CPU core style](https://www.project64-legacy.com/manual/config_jabo_rsp.html#o3)
+
+Points:
+
+* The Reality Signal Processor ("RSP") plugin processes most audio and some graphics (depends on game programming and also adjustable via configuration options).
+* The RSP plugin interfaces with the core, and the audio and video plugins (a three stage system).
+
+Open the RSP plugin configuration dialogue from the Options menu in the Project64 GUI. Each available configuration option is explained below.
+
+### send Audio Lists to Audio Plugin
+
+* default setting: disabled
+* generally recommended setting: disabled
+
+If disabled, the RSP will process Alists (provide low level emulated audio output). This generally provides good compatibility and quality.
+
+If enabled, ALists are passed to the audio plugin (for high level emulation). This may provide better performance or extended capabilities, depending on your [choice of audio plugin](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#audio-sound-plugins).
+
+Changes take effect instantly.
+
+This setting is saved (globally, in the registry) between settings
+
+### send Display Lists to Display Plugin
+
+* default setting: enabled
+* generally recommended setting: enabled
+
+If enabled, Dlists will be passed to the video plugin (for high level emulation). This is almost always the preferred solution, for speed and quality with the default plugins.
+
+If disabled, the RSP will process Dlists (provide low level emulated graphics output). This is not usually successful with the default plugins.
+
+Changes take effect instantly.
+
+This setting is NOT saved between sessions.
+
+### CPU core style"
+
+ * default setting: Recompiler
+* generally recommended setting: Recompiler
+
+If Recompiler selected, the RSP will use a seperate (low level) recompiling core. This provides far superior performance. In theory the recompiler is slightly less compatible than the interpreter but it has been improved in v1.5 to the point where there are no known limitations, so you should never need to use the interpreter!
+
+If Interpreter selected, the RSP will use a seperate (low level) interpretive core. Peformance is generally significantly lower. See above about compatibility.
+
+Tip: It follows that any time you do use the RSP interpreter for any reason, you are probably also going to want to use HLE audio to avoid such a severe speed penalty.
+
+Changes take effect instantly.
+
+This setting is saved (globally, in the registry) between settings
+
+## Icepir8's Legacy RSP plugin
+
+![](https://www.project64-legacy.com/data/uploads/user_guide/config_rsp2.png)  ![](https://www.project64-legacy.com/data/uploads/user_guide/Icepir8sLegacyRSP_1.png)
+
+Options > Configure RSP Plugin
+
+This page covers configuration of Icepir8's Legacy RSP plugin. 
+
+1. [Core](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#core)
+2. [Use HLE Graphics](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#use-hle-grapgics)
+3. [Use HLE Audio](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#use-hle.audio)
+4. [Enable Cycle Count](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#enable-cycle-count)
+
+Points:
+
+* The Reality Signal Processor ("RSP") plugin processes most audio and some graphics (depends on game programming and also adjustable via configuration options).
+* The RSP plugin interfaces with the core, and the audio and video plugins (a three stage system).
+
+Open the RSP plugin configuration dialogue from the Options menu in the Project64 Legacy GUI. Each available configuration option is explained below.
+
+### Core
+
+* default setting: Interpreter
+* generally recommended setting: Recompiler
+
+If Recompiler selected, the RSP will use a seperate (low level) recompiling core. This provides far superior performance. In theory the recompiler is slightly less compatible than the interpreter, so you should never need to use the interpreter!
+
+If Interpreter selected, the RSP will use a seperate (low level) interpretive core. Peformance is generally significantly lower. See above about compatibility.
+
+Tip: It follows that any time you do use the RSP interpreter for any reason, you are probably also going to want to use HLE audio to avoid such a severe speed penalty.
+
+### Use HLE Graphics
+
+* default setting: disabled
+* generally recommended setting: enabled if using Jabo D3D video plugins or more for getting speed from icepir8 LLE
+
+If enabled, Dlists will be passed to the video plugin (for high level emulation). This is almost always the preferred solution, for speed and quality with the default plugins. This is also to be enabled if using Jabo D3D video plugins, as they are not LLE and will not work correctly without it.
+
+If disabled, the RSP will process Dlists (provide low level emulated graphics ouput). This is not usually successful with the default plugins.
+
+Changes take effect instantly.
+
+### Use HLE Audio
+
+* default setting: disabled
+* generally recommended setting: disabled
+
+If disabled, the RSP will process Alists (provide low level emulated audio output). This generally provides good compatibility and quality.
+
+If enabled, ALists are passed to the audio plugin (for high level emulation). This may provide better performance or extended capabilities, depending on your [choice of audio plugin](https://www.project64-legacy.com/manual/config_audio.html)
+
+### Enable Cycle Count
+
+* default setting: disabled
+* generally recommended setting: disabled
+
+This setting enables using cycle counting in the RSP so that the core CPU and the RSP execute code concurrently.
+Project 64 Legacy has supporting code to utilize this feature (other emulators may not).
+
+When this is checked the RSP will execute the number of opcodes that the core wants executed and then returns control back to the CPU core.
+Then the CPU core will execute its code for a number of cycles and call the RSP to run more cycles.
+This is repeated until RSP code has completed its task. This gives a more accurate emulation of the N64 hardware.
+
+When unchecked (default) , the RSP executes microcode that will run until the task has completed. This is the default mode of most emulators. 
+
+Changes take effect instantly.
+
+This setting is saved globally, in the /Config/Icepir8sRSP.dat
+
