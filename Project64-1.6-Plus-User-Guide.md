@@ -446,31 +446,103 @@ Options > Settings > ROM Settings
 
 This page covers configuration of the core for each individual ROM. Some of these settings are also available under the General tab, and although the settings have the same meaning there, they have a slightly different purpose.
 
-[General Settings:](https://www.project64-legacy.com/manual/app_rom_settings.html#General_Settings)
+[Settings Upper Tab](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#settings-upper-tab)
 
-1. [CPU core style](https://www.project64-legacy.com/manual/app_rom_settings.html#o1)
-2. [Memory size](https://www.project64-legacy.com/manual/app_rom_settings.html#o2)
-3. [Default save type](https://www.project64-legacy.com/manual/app_rom_settings.html#o3)
-4. [Counter Factor](https://www.project64-legacy.com/manual/app_rom_settings.html#o4)
-5. [Vertical Interrupts per Second](https://www.project64-legacy.com/manual/app_rom_settings.html#o5)
-6. [Emulate AI](https://www.project64-legacy.com/manual/app_rom_settings.html#o6)
-7. [Use TLB](https://www.project64-legacy.com/manual/app_rom_settings.html#o7)
-8. [RSP Audo Signal](https://www.project64-legacy.com/manual/app_rom_settings.html#o8)
-9. [Delay SI interrupt](https://www.project64-legacy.com/manual/app_rom_settings.html#o9)
+1. [CPU core style](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#)
+2. [Memory size](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#)
+3. [Default save type](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#)
+4. [Counter Factor](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#)
+5. [Vertical Interrupts per Second](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#)
+6. [Emulate AI](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#)
+7. [Use TLB](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#)
+8. [RSP Audo Signal](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#)
+9. [Delay SI interrupt](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#)
 
-Recopiler Settings:
+[Settings Lower Tab](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#settings-lower-tab) (Recopiler)
 
-1. [Self-mod code method](https://www.project64-legacy.com/manual/app_rom_settings.html#r1)
-2. [Advanced Block Linking](https://www.project64-legacy.com/manual/app_rom_settings.html#r2)
-3. [Larger Compiler Buffer](https://www.project64-legacy.com/manual/app_rom_settings.html#r3)
-4. [SP Hack](https://www.project64-legacy.com/manual/app_rom_settings.html#r4)
-5. [Register Caching](https://www.project64-legacy.com/manual/app_rom_settings.html#r5)
+1. [Self-mod code method](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#)
+2. [Advanced Block Linking](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#)
+3. [Larger Compiler Buffer](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#)
+4. [SP Hack](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#)
+5. [Register Caching](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#)
 
 Points
 
-    It is highly recommended that you do not make any changes here unless you understand exactly what you are doing. Understanding what you are doing takes experience that cannot be obtained from this manual alone. You are likely to reduce performance and/or stability.
-    The emulator is (hopefully!) supplied with the optimal configuration for (almost) every game!
-    When you make changes here, you are actually editing the Project64 ROM Database (the file Project64.rds). You can also edit this file directly in a text editor - advanced users only! If you get in a mess, the only way to go back to the supplied settings is to replace Project64.rds (from the original downloaded archive). There is no "reset to defaults" button or similar.
+1. It is highly recommended that you do not make any changes here unless you understand exactly what you are doing. Understanding what you are doing takes experience that cannot be obtained from this manual alone. You are likely to reduce performance and/or stability.
+2. The emulator is (hopefully!) supplied with the optimal configuration for (almost) every game!
+3. When you make changes here, you are actually editing the Project64 ROM Database (the file Project64.rds). You can also edit this file directly in a text editor - advanced users only! If you get in a mess, the only way to go back to the supplied settings is to replace Project64.rds (from the original downloaded archive). There is no "reset to defaults" button or similar.
+
+## Settings Upper Tab
+
+### CPU core style
+
+1. Default
+2. Interpreter
+3. Recompiler
+
+* default setting: Recompiler
+* generally recommended setting: Recompiler if it works (Some Rom Hacks and Prototypes may be Interpreter)
+
+The Recompiler and Interpreter are two seperate cores in the emulator (although the Recompiler implementation is based on the Interpreter). Generally, any game that works on the Recompiler will also work on the Interpreter, but not always vice-versa. Explaining the difference between a Recompiler and an Interpreter in a general sense is beyond the scope of this document, suffficient to say that the Recompiler is (usually much) faster but (a little) less compatible, the Interpreter (usually much) slower but (a little) more compatible. If you have a fast enough PC that peformance is not an issue for you, you can probably use the Interpreter all the time, but i wouldn't recommend it since it generally shouldn't offer much advantage.
+
+Note that if you are using the Interpreter, the following settings are ignored (they are only relevant to the recompiler):
+
+1. [Self-mod code method](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#)
+2. [Advanced Block Linking](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#)
+3. [Larger Compiler Buffer](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#)
+4. [Register Caching](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#)
+
+### Memory size
+
+1. Default
+2. 4MB
+3. 8MB
+
+* default setting: 8MB (This is needed for ROM Hacks & Some Prototypes)
+* generally recommended setting: 4MB, unless needed.
+
+An emulated RDRAM size of 4MB is the standard amount of memory an N64 console has.
+
+An emulated RDRAM size of 8MB represents an N64 console with the 4MB memory expansion accessory installed, plus the original 4MB. This results in larger state saves and can lower performance. Most games do not benefit at all from the Expansion Pak. Some games require the Expansion Pak (e.g. Zelda2), some games give you more with it (e.g. Perfect Dark), some games just use it to raise resolution (in which case we recommend you don't use the Expansion Pak since graphics are HLE anyway, see below).
+
+Notes:
+
+* if a game supports the Expansion Pak as an option it will usually tell you in its introduction screens (usually two lines, like "Expansion Pak supported, Expansion Pak detected"). If a game doesn't support the Pak, or absolutely requires it, it probably won't say anything.
+* you gain nothing by using the Expansion Pak on a game that doesn't support it - you just waste resources.
+* further, if a game has optional Expansion Pak support where the Pak is used only to raise screen resolution, it is generally recommended you set this to No, because there's no point wasting resources on higher native resolutions when the graphics are high level emulated (hence largely resolution independant) anyway, also it can often cause severe aspect ratio problems in the video plugin.
+* in rare cases, for reasons unkown to me, the Project64 video plugin requires the Expansion Pak to avoid an Access Violation (even in games that don't use the Expansion Pak). The RDS is already set up for this for all known cases.
+* the above two points explain why the setting may sometimes appear to be logically incorrect - it has been set that way for a good reason!
+* this setting should already be correctly configured for every game by the RDS, don't change it unless you know what you're doing!
+
+### Default save type
+
+1. detect first used type
+2. 4kbit EEPROM
+3. 16kbit EEPROM
+4. 32kbyte SRAM
+5. 128kbyte FlashRAM
+
+ * default setting: * detect first used type
+* generally recommended setting: * detect first used type, unless game uses 16kbit EEPROM or a copy protection system that tries to trick the emulator into using the wrong save type.
+
+You can set any of the four possible native cartridge save types here, but the only one that should be needed is 16kbit EEPROM, because it is not possible for the emulator to detect the difference between a game asking for 16kbit and a game asking for 4kbit - Project64 assumes 4kbit, the more common size. If a game actually needs 16kbit it will either fail to save or not boot unless set to 16kbit EEPROM. The other settings are included for the rare possibility that the autodetect goes wrong - generally, don't set them. Note that MemPak is treated seperately and will work in addition to whatever is selected here.
+
+### Counter Factor"
+
+1. Default
+2. 1
+3. 2
+4. 3
+5. 4
+6. 5
+7. 6
+
+* default setting: * use default (2)
+* generally recommended setting: 1 or 2 (possibly 3, see below)
+
+Counter Factor effects the timing in the core, it's a difficult option to explain, what you need to know is that 2 is the default and best speed you can get in most games without causing problems like missing video frames, 1 is required by some games to prevent flicker or optionally to increase smoothness, and 3 is a possibility for some games to improve performance. Values higher than 3 are likely to cause severe frame loss, leading to instability. But in the hands of experienced users this setting can be used as a crude form of frame-skip. Experienced users only!
+
+
 
 
 
