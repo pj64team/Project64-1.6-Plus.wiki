@@ -178,6 +178,8 @@ Choose a non-default video plugin if:
 * if a 3rd party plugin better supports your (probably legacy) hardware
 * video plugins are extremely complicated, there could be many reasons why you would want to change.
 
+To find out more about selectiing and configuring video plugins go to [Video (Graphics) Plugins](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#video-graphics-plugins)
+
 ## Audio Plugin Selection
 
 Points
@@ -199,6 +201,8 @@ Assuming all those capabilities are available in another plugin.
 
 Note that some games will not work with a dummy sound plugin selected, for technical reasons. For compatibility it is better to simply turn the volume all the way down.
 
+To find out more about selectiing and configuring audio plugins go to [Audio (Sound) Plugins](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#audio-sound-plugins)
+
 ## Input plugin selection
 
 Points
@@ -219,6 +223,8 @@ Choose a non-default input plugin if:
 
 Assuming all those capabilities are available in another plugin.
 
+To find out more about selectiing and configuring input plugins go to [Input (Controller) Plugins](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#input-controller-plugins)
+
 ## RSP plugin selection
 
 Points:
@@ -232,6 +238,8 @@ Open the configuration dialogue of the current RSP plugin from the Options menu 
 Saving your plugin selection
 
 After making your plugin selection, press OK. If a ROM is currently running, you will be prompted to reset the ROM, because plugins cannot be changed during execution. If you don't want to lose your game position, answer 'No', save your game, and go back to the configuration. Otherwise, answer 'Yes'. Project64 will immediately attempt to initialise all the plugins, if this is successful the game will boot with the new plugin selection. Your plugin selection is permanently saved by Project64 until you go back to the configuration and change it. If any plugin fails to initialise, you will receive an error message to this effect - consult the plugin documentation for help with 3rd party plugins.
+
+To find out more about selectiing and configuring rsp plugins go to [RSP (Reality Signal Processor) Plugins](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#rsp-reality-signal-processor-plugins)
 
 # Configuration: Directories
 
