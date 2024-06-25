@@ -26,8 +26,8 @@ In simple terms, you get:
   - Jabo's Direct3D8 1.7.0.47c Unhide Advance Settings.reg (this puts the plugin in Advanced Mode)
   - PlusBasicDInput.chm
   - Project64.cht (Cheat Database)
-  - Project64.rdx (Rom Database Xtra)
   - Project64.rdb (Rom Database)
+  - Project64.rdx (Rom Database Xtra)
 - The plugins in the Plugin folder
   - AziAudio Legacy.dll (Default Audio plugin)
   - Icepir8sLegacyLLE.dll (Default Video plugin)
