@@ -471,7 +471,7 @@ This page covers configuration of the core for each individual ROM. Some of thes
 4. [SP Hack](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#sp-hack)
 5. [RSP Audio Signal](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#rsp-audo-signal)
 6. [Delay SI interrupt](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#delay-si-interrupt)
-7.[Delay RDP interrupt](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#delay-rdp-interrupt)
+7. [Delay RDP interrupt](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#delay-rdp-interrupt)
 8. [Delay RSP interrupt](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#delay-rsp-interrupt)
 9. [Emulate AI](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#emulate-ai)
 
