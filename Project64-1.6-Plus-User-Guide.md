@@ -355,9 +355,9 @@ Options > Settings > Advanced
 
 [Advanced Lower Tab](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#advanced-lower-tab) (checkboxes):
 
-1. [Start emulation when ROM is opened](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#start-emulation-after-roms-are-opened)  (checkbox)
-2. [Overwrite default settings with ones from RDB?](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#overwrite-default-settings-with-ones-from-rdb)  (checkbox)
-3. [Automatically compress instant saves](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#automatically-compress-instant-saves)  (checkbox)
+1. [Start emulation when ROM is opened](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#start-emulation-after-roms-are-opened)
+2. [Overwrite default settings with ones from RDB?](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#overwrite-default-settings-with-ones-from-rdb)
+3. [Automatically compress instant saves](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#automatically-compress-instant-saves)
 
 ## Advanced Upper Tab
 
