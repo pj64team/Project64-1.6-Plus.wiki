@@ -339,8 +339,8 @@ Options > Settings > Advanced
 
 1. [CPU core style](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#cpu-core-style)
 2. [Default Memory Size](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#default-memory-size) 
-3. [Self-mod code method](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#self--mod-code-method) 
-4. [Advanced Block Linking](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#advanced-block-linking]) <- Important control, read this!
+3. [Self-mod code method](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#self-mod-code-method) 
+4. [Advanced Block Linking](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#advanced-block-linking) <- Important control, read this!
 
 [Advanced Lower Tab](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#advanced-lower-tab) (checkboxes):
 
@@ -402,7 +402,7 @@ This is NOT normally set by the RDB, therefore this control IS normally used (un
 
 ### Advanced Lower Tab
 
-### Start emulation after ROMs are opened"
+### Start emulation after ROMs are opened
 
 * default setting: enabled
 * generally recommended setting: enabled, unless you want to edit RDS before boot (see below)
