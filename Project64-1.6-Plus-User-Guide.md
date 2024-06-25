@@ -481,6 +481,8 @@ It is highly recommended that you do not make any changes here unless you unders
 The emulator is (hopefully!) supplied with the optimal configuration for (almost) every game!
 When you make changes here, you are actually editing the Project64 ROM Database (the file Project64.rdb). You can also edit this file directly in a text editor - advanced users only! If you get in a mess, the only way to go back to the supplied settings is to replace Project64.rdb (from the original downloaded archive). There is no "reset to defaults" button or similar.
 
+## Settings Upper Tab
+
 ### CPU core style
 
 1. Default
@@ -574,8 +576,6 @@ You can set any of the four possible native cartridge save types here, but the o
 
 ### Counter Factor
 
-Possible settings:
-
 1. Default
 2. 1
 3. 2
@@ -584,10 +584,97 @@ Possible settings:
 6. 5
 7. 6
 
-* default setting: 2
-* generally recommended setting: 1 or 2 (possibly 3, see below)
+* default setting: 2.
+* generally recommended setting: 1 or 2 (possibly 3, see below).
 
 Counter Factor effects the timing in the core, it's a difficult option to explain, what you need to know is that 2 is the default and best speed you can get in most games without causing problems like missing video frames, 1 is required by some games to prevent flicker or optionally to increase smoothness, and 3 is a possibility for some games to improve performance. Values higher than 3 are likely to cause severe frame loss, leading to instability. But in the hands of experienced users this setting can be used as a crude form of frame-skip. Experienced users only!
+
+## Settings Upper Tab
+
+### Larger Compiler Buffer
+
+Possible settings: checked or unchecked
+
+    default setting unchecked
+    generally recommended setting: unchecked unless it helps
+
+Some games generate particularly complex code structures which tend to overlow the default 20MB compiler buffer and temporarily stall the system, causing a pause in gameplay. By enabling this a game will be given a 50MB buffer, which obviously increases resource usage but may help reduce occurence of overflows and thus improve performance. Most games do not need more than 20MB hence this will usually only waste resources.
+
+### Use TLB
+
+Possible settings: checked or unchecked
+
+    default setting: checked
+    generally recommended setting: unchecked if not needed, checked if needed.
+
+This is another highly technical core feature, it's part of the N64 CPU, used extensively by some games (Goldeneye, Mario etc) and not at all by others (Zelda, Banjo etc). If a game uses the TLB (end user can't tell this without knowing or by trial and error) then this must be enabled or the game will fail with various error messages, usually soon after boot. TLB is an option mainly because you can gain some performance by turning it off where not needed.
+
+### Register Caching
+
+Possible settings: checked or unchecked
+
+    default setting: checked
+    generally recommended setting: checked, unless it causes a failure.
+
+Probably the recompiler's most significant optimisation technique, register caching usually dramatically improves the efficiency of the recompiler, and usually without side effects. The reason this is included as an option is that sometimes register caching will produce an error in a game. Register caching can cause many kinds of obscure errors, such as events in a game not triggering, or a game becoming stuck in a loop, or graphics being messed up, aswell as obvious errors such as a crash. If you find you are having stability problems with the recompiler and not the interpreter, try disabling register caching to see if you can get past the point/game with at least some of the performance of the recompiler.
+
+### SP hack
+
+Possible settings: checked or unchecked
+
+    default setting: unchecked
+    generally recommended setting: checked unless it causes failure
+
+This option was added in v1.5 simply as a performance feature - enabling it gives typically 5% more speed from the core, however a large numbe of games will not be stable with it enabled, therefore it's not set often. Try it if you are desperate for speed, but for most people most of the time it's recommended you leave it off.
+
+### RSP Audo Signal
+
+Possible settings: checked or unchecked
+
+    default setting: unchecked
+    generally recommended setting: unchecked for most, but enabled for certain specific games.
+
+This option has allowed for some once unsupported Musyx games like: Hydro Thunder, NBA Showtime, Disney’s Tarzan  to be playable with either loading with sound available or now accessing speech although not perfect in games such as The World is Not Enough and Resident Evil 2.
+
+### Delay SI interrupt
+
+Possible settings: checked or unchecked
+
+    default setting: unchecked
+    generally recommended setting: unchecked unless needed
+
+This option was added in v1.5 to help a small number of games that were broken in v1.4. It's simply either needed (for example Cruis'N USA) or it isn't. Usually it isn't. 
+
+### Delay RDP interrupt
+
+Possible settings: checked or unchecked
+ 
+
+    default setting: unchecked
+    generally recommended setting: unchecked unless needed
+
+This option was added in v1.6.1 to help a number of games that were broken. It's needed for games such as  (example Ide Yousuke no Mahjong Juku, Kirby 64 - The Crystal Shards, Taz Express, Top Gear / Hyper Bike / Overdrive) 
+
+### Delay RSP interrupt
+
+Possible settings: checked or unchecked
+ 
+
+    default setting: unchecked
+    generally recommended setting: unchecked unless needed
+
+This option was added in v1.6.1 to help a small number of games that were broken. It's needed for games such as: (example NFL Quarterback Club 98) 
+
+### Emulate AI
+
+Possible settings: checked or unchecked
+ 
+
+    default setting: unchecked
+    generally recommended setting: unchecked unless needed
+
+This option was added in v1.6.1 to help a small number of games that had issues with no sound or speech issues such as: (example Hydro Thunder, Disney's Tarzan, Top Gear Rally, Res Evil2, TWINE)
+
 
 # Configuration: ROM Notes
 
