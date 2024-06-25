@@ -134,7 +134,7 @@ Instructions to completely uninstall Project64:
 - Remove any shortcuts you have to Project64 (Start menu, desktop shortcuts, etc.)
 - Delete your root Project64 folder (e.g. C:\Project64 1.6 Plus) and you're done.
 
-You may need to restart your system for the file associations to clear (if you were using Shell Integration).
+You may need to restart your system for the [ROM Shell integration](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#rom-shell-integration) to clear (if you were using [ROM Shell integration](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#rom-shell-integration)).
 
 A re-installation of Project64 is just as easy to install, except that you carry out by launching Project64 1.6 Plus.exe and going through the set-up process again.
 
@@ -317,7 +317,7 @@ Options > Settings > ROM Selection
 * Max # of ROMs Remembered (Max 10) - These are shown in File > Recent ROMs.
 * Max # of ROM Dirs Remembered (Max 10) - These are shown in File > Recent Rom Directories.
 * Enable/Disable the Browser completely by toggling the Use ROM Browser checkbox.
-   * this is on by default, and by un-checking, you disabled the ROM Browser and makes Project64 have to load a ROM via File/Open or file association only
+   * this is on by default, and by un-checking, you disabled the ROM Browser and makes Project64 have to load a ROM via File/Open or [ROM Shell integration](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#rom-shell-integration) only
 * Enable/Disable Directory Recursion by togging the Directory Recursion checkbox.
   * this allows all sub-folders of a chosen folder to be included and is on by default
 * Add or Remove fields from the Browser by selecting (click on) the field you want to add or remove and clicking the Add or Remove button.
