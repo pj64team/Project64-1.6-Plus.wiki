@@ -35,7 +35,8 @@ In simple terms, you get:
   - Jabo Direct3D6.dll (Jabo's Direct3D6 Video plugin)
   - Jabo Direct3D8.dll (Jabo's Direct3D8 Video plugin)
   - Jabo Dsound.dll (Jabo's Direct Sound Audio plugin)
-  - Jabo's Direct3D8 1.7.0.47a.dll (Created for Project64 1.7 with Texture Pack Support) Also note this was an early beta, & has problems with any Legend of Zelda MM Games/Hacks) Use Jabo's D3D8 V1.6 Plus or Icepir8s LegacyLLE (Final) Ver. 0.3.2a
+  - Jabo's Direct3D8 1.7.0.47a.dll (Created for Project64 1.7 with Texture Pack Support)
+    Also note that this was an early beta, and has problems with any Legend of Zelda MM Games/Hacks. Use Jabo's D3D8 V1.6 Plus or Icepir8s LegacyLLE (Final) Ver. 0.3.2a
   - No audio.dll (A dummy audio plugin for use if you wish to use without any audio)
   - NRage Legacy Input.dll (NRage's Input plugin that supports both DirectInput and XInput)
   - RSP.dll (Jabo & Zilmar's Reality Signal Processor)
