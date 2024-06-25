@@ -316,8 +316,10 @@ Options > Settings > ROM Selection
 
 * Max # of ROMs Remembered (Max 10) - These are shown in File > Recent ROMs.
 * Max # of ROM Dirs Remembered (Max 10) - These are shown in File > Recent Rom Directories.
-* Enable/Disable the Browser completely by toggling the Use ROM Browser checkbox
-* Enable/Disable Directory Recursion by toggling the Directory Recursion checkbox
+* Enable/Disable the Browser completely by toggling the Use ROM Browser checkbox.
+   * this is on by default, and by un-checking, you disabled the ROM Browser and makes Project64 have to load a ROM via File/Open or file association only
+* Enable/Disable Directory Recursion by togging the Directory Recursion checkbox.
+  * this allows all sub-folders of a chosen folder to be included and is on by default
 * Add or Remove fields from the Browser by selecting (click on) the field you want to add or remove and clicking the Add or Remove button.
 * Change the order of fields by clicking the field you want to move and clicking Up or Down. Top to bottom in the window represent Left to Right in the browser.
 
@@ -464,7 +466,7 @@ This page covers configuration of the core for each individual ROM. Some of thes
 5. [Game save type](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#game-save-type)
 6. [Counter Factor](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#counter-factor)
 
-[Settings Lower Tab](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#settings-upper-tab-1)
+[Settings Lower Tab](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#settings-lower-tab)
 
 1. [Larger Compiler Buffer](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#larger-compiler-buffer)
 2. [Use TLB](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#use-tlb)
@@ -590,7 +592,7 @@ You can set any of the four possible native cartridge save types here, but the o
 
 Counter Factor effects the timing in the core, it's a difficult option to explain, what you need to know is that 2 is the default and best speed you can get in most games without causing problems like missing video frames, 1 is required by some games to prevent flicker or optionally to increase smoothness, and 3 is a possibility for some games to improve performance. Values higher than 3 are likely to cause severe frame loss, leading to instability. But in the hands of experienced users this setting can be used as a crude form of frame-skip. Experienced users only!
 
-## Settings Upper Tab
+## Settings Lower Tab
 
 ### Larger Compiler Buffer
 
