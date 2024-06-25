@@ -2271,7 +2271,7 @@ Points:
 
 1. Not all the suggestions below will improve performance for you. Some will only reduce quality, stability etc. You have to try them and see the effects for yourself.
 2. Some of these suggestions have the potential to do damage to your hardware or software or data or all three. Any such damage that results from your following the suggestions listed on this page is entirely your own responsiblity - take care and don't do anything you are no confident you understand - seek advice from hardware internet sites etc. if you need to.
-3. As a general rule, FPS in Project64 depends on your CPU, not your graphics card, because most users are CPU limited, not graphics card limited, but the graphics card can become the limiting factor at high resolutions with high levels of FSAA, or if you have a below[ minimum spec](https://www.project64-legacy.com/manual/min_spec.html). graphics card.
+3. As a general rule, FPS in Project64 depends on your CPU, not your graphics card, because most users are CPU limited, not graphics card limited, but the graphics card can become the limiting factor at high resolutions with high levels of FSAA, or if you have a below minimum spec graphics card.
 4. The generally most significant factors are listed first, descending to the least significant (i.e. the most to the least likely to help, in my opinion and experience).
 
 Check problem is not being caused by one of your plugins - plugins can stall the emulator by design or due to bugs in their coding.
