@@ -496,7 +496,7 @@ The Recompiler and Interpreter are two seperate cores in the emulator (although 
 
 Note that if you are using the Interpreter, the following settings are ignored (they are only relevant to the recompiler):
 
-[Self. mod code method](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide/_edit#o2)
+[Self-mod code method](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide/_edit#o2)
 [Advanced Block Linking](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide/_edit#o4)
 [Larger Compile Buffer](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide/_edit#o7)
 [Register Caching](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide/_edit#o9)
@@ -518,8 +518,8 @@ Notes:
 
 * if a game supports the Expansion Pak as an option it will usually tell you in its introduction screens (usually two lines, like "Expansion Pak supported, Expansion Pak detected"). If a game doesn't support the Pak, or absolutely requires it, it probably won't say anything.
 * you gain nothing by using the Expansion Pak on a game that doesn't support it - you just waste resources.
-further, if a game has optional Expansion Pak support where the Pak is used only to raise screen resolution, it is generally recommended you set this to No, because there's no point wasting resources on higher native resolutions when the graphics are high level emulated (hence largely resolution independant) anyway, also it can often cause severe aspect ratio problems in the video plugin.
-* in rare cases, for reasons unkown to me, the Project64 video plugin requires the Expansion Pak to avoid an Access Violation (even in games that don't use the Expansion Pak). The RDB is already set up for this for all known cases.
+further, if a game has optional Expansion Pak support where the Pak is used only to raise screen resolution, it is generally recommended you set this to No, because there's no point wasting resources on higher native resolutions when the graphics are high level emulated (hence largely resolution independent) anyway, also it can often cause severe aspect ratio problems in the video plugin.
+* in rare cases, for reasons unknown to me, the Project64 video plugin requires the Expansion Pak to avoid an Access Violation (even in games that don't use the Expansion Pak). The RDB is already set up for this for all known cases.
 * the above two points explain why the setting may sometimes appear to be logically incorrect - it has been set that way for a good reason!
 *this setting should already be correctly configured for every game by the RDB, don't change it unless you know what you're doing!
 
@@ -593,85 +593,64 @@ Counter Factor effects the timing in the core, it's a difficult option to explai
 
 ### Larger Compiler Buffer
 
-Possible settings: checked or unchecked
-
-    default setting unchecked
-    generally recommended setting: unchecked unless it helps
+* default setting unchecked
+*  generally recommended setting: unchecked (unless needed)
 
 Some games generate particularly complex code structures which tend to overlow the default 20MB compiler buffer and temporarily stall the system, causing a pause in gameplay. By enabling this a game will be given a 50MB buffer, which obviously increases resource usage but may help reduce occurence of overflows and thus improve performance. Most games do not need more than 20MB hence this will usually only waste resources.
 
 ### Use TLB
 
-Possible settings: checked or unchecked
-
-    default setting: checked
-    generally recommended setting: unchecked if not needed, checked if needed.
+* default setting: checked
+* generally recommended setting: unchecked (if not needed).
 
 This is another highly technical core feature, it's part of the N64 CPU, used extensively by some games (Goldeneye, Mario etc) and not at all by others (Zelda, Banjo etc). If a game uses the TLB (end user can't tell this without knowing or by trial and error) then this must be enabled or the game will fail with various error messages, usually soon after boot. TLB is an option mainly because you can gain some performance by turning it off where not needed.
 
 ### Register Caching
 
-Possible settings: checked or unchecked
-
-    default setting: checked
-    generally recommended setting: checked, unless it causes a failure.
+* default setting: checked
+* generally recommended setting: checked, (uncheck if it causes a failure).
 
 Probably the recompiler's most significant optimisation technique, register caching usually dramatically improves the efficiency of the recompiler, and usually without side effects. The reason this is included as an option is that sometimes register caching will produce an error in a game. Register caching can cause many kinds of obscure errors, such as events in a game not triggering, or a game becoming stuck in a loop, or graphics being messed up, aswell as obvious errors such as a crash. If you find you are having stability problems with the recompiler and not the interpreter, try disabling register caching to see if you can get past the point/game with at least some of the performance of the recompiler.
 
 ### SP hack
 
-Possible settings: checked or unchecked
+* default setting: unchecked
+* generally recommended setting: unchecked (unless needed)
 
-    default setting: unchecked
-    generally recommended setting: checked unless it causes failure
-
-This option was added in v1.5 simply as a performance feature - enabling it gives typically 5% more speed from the core, however a large numbe of games will not be stable with it enabled, therefore it's not set often. Try it if you are desperate for speed, but for most people most of the time it's recommended you leave it off.
+This option was added in v1.5 simply as a performance feature - enabling it gives typically 5% more speed from the core, however a large number of games will not be stable with it enabled, therefore it's not set often. Try it if you are desperate for speed, but for most people most of the time it's recommended you leave it off.
 
 ### RSP Audo Signal
 
-Possible settings: checked or unchecked
-
-    default setting: unchecked
-    generally recommended setting: unchecked for most, but enabled for certain specific games.
+* default setting: unchecked
+* generally recommended setting: unchecked (but enabled for certain specific games).
 
 This option has allowed for some once unsupported Musyx games like: Hydro Thunder, NBA Showtime, Disney’s Tarzan  to be playable with either loading with sound available or now accessing speech although not perfect in games such as The World is Not Enough and Resident Evil 2.
 
 ### Delay SI interrupt
 
-Possible settings: checked or unchecked
-
-    default setting: unchecked
-    generally recommended setting: unchecked unless needed
+* default setting: unchecked
+* generally recommended setting: unchecked (unless needed).
 
 This option was added in v1.5 to help a small number of games that were broken in v1.4. It's simply either needed (for example Cruis'N USA) or it isn't. Usually it isn't. 
 
 ### Delay RDP interrupt
 
-Possible settings: checked or unchecked
- 
-
-    default setting: unchecked
-    generally recommended setting: unchecked unless needed
+* default setting: unchecked
+* generally recommended setting: unchecked (unless needed).
 
 This option was added in v1.6.1 to help a number of games that were broken. It's needed for games such as  (example Ide Yousuke no Mahjong Juku, Kirby 64 - The Crystal Shards, Taz Express, Top Gear / Hyper Bike / Overdrive) 
 
 ### Delay RSP interrupt
 
-Possible settings: checked or unchecked
- 
-
-    default setting: unchecked
-    generally recommended setting: unchecked unless needed
+* default setting: unchecked
+* generally recommended setting: unchecked (unless needed)
 
 This option was added in v1.6.1 to help a small number of games that were broken. It's needed for games such as: (example NFL Quarterback Club 98) 
 
 ### Emulate AI
 
-Possible settings: checked or unchecked
- 
-
-    default setting: unchecked
-    generally recommended setting: unchecked unless needed
+* default setting: unchecked
+* generally recommended setting: unchecked (unless needed).
 
 This option was added in v1.6.1 to help a small number of games that had issues with no sound or speech issues such as: (example Hydro Thunder, Disney's Tarzan, Top Gear Rally, Res Evil2, TWINE)
 
