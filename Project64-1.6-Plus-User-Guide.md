@@ -406,7 +406,7 @@ This setting can be overridden on a per-ROM basis (by the RDB, see [ROM settings
 
 Notes:
 
-* Project64 1.6 Plus game compatibility was only thoroughly tested with ABL enabled, due to time constraints. If you turn ABL off, there is a possibility that some ROMs may need their settings adjusted - occasionally a higher self-modifying code method is needed. There is also a chance that some games will not work at all with ABL turned off, so be prepared to turn it back on [on a per-ROM basis](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#l).
+* Project64 1.6 Plus game compatibility was only thoroughly tested with ABL enabled, due to time constraints. If you turn ABL off, there is a possibility that some ROMs may need their settings adjusted - occasionally a higher self-modifying code method is needed. There is also a chance that some games will not work at all with ABL turned off, so be prepared to turn it back on [on a per ROM basis](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#configuration-rom-settings).
 * Some background info: ABL is not new to Project64 1.4+. The emulator was always using ABL, what is new in 1.4+ is the ability for you to turn it off! During the early stages of Project64 development performance was a major concern, but we expect Project64 to perform better on future PCs without ABL.
 
 This is NOT normally set by the RDB, therefore this control IS normally used (unlike all the other controls on Advanced tab).
