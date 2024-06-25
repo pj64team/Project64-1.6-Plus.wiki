@@ -363,7 +363,7 @@ Notes:
 
 This is almost always set by the RDB, therefore this control is not normally used.
 
-### Memory size
+### Default Memory Size
 
 * default setting: 8MB
 * generally recommended setting: 4MB, But is set for New Prototypes & ROm Hacks needing the full 8MNB (Expansion PAK)
