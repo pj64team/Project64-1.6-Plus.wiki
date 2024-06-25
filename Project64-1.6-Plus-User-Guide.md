@@ -355,7 +355,7 @@ Options > Settings > Advanced
 * default setting: Recompiler
 * generally recommended setting: Recompiler (should not matter if using RDB)
 
-Setting explained under [ROM Settings](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#configuration-rom-settings). This setting can be overridden on a per-ROM basis (by the RDB, see [ROM settings](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#configuration-rom-settings), if [Overwrite default settings with ones from RDB?](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#) is enabled and a value is set in the RDB - this control will then be ignored.
+Setting explained under [ROM Settings](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#configuration-rom-settings). This setting can be overridden on a per-ROM basis (by the RDB, see [ROM settings](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#configuration-rom-settings), if [Overwrite default settings with ones from RDB?](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#overwrite-default-settings-with-ones-from-rdb) is enabled and a value is set in the RDB - this control will then be ignored.
 
 Notes:
 
@@ -456,31 +456,30 @@ This page covers configuration of the core for each individual ROM. Some of thes
 
 [Settings Upper Tab](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#settings-upper-tab)
 
-1. [CPU core style](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#)
-2. [Memory size](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#)
-3. [Default save type](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#)
-4. [Counter Factor](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#)
-5. [Vertical Interrupts per Second](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#)
-6. [Emulate AI](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#)
-7. [Use TLB](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#)
-8. [RSP Audio Signal](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#)
-9. [Delay SI interrupt](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#)
+1. [CPU core style](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#cpu-core-style-1)
+2. [Memory size](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#memory-size)
+3. [Self-mod code method](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#self-mod-code-method-1)
+4. [Advanced Block Linking](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#advanced-block-linking-1)
+5. [Default save type](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#default-save-type)
+6. [Counter Factor](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#counter-factor)
 
-[Settings Lower Tab](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#settings-lower-tab) (Recompiler)
+[Settings Lower Tab](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#settings-lower-tab)
 
-1. [Self-mod code method](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#)
-2. [Advanced Block Linking](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#)
-3. [Larger Compiler Buffer](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#)
-4. [SP Hack](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#)
-5. [Register Caching](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#)
+1. [Larger Compiler Buffer](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#larger-compiler-buffer)
+2. [Use TLB](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#use-tlb)
+3. [Register Caching](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#register-caching)
+4. [SP Hack](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#sp-hack)
+5. [RSP Audio Signal](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#rsp-audio-signal)
+6. [Delay SI interrupt](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#delay-si-interrupt)
+7.[Delay RDP interrupt](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#delay-rdp-interrupt)
+8. [Delay RSP interrupt](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#delay-rsp-interrupt)
+9. [Emulate AI](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#emulate-ai)
 
 Points
 
-1. It is highly recommended that you do not make any changes here unless you understand exactly what you are doing. Understanding what you are doing takes experience that cannot be obtained from this manual alone. You are likely to reduce performance and/or stability.
-2. The emulator is (hopefully!) supplied with the optimal configuration for (almost) every game!
-3. When you make changes here, you are actually editing the Project64 ROM Database (the file Project64.rdb). You can also edit this file directly in a text editor - advanced users only! If you get in a mess, the only way to go back to the supplied settings is to replace Project64.rdb (from the original downloaded archive). There is no "reset to defaults" button or similar.
-
-## Settings Upper Tab
+It is highly recommended that you do not make any changes here unless you understand exactly what you are doing. Understanding what you are doing takes experience that cannot be obtained from this manual alone. You are likely to reduce performance and/or stability.
+The emulator is (hopefully!) supplied with the optimal configuration for (almost) every game!
+When you make changes here, you are actually editing the Project64 ROM Database (the file Project64.rdb). You can also edit this file directly in a text editor - advanced users only! If you get in a mess, the only way to go back to the supplied settings is to replace Project64.rdb (from the original downloaded archive). There is no "reset to defaults" button or similar.
 
 ### CPU core style
 
@@ -489,16 +488,16 @@ Points
 3. Recompiler
 
 * default setting: Recompiler
-* generally recommended setting: Recompiler if it works (Some Rom Hacks and Prototypes may be Interpreter)
+* generally recommended setting: Recompiler if it works
 
-The Recompiler and Interpreter are two separate cores in the emulator (although the Recompiler implementation is based on the Interpreter). Generally, any game that works on the Recompiler will also work on the Interpreter, but not always vice-versa. Explaining the difference between a Recompiler and an Interpreter in a general sense is beyond the scope of this document, sufficient to say that the Recompiler is (usually much) faster but (a little) less compatible, the Interpreter (usually much) slower but (a little) more compatible. If you have a fast enough PC that performance is not an issue for you, you can probably use the Interpreter all the time, but I wouldn't recommend it since it generally shouldn't offer much advantage.
+The Recompiler and Interpreter are two seperate cores in the emulator (although the Recompiler implementation is based on the Interpreter). Generally, any game that works on the Recompiler will also work on the Interpreter, but not always vice-versa. Explaining the difference between a Recompiler and an Interpreter in a general sense is beyond the scope of this document, suffficient to say that the Recompiler is (usually much) faster but (a little) less compatible, the Interpreter (usually much) slower but (a little) more compatible. If you have a fast enough PC that peformance is not an issue for you, you can probably use the Interpreter all the time, but i wouldn't recommend it since it generally shouldn't offer much advantage.
 
 Note that if you are using the Interpreter, the following settings are ignored (they are only relevant to the recompiler):
 
-1. [Self-mod code method](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#)
-2. [Advanced Block Linking](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#)
-3. [Larger Compiler Buffer](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#)
-4. [Register Caching](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#)
+[Self. mod code method](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide/_edit#o2)
+[Advanced Block Linking](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide/_edit#o4)
+[Larger Compile Buffer](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide/_edit#o7)
+[Register Caching](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide/_edit#o9)
 
 ### Memory size
 
@@ -506,96 +505,40 @@ Note that if you are using the Interpreter, the following settings are ignored (
 2. 4MB
 3. 8MB
 
-* default setting: 8MB (this is needed for some games to function, as well as ROM hacks & some prototypes)
-* generally recommended setting: 4MB, unless needed.
+* default setting: 8MB (this is needed for Most ROM Hacks & some prototypes).
+* generally recommended setting: 4MB (unless Expanison is supported or it is a ROM Hack, Prototype).
 
 An emulated RDRAM size of 4MB is the standard amount of memory an N64 console has.
 
-An emulated RDRAM size of 8MB represents an N64 console with the 4MB memory expansion accessory installed, plus the original 4MB. This results in larger state saves and can lower performance. Most games do not benefit at all from the Expansion Pak. Some games require the Expansion Pak (e.g. Legend of Zelda: Majora's Mask), some games give you more with it (e.g. Perfect Dark), some games just use it to raise resolution (in which case we recommend you don't use the Expansion Pak since graphics are HLE anyway, see below).
+An emulated RDRAM size of 8MB represents an N64 console with the 4MB memory expansion accessory installed, plus the original 4MB. This results in larger state saves and can lower performance. Most games do not benefit at all from the Expansion Pak. Some games require the Expansion Pak (e.g. Zelda2), some games give you more with it (e.g. Perfect Dark), some games just use it to raise resolution (in which case we recommend you don't use the Expansion Pak since graphics are HLE anyway, see below).
 
 Notes:
 
 * if a game supports the Expansion Pak as an option it will usually tell you in its introduction screens (usually two lines, like "Expansion Pak supported, Expansion Pak detected"). If a game doesn't support the Pak, or absolutely requires it, it probably won't say anything.
 * you gain nothing by using the Expansion Pak on a game that doesn't support it - you just waste resources.
-* further, if a game has optional Expansion Pak support where the Pak is used only to raise screen resolution, it is generally recommended you set this to 'No', because there's no point wasting resources on higher native resolutions when the graphics are high level emulated (hence largely resolution independent) anyway, also it can often cause severe aspect ratio problems in the video plugin.
-* in rare cases, for reasons unknown to me, the Project64 video plugin requires the Expansion Pak to avoid an Access Violation (even in games that don't use the Expansion Pak). The RDB is already set up for this for all known cases.
+further, if a game has optional Expansion Pak support where the Pak is used only to raise screen resolution, it is generally recommended you set this to No, because there's no point wasting resources on higher native resolutions when the graphics are high level emulated (hence largely resolution independant) anyway, also it can often cause severe aspect ratio problems in the video plugin.
+* in rare cases, for reasons unkown to me, the Project64 video plugin requires the Expansion Pak to avoid an Access Violation (even in games that don't use the Expansion Pak). The RDB is already set up for this for all known cases.
 * the above two points explain why the setting may sometimes appear to be logically incorrect - it has been set that way for a good reason!
-* this setting should already be correctly configured for every game by the RDB, don't change it unless you know what you're doing!
-
-### Default save type
-
-1. detect first used type
-2. 4kbit EEPROM
-3. 16kbit EEPROM
-4. 32kbyte SRAM
-5. 128kbyte FlashRAM
-
- * default setting: * detect first used type
-* generally recommended setting: * detect first used type, unless game uses 16kbit EEPROM or a copy protection system that tries to trick the emulator into using the wrong save type.
-
-You can set any of the four possible native cartridge save types here, but the only one that should be needed is 16kbit EEPROM, because it is not possible for the emulator to detect the difference between a game asking for 16kbit and a game asking for 4kbit - Project64 assumes 4kbit, the more common size. If a game actually needs 16kbit it will either fail to save or not boot unless set to 16kbit EEPROM. The other settings are included for the rare possibility that the autodetect goes wrong - generally, don't set them. Note that Memory Pak is treated separately and will work in addition to whatever is selected here.
-
-### Counter Factor"
-
-1. Default
-2. 1
-3. 2
-4. 3
-5. 4
-6. 5
-7. 6
-
-* default setting: * use default (2)
-* generally recommended setting: 1 or 2 (possibly 3, see below)
-
-Counter Factor effects the timing in the core, it's a difficult option to explain, what you need to know is that 2 is the default and best speed you can get in most games without causing problems like missing video frames, 1 is required by some games to prevent flicker or optionally to increase smoothness, and 3 is a possibility for some games to improve performance. Values higher than 3 are likely to cause severe frame loss, leading to instability. But in the hands of experienced users this setting can be used as a crude form of frame-skip. Experienced users only!
-
-### Emulate AI
-
- * default setting: unchecked
-* generally recommended setting: unchecked unless needed
-
-This option was added in v1.6.1 to help a small number of games that had issues with no sound or speech issues such as: (example Hydro Thunder, Disney's Tarzan, Top Gear Rally, Res Evil2, TWINE)
-
-### Use TLB
-
-* default setting: checked
-* generally recommended setting: unchecked if not needed, checked if needed.
-
-This is another highly technical core feature, it's part of the N64 CPU, used extensively by some games (Goldeneye, Mario etc.) and not at all by others (Zelda, Banjo etc.). If a game uses the TLB (end user can't tell this without knowing or by trial and error) then this must be enabled or the game will fail with various error messages, usually soon after boot. TLB is an option mainly because you can gain some performance by turning it off where not needed.
-
-### RSP Audio Signal
-
-* default setting: unchecked
-* generally recommended setting: unchecked for most, but enabled for certain specific games.
-
-This option has allowed for some once unsupported Musyx games like: Hydro Thunder, NBA Showtime, Disney’s Tarzan  to be playable with either loading with sound available or now accessing speech although not perfect in games such as The World is Not Enough and Resident Evil 2.
-
-### Delay SI interrupt
-
-* default setting: unchecked
-* generally recommended setting: unchecked unless needed
-
-This option was added in v1.5 to help a small number of games that were broken in v1.4. It's simply either needed (for example Cruis'N USA) or it isn't. Usually it isn't. 
+*this setting should already be correctly configured for every game by the RDB, don't change it unless you know what you're doing!
 
 ### Self-mod code method
 
-* Default
-* None
-* Cache
-* Check Memory & Cache
-* Check Memory Advance
-* Change Memory & Cache
-* Protect Memory
+1. Default
+2. None
+3. Cache
+4. Check Memory & Cache
+5. Check Memory Advance
+6. Change Memory & Cache
+7. Protect Memory
 
-* default setting: Cache
-* generally recommended settings: highly game dependent! (see below)
+* default setting: Check Memory Advance
+* generally recommended settings: highly game dependant! (see below)
 
-Many games use "self-modifying code". In a nutshell, this makes them harder to keep running during play. Project64 has several methods of dealing with these situations, which range from fast at one end to more secure (stable) at the other. In order from fastest to most secure these are:
+Many games use "self modifying code". In a nutshell, this makes them harder to keep running during play. Project64 has several methods of dealing with these situations, which range from fast at one end to more secure (stable) at the other. In order from fastest to most secure these are:
 
 None > Cache > Check Memory and Cache > Check Memory Advance > Change Memory and Cache > Protect Memory
 
-If a game does not use self modifying code (e.g. Super Mario 64) this can be set to None (but read notes below). A typical self modifying code game such as Zelda (and many others) are optimal on "check memory and cache" or "change memory and cache" or "check memory advance" (depends on game). Some games will only run stable on "protect memory", which is a very secure method. Some trial and error is needed for you to find out which setting is best - you are looking for the fastest method that doesn't crash.
+If a game does not use self modifying code (e.g. Mario64) this can be set to None (but read notes below). A typical self modifying code game such as Zelda (and many others) are optimal on "check memory and cache" or "change memory and cache" or "check memory advance" (depends on game). Some games will only run stable on "protect memory", which is a very secure method. Some trial and error is needed for you to find out which setting is best - you are looking for the fastest method that doesn't crash.
 
 Notes:
 
@@ -607,37 +550,46 @@ Notes:
 
 ### Advanced Block Linking
 
-* Default
-* Off
-* On
+1. Default
+2. On
+3. Off
 
 * default setting: On
-* generally recommended setting: highly game dependent! (see below)
+* generally recommended setting: highly game dependant! (see below)
 
-Advanced Block Linking is one of Project64's speed optimization techniques - it usually provides a speed vs. smoothness tradeoff that you'd want to set globally (for all games) under the [General](https://www.project64-legacy.com/manual/Manual/html/4%20configuration/app_options.htm) tab, according to whether you have a fast or slow PC. On is usually (often significantly) faster than Off but may be less smooth. This depends on the game. A few games run particularly badly with this On, or may require this to be On or Off, which is why the RDB sometimes does set this control.
+Advanced Block Linking is one of Project64's speed optimisation techniques - it usually provides a speed vs. smoothness tradeoff that you'd want to set globally (for all games) under the [General](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide/app_options.htm) tab, according to whether you have a fast or slow PC. On is usually (often significantly) faster than Off but may be less smooth. This depends on the game. Afew games run particularly badly with this On, or may require this to be On or Off, which is why the RDB sometimes does set this control.
 
-### Larger Compiler Buffer
+### Game Save type
 
-* default setting:  unchecked
-* generally recommended setting: unchecked unless it helps
+1. Use First Used Save Type
+2. 4kbit EEPROM
+3. 16kbit EEPROM
+4. 32kbyte SRAM
+5. 128kbyte FlashRAM
 
-Some games generate particularly complex code structures which tend to overflow the default 20MB compiler buffer and temporarily stall the system, causing a pause in gameplay. By enabling this a game will be given a 50MB buffer, which obviously increases resource usage but may help reduce occurrence of overflows and thus improve performance. Most games do not need more than 20MB hence this will usually only waste resources 
+* default setting: Use First Used Save Type
+* generally recommended setting: Use First Used Save Type (unless game uses 16kbit EEPROM or a copy protection system that tries to trick the emulator into using the wrong save type)
 
-### SP hack
+You can set any of the four possible native cartridge save types here, but the only one that should be needed is 16kbit EEPROM, because it is not possible for the emulator to detect the difference between a game asking for 16kbit and a game asking for 4kbit - Project64 assumes 4kbit, the more common size. If a game actually needs 16kbit it will either fail to save or not boot unless set to 16kbit EEPROM. The other settings are included for the rare possibility that the autodetect goes wrong - generally, don't set them. Note that MemPak is treated seperately and will work in addition to whatever is selected here.
 
-* default setting: unchecked
-* generally recommended setting: checked unless it causes failure
+### Counter Factor
 
-This option was added in v1.5 simply as a performance feature - enabling it gives typically 5% more speed from the core, however a large number of games will not be stable with it enabled, therefore it's not set often. Try it if you are desperate for speed, but for most people most of the time it's recommended you leave it off.
+Possible settings:
 
-### Register Caching
+1. Default
+2. 1
+3. 2
+4. 3
+5. 4
+6. 5
+7. 6
 
-* default setting: checked
-* generally recommended setting: checked, unless it causes a failure.
+* default setting: 2
+* generally recommended setting: 1 or 2 (possibly 3, see below)
 
-Probably the recompiler's most significant optimization technique, register caching usually dramatically improves the efficiency of the recompiler, and usually without side effects. The reason this is included as an option is that sometimes register caching will produce an error in a game. Register caching can cause many kinds of obscure errors, such as events in a game not triggering, or a game becoming stuck in a loop, or graphics being messed up, as well as obvious errors such as a crash. If you find you are having stability problems with the recompiler and not the interpreter, try disabling register caching to see if you can get past the point/game with at least some of the performance of the recompiler.
+Counter Factor effects the timing in the core, it's a difficult option to explain, what you need to know is that 2 is the default and best speed you can get in most games without causing problems like missing video frames, 1 is required by some games to prevent flicker or optionally to increase smoothness, and 3 is a possibility for some games to improve performance. Values higher than 3 are likely to cause severe frame loss, leading to instability. But in the hands of experienced users this setting can be used as a crude form of frame-skip. Experienced users only!
 
-# Configuring ROM Notes
+# Configuration: ROM Notes
 
 This tab is only available when [Hide Advanced Settings](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#hide-advanced-settings) is unchecked!
 
