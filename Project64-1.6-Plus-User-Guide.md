@@ -53,7 +53,7 @@ Since you are reading this, you've probably done this already, but it will inclu
 Project64 1.6 Plus is provided as a zip file. This is very simple, as there is no installation to do.
 
 - Place the zip file where you intend to keep it.
-- Right click on the zip file and select extract here
+- Right click on the zip file and select extract here (if you do not have a zip extraction tool, you grab [7zip here](https://www.7-zip.org/)
 - Open the newly created folder
 - Run Project64 1.6 Plus.exe to start the first setup for use.
 
