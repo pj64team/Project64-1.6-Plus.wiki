@@ -496,10 +496,10 @@ The Recompiler and Interpreter are two seperate cores in the emulator (although 
 
 Note that if you are using the Interpreter, the following settings are ignored (they are only relevant to the recompiler):
 
-[Self-modifying code Method](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#self-modifying-code-method-1)
-[Advanced Block Linking](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#advanced-block-linking-1)
-[Larger Compile Buffer](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#larger-compiler-buffer)
-[Register Caching](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#register-caching)
+* [Self-modifying code Method](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#self-modifying-code-method-1)
+* [Advanced Block Linking](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#advanced-block-linking-1)
+* [Larger Compile Buffer](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#larger-compiler-buffer)
+* [Register Caching](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#register-caching)
 
 ### Memory size
 
