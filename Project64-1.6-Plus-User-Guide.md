@@ -109,7 +109,7 @@ The following instructions will completely remove all traces of Project64 from y
 
 You may wish to read backing up before you begin. 
 
-Project64 does not scatter files around your system. The only files it creates are those in its own folder, and the folders you define - there are no files added to your system folders or ROM folders, for example.[
+Project64 does not scatter files around your system. The only files it creates are those in its own folder, and the folders you define - there are no files added to your system folders or ROM folders, for example.
 
 You will find the following access point in the Main Application Window Help Tab
 
