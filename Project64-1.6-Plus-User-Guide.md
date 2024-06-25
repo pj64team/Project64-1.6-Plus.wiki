@@ -460,7 +460,7 @@ This page covers configuration of the core for each individual ROM. Some of thes
 2. [Memory size](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#memory-size)
 3. [Self-mod code method](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#self-mod-code-method-1)
 4. [Advanced Block Linking](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#advanced-block-linking-1)
-5. [Default save type](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#default-save-type)
+5. [Game save type](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#game-save-type)
 6. [Counter Factor](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#counter-factor)
 
 [Settings Lower Tab](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#settings-upper-tab-1)
