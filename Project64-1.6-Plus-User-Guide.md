@@ -230,7 +230,7 @@ Open the configuration dialogue of the current RSP plugin from the Options menu 
 
 Saving your plugin selection
 
-After making your plugin selection, press OK. If a ROM is currently running, you will be prompted to reset the ROM, because plugins cannot be changed during execution. If you don't want to lose your game position, answer 'No', save your game, and go back to the configuration. Otherwise, answer 'Yes'. Project64 will immediately attempt to initialize all the plugins, if this is successful the game will boot with the new plugin selection. Your plugin selection is permanently saved by Project64 until you go back to the configuration and change it. If any plugin fails to initialize, you will receive an error message to this effect - consult the plugin documentation for help with 3rd party plugins.
+After making your plugin selection, press OK. If a ROM is currently running, you will be prompted to reset the ROM, because plugins cannot be changed during execution. If you don't want to lose your game position, answer 'No', save your game, and go back to the configuration. Otherwise, answer 'Yes'. Project64 will immediately attempt to initialise all the plugins, if this is successful the game will boot with the new plugin selection. Your plugin selection is permanently saved by Project64 until you go back to the configuration and change it. If any plugin fails to initialise, you will receive an error message to this effect - consult the plugin documentation for help with 3rd party plugins.
 
 # Configuration: Directories
 
@@ -1980,7 +1980,7 @@ This ROM has not been found in the RDB, OR there is no status defined in the RDB
 
 ## Notes fields
 
-Notes (sometimes called "Comments" in other emulators ) are split into two fields in Project64 to reflect the fact that the core and the plugins are separate and have separate compatibility. (Each game's [status](https://www.project64-legacy.com/manual/using_pj64.html#status) is derived from both the core and the default plugin compatibility considered together).
+Notes (sometimes called "Comments" in other emulators ) are split into two fields in Project64 to reflect the fact that the core and the plugins are separate and have separate compatibility. (Each game's [status](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#rom-status) is derived from both the core and the default plugin compatibility considered together).
 
 When reading both Notes fields it will help you to keep this in mind:
 
@@ -2197,7 +2197,7 @@ There are two ways to capture screenshots from Project64:
 What's the difference?
 
 * The Windows function copies the whole desktop (PRTSCRN) or the current window (ALT+PRTSCRN) to the clipboard, you must then paste the data into a suitable application such as Paint or Photoshop. The "clipboard" as it's known can only (usually) hold one shot at a time, so if you take another you overwrite the first. If you take shots while windowed, ALT+PRTSCRN will include the Project64 GUI.
-* The Project64 D3D6 F3 function writes sequentially numbered Bitmap Image files (snap0000.bmp, snap0001.bmp ... snap9999.bmp) and D3D8 F3 function writes sequentially numbered JPEG Image files (ROM File Name snap0000.jpg, ROM file name snap0001.jpg ... ROM file name snapsnap9999.jpg) into the [current Screenshots folder](https://www.project64-legacy.com/manual/app_directories.html). If you take shots while windowed, it will not include the Project64 GUI. You can press the button as many times as you like (given enough storage space, up to 10,000 captures!)
+* The Project64 D3D6 F3 function writes sequentially numbered Bitmap Image files (snap0000.bmp, snap0001.bmp ... snap9999.bmp) and D3D8 F3 function writes sequentially numbered JPEG Image files (ROM File Name snap0000.jpg, ROM file name snap0001.jpg ... ROM file name snapsnap9999.jpg) into the [current Screenshots folder](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#configuration-directories). If you take shots while windowed, it will not include the Project64 GUI. You can press the button as many times as you like (given enough storage space, up to 10,000 captures!)
 
 Points:
 
@@ -2346,15 +2346,15 @@ Check problem is not being caused by one of your plugins - plugins can stall the
 
 #### Emulator core
 
-* use [Recompiler](https://www.project64-legacy.com/manual/app_rom_settings.html#o1) instead of Interpreter**
+* use [Recompiler](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#cpu-core-style-1) instead of Interpreter**
 * disable Limit FPS - System > Limit FPS (This will uncap the speed to that specific region)
-* enable[ Register Caching](https://www.project64-legacy.com/manual/app_rom_settings.html#r5)**
-* enable[ Advanced Block Linking](https://www.project64-legacy.com/manual/app_rom_settings.html#r2)**
-* enable[ Larger Compiler Buffer](https://www.project64-legacy.com/manual/app_rom_settings.html#r3)**
-* use less secure[ method to handle self-modifying code](https://www.project64-legacy.com/manual/pp_rom_settings.html#r1)**
-* don't enable the[ expansion pack](https://www.project64-legacy.com/manual/app_rom_settings.html#o2) if it's not needed**
-* [ state saving and loading](https://www.project64-legacy.com/manual/save_load_games.html) sometimes helps the recompiler**
-* disable[ TLB](https://www.project64-legacy.com/manual/app_rom_settings.html#o7) (but only if not needed!)**
+* enable[ Register Caching](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#register-caching)**
+* enable[ Advanced Block Linking](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#advanced-block-linking-1)**
+* enable[ Larger Compiler Buffer](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#larger-compiler-buffer)**
+* use less secure[ method to handle self-modifying code](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#self-modifying-code-method-1)**
+* don't enable the[ expansion pack 8MB Memory](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#memory-size) if it's not needed**
+* [ state saving and loading](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#saving--loading-game-progress) sometimes helps the recompiler**
+* disable[ TLB](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#use-tlb) (but only if not needed!)**
 
 #### Plugins
 
