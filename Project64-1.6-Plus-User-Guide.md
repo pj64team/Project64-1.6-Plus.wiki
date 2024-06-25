@@ -1841,7 +1841,7 @@ Changes take effect instantly.
 
 If disabled, the RSP will process Alists (provide low level emulated audio output). This generally provides good compatibility and quality.
 
-If enabled, Alists are passed to the audio plugin (for high level emulation). This may provide better performance or extended capabilities, depending on your [choice of audio plugin](https://www.project64-legacy.com/manual/config_audio.html)
+If enabled, Alists are passed to the audio plugin (for high level emulation). This may provide better performance or extended capabilities, depending on your [choice of audio plugin](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#audio-sound-plugins)
 
 ### Enable Cycle Count
 
