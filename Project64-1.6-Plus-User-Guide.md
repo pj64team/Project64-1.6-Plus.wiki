@@ -24,6 +24,7 @@ In simple terms, you get:
   - Jabo.ini (Jabo video plugin-specific settings)
   - Jabo's Direct3D8 1.7.0.47a Hide Advance Settings.reg (this puts the plugin in Basic Mode)
   - Jabo's Direct3D8 1.7.0.47a Unhide Advance Settings.reg (this puts the plugin in Advanced Mode)
+  - PlusBasicDInput.pdf
   - Project64.cdb (Cheat Database)
   - Project64.rdi (Rom Database Information)
   - Project64.rds (Rom Database Settings)
