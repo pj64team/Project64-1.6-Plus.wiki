@@ -339,7 +339,7 @@ Options > Settings > Advanced
 
 1. [CPU core style](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#cpu-core-style)
 2. [Default Memory Size](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#default-memory-size) 
-3. [Self-mod code method](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#self-mod-code-method) 
+3. [Self-modifying code method](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#self-modifying-code-method) 
 4. [Advanced Block Linking](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#advanced-block-linking) <- Important control, read this!
 
 [Advanced Lower Tab](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#advanced-lower-tab) (checkboxes):
@@ -375,14 +375,14 @@ Setting explained under [ROM Settings](https://github.com/pj64team/Project64-1.6
 Memory size is almost always set by the RDB because the optimal value should be known by the RDB author. It won't be set (in Official files) if the RDB author couldn't determine the correct value (prompting you to find it yourself). Therefore it should not matter what you set this control to.
 
 
-### Self-mod code method
+### Self-modifying code method
 
 * default setting: Check Memory Advance
 * generally recommended setting: Check Memory Advance (should not matter if using RDB)
 
 Setting explained under [ROM Settings](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#configuration-rom-settings). This setting can be overridden on a per-ROM basis (by the RDB, see [ROM settings](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#configuration-rom-settings)), if [Overwrite default settings with ones from RDB?](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#overwrite-default-settings-with-ones-from-rdb) is enabled and a value is set in the RDB - this control will then be ignored.
 
-Self-mod code method is almost always set by the RDB because the optimal value should be known by the RDB author. It won't be set (in Official files) if the RDB author couldn't determine the correct value (prompting you to find it yourself). Therefore it should not matter what you set this control to.
+Self-modifying code method is almost always set by the RDB because the optimal value should be known by the RDB author. It won't be set (in Official files) if the RDB author couldn't determine the correct value (prompting you to find it yourself). Therefore it should not matter what you set this control to.
 
 ### Advanced Block Linking
 
@@ -395,7 +395,7 @@ This setting can be overridden on a per-ROM basis (by the RDB, see [ROM settings
 
 Notes:
 
-* Project64 1.6 Plus game compatibility was only thoroughly tested with ABL enabled, due to time constraints. If you turn ABL off, there is a possibility that some ROMs may need their settings adjusted - occasionally a higher self-mod code method is needed. There is also a chance that some games will not work at all with ABL turned off, so be prepared to turn it back on [on a per-ROM basis](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#l).
+* Project64 1.6 Plus game compatibility was only thoroughly tested with ABL enabled, due to time constraints. If you turn ABL off, there is a possibility that some ROMs may need their settings adjusted - occasionally a higher self-modifying code method is needed. There is also a chance that some games will not work at all with ABL turned off, so be prepared to turn it back on [on a per-ROM basis](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#l).
 * Some background info: ABL is not new to Project64 1.4+. The emulator was always using ABL, what is new in 1.4+ is the ability for you to turn it off! During the early stages of Project64 development performance was a major concern, but we expect Project64 to perform better on future PCs without ABL.
 
 This is NOT normally set by the RDB, therefore this control IS normally used (unlike all the other controls on Advanced tab).
@@ -458,7 +458,7 @@ This page covers configuration of the core for each individual ROM. Some of thes
 
 1. [CPU core style](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#cpu-core-style-1)
 2. [Memory size](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#memory-size)
-3. [Self-mod code method](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#self-mod-code-method-1)
+3. [SSelf-modifying code Method](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#self-modifying-code-method-1)
 4. [Advanced Block Linking](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#advanced-block-linking-1)
 5. [Game save type](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#game-save-type)
 6. [Counter Factor](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#counter-factor)
@@ -496,7 +496,7 @@ The Recompiler and Interpreter are two seperate cores in the emulator (although 
 
 Note that if you are using the Interpreter, the following settings are ignored (they are only relevant to the recompiler):
 
-[Self-mod code method](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide/_edit#o2)
+[Self-modifying code Method](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide/_edit#o2)
 [Advanced Block Linking](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide/_edit#o4)
 [Larger Compile Buffer](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide/_edit#o7)
 [Register Caching](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide/_edit#o9)
@@ -523,7 +523,7 @@ further, if a game has optional Expansion Pak support where the Pak is used only
 * the above two points explain why the setting may sometimes appear to be logically incorrect - it has been set that way for a good reason!
 *this setting should already be correctly configured for every game by the RDB, don't change it unless you know what you're doing!
 
-### Self-mod code method
+### Self-modifying code method
 
 1. Default
 2. None
