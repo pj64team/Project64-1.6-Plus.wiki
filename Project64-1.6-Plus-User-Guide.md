@@ -389,7 +389,7 @@ Self-modifying code method is almost always set by the RDB because the optimal v
 * default setting: On
 * generally recommended setting: On, unless you do need extra speed for your system
 
-Advanced Block Linking is one of Project64 Legacy's speed optimisation techniques, although this is available in [ROM Settings](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#configuration-rom-settings), the setting on this tab will be in effect most of the time. Where this is the case (i.e. where ABL is not being forced by the RDB) this control is a performance option for the recompiler, where setting On gives more speed (higher maximum and overall average speed) and setting Off gives better "smoothness" (higher consistency of speed, less variation from one part of a game to another, fewer hitches and slowdowns, but a lower overall speed). The effect of having ABL on vs. off is probably most noticeable in fast moving racing games such as Diddy Kong Racing and Mario Kart.
+Advanced Block Linking is one of Project64 1.6 Plus's speed optimisation techniques, although this is available in [ROM Settings](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#configuration-rom-settings), the setting on this tab will be in effect most of the time. Where this is the case (i.e. where ABL is not being forced by the RDB) this control is a performance option for the recompiler, where setting On gives more speed (higher maximum and overall average speed) and setting Off gives better "smoothness" (higher consistency of speed, less variation from one part of a game to another, fewer hitches and slowdowns, but a lower overall speed). The effect of having ABL on vs. off is probably most noticeable in fast moving racing games such as Diddy Kong Racing and Mario Kart.
 
 This setting can be overridden on a per-ROM basis (by the RDB, see [ROM settings](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#configuration-rom-settings)), if [Overwrite default settings with ones from RDB?](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#overwrite-default-settings-with-ones-from-rdb) is enabled and a value is set in the RDB - this control will then be ignored.
 
@@ -407,7 +407,7 @@ This is NOT normally set by the RDB, therefore this control IS normally used (un
 * default setting: enabled
 * generally recommended setting: enabled, unless you want to edit RDB before boot (see below)
 
-If enabled, Project64 Legacy will (always) begin emulation immediately after a ROM has finished loading. This is usually what you would want to happen, it saves you having to press "Start Emulation" in the file menu every time you want to play a new game.
+If enabled, Project64 1.6 Plus will (always) begin emulation immediately after a ROM has finished loading. This is usually what you would want to happen, it saves you having to press "Start Emulation" in the file menu every time you want to play a new game.
 
 If disabled, the emulator will wait, with the ROM loaded, until you press Start Emulation to boot the ROM, or do something else. This is to allow you to edit ROM settings before booting the ROM (otherwise you would need to edit settings while the ROM is running and then reset it, which is normally OK but creates a catch 22 if, with the current settings, the ROM is not bootable!).
 
@@ -432,9 +432,9 @@ Notes:
 * default setting: enabled
 * generally recommended setting: enabled
 
-If enabled, Project64 Legacy will zip compress state save files (Slots and Save As...). This may increase the time taken to complete save operations, but the advantage is the reduced hard drive space usage per save (typically half to a third the space).
+If enabled, Project64 1.6 Plus will zip compress state save files (Slots and Save As...). This may increase the time taken to complete save operations, but the advantage is the reduced hard drive space usage per save (typically half to a third the space).
 
-If disabled, Project64 Legacy will write normal (uncompressed) state save files. This may be quicker, depending on your system, but will definitely use more storage space (files will be 4MB or 8MB depending on whether or not the Expansion Pak is enabled).
+If disabled, Project64 1.6 Plus will write normal (uncompressed) state save files. This may be quicker, depending on your system, but will definitely use more storage space (files will be 4MB or 8MB depending on whether or not the Expansion Pak is enabled).
 
 Notes
 
@@ -712,7 +712,7 @@ Removing ROM file associations from Project64 1.6 Plus
 2. Uncheck each box that has a file extension you don't want associated with Project64.
     Press OK.
 3. All your file icons may flash a few times - this is normal.
-4. In Windows, you will see your ROM files lose their Project64 Legacy icon.
+4. In Windows, you will see your ROM files lose their Project64 1.6 Plus icon.
 5. You cannot now start a game by double clicking a ROM in Windows.
 
 # Configuration: Language
@@ -1060,7 +1060,7 @@ Remember graphics problems are not necessarily the fault of the video plugin, th
 
 Options > Configure Graphics Plugin
 
-Below all the tabs are three buttons, OK, Cancel and Apply. Hopefully the first two are self-explanatory - cancel closes discarding changes, OK closes keeping changes (but they aren't actually written to file until you close Project64 Legacy. The Apply button is to allow you to see the effects of changes to graphics configuration in real time, while a game is running. This button does not save changes to file - saving to file is done on application exit. Therefore its a good idea to restart Project64 Legacy once after making a lot of changes that you want to keep, just in case anything crashes.
+Below all the tabs are three buttons, OK, Cancel and Apply. Hopefully the first two are self-explanatory - cancel closes discarding changes, OK closes keeping changes (but they aren't actually written to file until you close Projecxt64 1.6 Plus. The Apply button is to allow you to see the effects of changes to graphics configuration in real time, while a game is running. This button does not save changes to file - saving to file is done on application exit. Therefore its a good idea to restart Projecxt64 1.6 Plus once after making a lot of changes that you want to keep, just in case anything crashes.
 
 General
 
@@ -1761,7 +1761,7 @@ You can also save and load your shortcuts to files, as well as restore their def
 
 Options > Settings:
 
-There are two RSP plugins provided with Project64 Legacy, which contains two cores.
+There are two RSP plugins provided with Project64 1.6 Plus, which contains two cores.
 
 ![](https://www.project64-legacy.com/data/uploads/user_guide/Jabo_RSP_small.png)  ![](https://www.project64-legacy.com/data/uploads/user_guide/Icepir8sLegacyRSP_1.png)
 
@@ -1843,7 +1843,7 @@ Points:
 * The Reality Signal Processor ("RSP") plugin processes most audio and some graphics (depends on game programming and also adjustable via configuration options).
 * The RSP plugin interfaces with the core, and the audio and video plugins (a three stage system).
 
-Open the RSP plugin configuration dialogue from the Options menu in the Project64 Legacy GUI. Each available configuration option is explained below.
+Open the RSP plugin configuration dialogue from the Options menu in the Project64 1.6 Plus GUI. Each available configuration option is explained below.
 
 ### Core
 
@@ -2065,7 +2065,7 @@ This section will take you through starting, stopping, changing & resetting game
 
 ### Starting Games
 
-There are several ways to start a game in Project64 Legacy:
+There are several ways to start a game in Project64 1.6 Plus:
 
 1. [The ROM Browser](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#the-rom-browser)
 2. [File > Open ROM](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#file--open-rom)
@@ -2082,7 +2082,7 @@ It is possible to use a standard Windows file open dialogue to start games. Go F
 
 ### Recent ROM menu
 
-Most users will have a small number of games that they play regularly. To make it easy for you to access these games without wading through all your games, Project64 Legacy saves a list of the most recently opened ROMs in the File menu, under "Recent ROMs". Every time a game is started, (unless it's already the most recent) it's added to the top of the list, and the others are all pushed down one place, so the most recent game will always be at the top, the second most recent second in the list, and so on.
+Most users will have a small number of games that they play regularly. To make it easy for you to access these games without wading through all your games, Project64 1.6 Plus saves a list of the most recently opened ROMs in the File menu, under "Recent ROMs". Every time a game is started, (unless it's already the most recent) it's added to the top of the list, and the others are all pushed down one place, so the most recent game will always be at the top, the second most recent second in the list, and so on.
 
 By default the list shows 10 most recently started games, but this is [adjustable](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#configuration-rom-selection)
 
