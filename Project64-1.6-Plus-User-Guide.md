@@ -4,33 +4,30 @@
 
 ## Preparing your system for Project64 1.6 Plus
 
-To prepare your system for Project64 1.6 Plus Ideally do this before you start using Project64, if you haven't, please read this page now anyway.
+Please complete the following to prepare your system for Project64 1.6 Plus:
 
-Make sure you have a clean and stable system, which means: 
-
+Make sure you have a clean and stable system, which means:
 
 - Have all the latest drivers installed for all your hardware, especially video hardware.
 - Have as few applications running as possible the emulator needs a lot of resources, the more you free the better it will perform.
 - Defragment your hard drive - this could speed ROM loading and improve swap file performance.
-- Temporarily disable any virus checkers or scheduled tasks - if these start while you're playing performance could suffer badly.
-
+- Temporarily disable any virus checkers or scheduled tasks - if these start while you're playing performance could suffer.
 
 If you know your PC is not stable generally (maybe it locks up occasionally while playing PC games, or applications quit or crash for no apparent reason), stop right here and get it fixed! The emulator pushes system components hard and although it will not cause any damage, any existing stability problems that your PC may have are likely to show up when you start using the emulator.
-
 
 ## What is included in the package release
 
 In simple terms, you get:
 
 - The application (Project64 1.6 Plus.exe)
-- the settings files in Config Folder:
-  - Jabo.ini (Jabo video plugins specific settings)
-  - Jabo's Direct3D8 1.7.0.47a Hide Advance Settings.reg (This puts the plugin in Basic Mode)
-  - Jabo's Direct3D8 1.7.0.47a Unhide Advance Settings.reg (This puts the plugin in Advance Mode)
+- The settings files in Config Folder:
+  - Jabo.ini (Jabo video plugin-specific settings)
+  - Jabo's Direct3D8 1.7.0.47a Hide Advance Settings.reg (this puts the plugin in Basic Mode)
+  - Jabo's Direct3D8 1.7.0.47a Unhide Advance Settings.reg (this puts the plugin in Advanced Mode)
   - Project64.cdb (Cheat Database)
   - Project64.rdi (Rom Database Information)
   - Project64.rds (Rom Database Settings)
-- The plugins in Plugin folder
+- The plugins in the Plugin folder
   - AziAudio Legacy.dll (Default Audio plugin)
   - Icepir8sLegacyLLE.dll (Default Video plugin)
   - Icepir8sLegacyRSP.dll (Default RSP plugin)
@@ -40,11 +37,11 @@ In simple terms, you get:
   - Jabo Dsound.dll (Jabo's Direct Sound Audio plugin)
   - Jabo's Direct3D8 1.7.0.47a.dll (Jabo's 1.7 D3D8 Video plugin created for Project64 1.7 with Texture Pack Support)
   - No audio.dll (A dummy audio plugin for use if you wish to use without any audio)
-  - NRage Legacy Input.dll (NRage's Input plugin that supports both Direct and XInput)
+  - NRage Legacy Input.dll (NRage's Input plugin that supports both DirectInput and XInput)
   - RSP.dll (Jabo & Zilmar's Reality Signal Processor)
 - ReadMe text file
 
-You do not get any games included! Please oo not ask us for games! 
+You do not get any games/ROMs included! Please do not ask us for games/ROMs!
 
 ## Standard Installation
 
@@ -61,20 +58,21 @@ All the necessary files to get you started and playing N64 games are included ap
 
 ## Installing games (ROMs)
 
-N. B. There are no games supplied with Project64! It is your responsibility to acquire games.
-The Project64 team cannot help you find commercial games, for legal reasons. Requests for ROMs are not welcome in official Project64 areas of the Internet.
+There are no games supplied with Project64! It is your responsibility to acquire games.
+
+The Project64 team cannot help you find commercial games, for legal reasons. Requests for ROMs are not welcome in official Project64 areas such as forums, GitHub pages, Discord, etc.
 
 To use a game in Project64, the ROM file of that game simply needs to be available locally on your system. This could be your hard drive (recommended) or a CD-ROM or other removable media (since removable media is generally slower, loading times will increase but performance of the emulation itself will not be affected). It is not recommended to try to load games across a network, because apart from the increased time taken, there are possibilities of corruption, although this has been found to work.
 
 To view a ROM or collection of ROMs in the Project64 ROM browser, simply tell Project64 where your ROMs are by selecting the folder via the File menu or by right clicking in the Browser.
 
 Points:
-- Make sure that your ROMs are either uncompressed or are compressed in standard Zip file format. No other file compression format is supported.
-- The ROM file must have a standard N64 ROM file extension, such as .z64, .v64, .rom or in the case of a compressed ROM, one of these extensions inside a .zip file.
+- Make sure that your ROMs are either uncompressed or are compressed in standard ZIP file format. No other file compression format is supported.
+- The ROM file must have a standard N64 ROM file extension, such as .z64, .v64, .n64, .rom or in the case of a compressed ROM, one of these extensions inside a .zip file.
 - The byte order of your ROMs is not important, Project64 can read all standard byte orders. Byte order makes no difference to emulation performance.
 - If you are using zipped ROMs, there must be only one ROM per zip file, so compress your files individually (there are tools available to do this).
 - ROMs in subfolders, are on by default and you can include all games in a folder and sub-folders. Project64 will search through all the subfolders and list all the ROMs together for you.
-- You cannot add ROMs in seperate trees. For example, if you have some ROMS on one hard drive and some more on another drive, you will have to pick one or move them together.
+- You cannot add ROMs in separate trees. For example, if you have some ROMS on one hard drive and some more on another drive, you will have to pick one or move them together.
 - There is no practical limit AFAIK to the number of ROMs you can have in your folder(s), except for the amount of storage space you have.
 - Having zipped ROMs does not effect the speed a game runs at, only the loading time (which may actually be faster, depending on your system).
 
@@ -89,16 +87,15 @@ The Windows Registry is used for most application settings and plugin settings. 
 
 Changes to ROM Settings are saved in the ROM Database (Project64.rdb) This applies to you if you have added any ROMs to the file or changed any entries for existing ROMs.
 
-Any cheat codes you added are saved the Cheat Code file (Project64.cht), so back that up aswell if you want to keep them.
+Any cheat codes you added are saved the Cheat Code file (Project64.cht), so back that up as well if you want to keep them.
 
-Your input configuration profiles can be saved to a file by using Save as with NRage or Save with Jabo.
+Your input configuration profiles can be saved to a file by using Save as with N-Rage or Save with Jabo.
 
 Don't forget to also backup:
 
 - Any 3rd party plugins in your plugins folder.
 - Any save files in your Saves folder,
 - Any ROM files you may have put in your Project64 folder. 
-
 
 ## Uninstalling or Reinstalling Project64 1.6 Plus
 
@@ -110,7 +107,6 @@ You may wish to read backing up before you begin.
 
 Project64 does not scatter files around your system. The only files it creates are those in its own folder, and the folders you define - there are no files added to your system folders or ROM folders, for example.[
 
-
 You will find the following access point in the Main Application Window Help Tab
 
 - Help/Uninstall Application Settings
@@ -121,20 +117,20 @@ You will find the following access point in the Main Application Window Help Tab
 
 Note that these files do NOT delete your Project64 folder on your hard drive, ONLY the Project64 registry entries. You can delete your Project64 folder with your delete key.
 
-The Uninstall process has been tested and should pose no risk to your system but backing up your Windows registry is general good practice. We, the Project64 team are not responsible for any harm that results from your use or incorrect use of these files.
+The uninstall process has been tested and should pose no risk to your system but backing up your Windows registry is general good practice. We, the Project64 team are not responsible for any harm that results from your use or incorrect use of these files.
 
 Instructions to completely uninstall Project64:
 
-- Backup anything you want saved
+- Backup anything you want saved.
 - When Project64 is open, use the Help Tab options as shown above.
 - You will be prompted to uninstall the settings of choice from the registry.
-- You must answer "Yes"
+- You must answer "Yes".
 - You will be told "Information and prompted to finish the procedure.
 - Remove any 3rd party plugins you installed as per their instructions
-- Remove any shortcuts you have to Project64 (Start menu etc.)
-- Delete your root Project64 folder (e.g. C:\Project64 1.6 Plus) and you're done. 
+- Remove any shortcuts you have to Project64 (Start menu, desktop shortcuts, etc.)
+- Delete your root Project64 folder (e.g. C:\Project64 1.6 Plus) and you're done.
 
-You may need to restart your system for the file associations to clear (if you were using Shell Integration)
+You may need to restart your system for the file associations to clear (if you were using Shell Integration).
 
 A re-installation of Project64 is just as easy to install, except that you carry out by launching Project64 1.6 Plus.exe and going through the set-up process again.
 
@@ -144,7 +140,7 @@ A re-installation of Project64 is just as easy to install, except that you carry
 
 Options > Settings
 
-The choice of plugins has a huge impact on the running of the emulator. It is highly recommended that people new to Project64 do not change plugins until they have used the emulator for a while and familiarised themselves with it. It is also recommended that you change one plugin at a time to start with, so you can see clearly the effects each is having on the system and trace any problems.
+The choice of plugins has a huge impact on the running of the emulator. It is highly recommended that people new to Project64 do not change plugins until they have used the emulator for a while and familiarized themselves with it. It is also recommended that you change one plugin at a time to start with, so you can see clearly the effects each is having on the system and trace any problems.
 
 It is impossible for me to state here exactly which plugins you should be using, it depends on factors such as:
 
@@ -157,7 +153,6 @@ You will have to read up about the other plugins, try them, ask knowledgeable pe
 
 There are three types of plugin that can be selected in Project64. One plugin of each type can be selected at a time via the Project64 Settings dialog. (It is not possible to assign specific plugins to specific games).
 
-
 1. [Video plugin](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#video-plugin-selection) (also called Graphics Plugin)
 2. [Audio plugin](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#audio-plugin_selection) (also called Sound Plugin)
 3. [Input plugin](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#input-plugin-selection) (also called Controller Plugin)
@@ -165,7 +160,7 @@ There are three types of plugin that can be selected in Project64. One plugin of
 
 After reading those sections, if none of the reasons to change plugins apply to you, stick with the defaults! If you are not sure, try the default plugins first and see how you go. There are time tested reasons for this advice.
 
-Each plugin type has an "About" button next to the menu. When pressed, this opens a dialogue from the selected the plugin, which the author of that plugin may use to display information such as his name, the version etc. (It is not compulsory for a plugin author to provide an About box, if not the button will be greyed out - it also not compulsory to provide a configuration dialog - if not, the appropriate menu item will be greyed out).
+Each plugin type has an "About" button next to the menu. When pressed, this opens a dialogue from the selected the plugin, which the author of that plugin may use to display information such as his name, the version etc. (it is not compulsory for a plugin author to provide an About box, if not the button will be greyed out - it also not compulsory to provide a configuration dialog - if not, the appropriate menu item will be greyed out).
 
 ## Video Plugin Selection
 
@@ -198,25 +193,25 @@ Choose the No audio plugin if:
 
 Assuming all those capabilities are available in another plugin.
 
- Note that some games will not work with a dummy sound plugin selected, for technical reasons. For compatibility it is better to simply turn the volume all the way down.
+Note that some games will not work with a dummy sound plugin selected, for technical reasons. For compatibility it is better to simply turn the volume all the way down.
 
 ## Input plugin selection
 
 Points
 
 1. The input plugin interfaces with the core of the emulator (it is independent of other plugins)
-2. The input plugin is responsible for handling input (obviously), but also optionally MemPak (depending on plugin capability and configuration) and any other type of N64 controller accessory such as the Transfer Pak or Voice Pak.
+2. The input plugin is responsible for handling input (obviously), but also optionally the Memory Pak (depending on plugin capability and configuration) and any other type of N64 controller accessory such as the Transfer Pak or Rumble Pak.
 
 Open the configuration dialogue of the current input plugin ](config-input)from the Options menu.
 
 Choose a non-default input plugin if:
 
 * you want mouse support
-* you want "rapid fire" etc. capabilities, Macros etc.
+* you want "rapid fire" etc. capabilities, macros, etc.
 * you want modifier capability (analogue movement emulation etc.)
 * you want better control over e.g. range and threshold values
-* you want Force Feedback support
-* you want direct support for Rumble Pak, Transfer Pak or Memory Pak*
+* you want force feedback/vibration/rumble support
+* you want direct support for Rumble Pak, Transfer Pak, or Memory Pak*
 
 Assuming all those capabilities are available in another plugin.
 
@@ -228,11 +223,11 @@ Points:
 2. There are 2 RSP plugins provided with Project64 1.6 Plus, which contains two cores.
 3. The RSP plugin interfaces with the core, and the audio and video plugins (a three stage system).
 
-Open the configuration dialogue of the current RSP plugin from the Options menu in the Project64 GUI.plugin configuration dialogue from the Options menu in the Project64 GUI.
+Open the configuration dialogue of the current RSP plugin from the Options menu in the Project64 GUI.
 
 Saving your plugin selection
 
-After making your plugin selection, press OK. If a ROM is currently running, you will be prompted to reset the ROM, because plugins cannot be changed during execution. If you don't want to lose your game position, answer No, save your game, and go back to the configuration. Otherwise, answer Yes. Project64 will immediately attempt to initialise all the plugins, if this is successful the game will boot with the new plugin selection. Your plugin selection is permanently saved by Project64 until you go back to the configuration and change it. If any plugin fails to initialise, you will receive an error message to this effect - consult the plugin documentation for help with 3rd party plugins.
+After making your plugin selection, press OK. If a ROM is currently running, you will be prompted to reset the ROM, because plugins cannot be changed during execution. If you don't want to lose your game position, answer 'No', save your game, and go back to the configuration. Otherwise, answer 'Yes'. Project64 will immediately attempt to initialize all the plugins, if this is successful the game will boot with the new plugin selection. Your plugin selection is permanently saved by Project64 until you go back to the configuration and change it. If any plugin fails to initialize, you will receive an error message to this effect - consult the plugin documentation for help with 3rd party plugins.
 
 # Configuration: Directories
 
@@ -240,22 +235,21 @@ After making your plugin selection, press OK. If a ROM is currently running, you
 
 Options > Settings > Directories
 
-N.B. It is purely a matter of personal preference how you set these folders, but you must have the Plugin folder set correctly for Project64 1.6 Plus to start up properly, if valid (working) plugins aren't found at the configured path when Project64 1.6 Plus is started, you cannot start games. This is by design - plugins are an essential part of the system. You can of course still get into Options to correct the paths
+It is purely a matter of personal preference how you set these folders, but you must have the Plugin folder set correctly for Project64 1.6 Plus to start up properly, if valid (working) plugins aren't found at the configured path when Project64 1.6 Plus is started, you cannot start games. This is by design - plugins are an essential part of the system. You can, of course, still go into the options to correct the paths.
 
 Project64 1.6 Plus allows you to set up to 5 different folders:
 
-1. Plugin Directory - all the plugins you want to be available to Project64 1.6 Plus must be placed together in one folder, by default \Plugin\ subfolder of main Project64 1.6 Plus folder
-2. Rom Directory - by default Project64 1.6 Plus remembers the last used folder and opens to this folder, but if you want to force it to always use the same folder you can.
-3. N64 Auto saves Directory - all the native save types generated will be placed together in this folde, by default \Save\ subfolder of main Project64 1.6 Plus folder
-4. Instant saves folder - if you use state slots, all files generated will be placed in this folder, by default the same folder as for native saves.
-5. Screen Shots Directory - this information is passed to the video plugin for its screenshot function, by default \Screenshots\ subfolder of main Project64 1.6 Plus folder
+1. Plugin directory - all the plugins you want to be available to Project64 1.6 Plus must be placed together in one folder, by default \Plugin\ subfolder of main Project64 1.6 Plus folder.
+2. ROM directory - by default Project64 1.6 Plus remembers the last used folder and opens to this folder, but if you want to force it to always use the same folder you can.
+3. N64 saves directory - all the native save types generated will be placed together in this folder, by default \Save\ subfolder of main Project64 1.6 Plus folder.
+4. Save state folder - if you use save state slots, all files generated will be placed in this folder, by default the same folder as for native saves.
+5. Screenshots directory - this information is passed to the video plugin for its screenshot function, by default \Screenshots\ subfolder of main Project64 1.6 Plus folder.
 
 Each folder can either use a default path, or one that you choose.
 
 You can either type a path in directly, or browse to a folder by pushing the "..." button. Press OK and it will fill in the path for you.
 
 Press OK to save your changes.
-
 
 # Configuration: Options
 
@@ -284,7 +278,7 @@ If disabled, the emulator will carry on running regardless of whether or not it 
 
 If enabled, Project64 will automatically instruct the video plugin to switch to fullscreen once after loading each ROM. This is good (saves you a key press) if you know a game works and doesn't need any configuration changes. You can still return to windowed mode in the usual ways (Escape, ALT+ENTER).
 
-If disabled, games will start windowed. You can switch to fullscreen mode yourself in the usuall ways (Escape, ALT+ENTER, Options menu). This is a little more work (one key press) but recommended, because you can make sure your configuration (particularly graphics plugin tabs) is correct before getting into your game.
+If disabled, games will start windowed. You can switch to fullscreen mode yourself in the usual ways (Escape, ALT+ENTER, Options menu). This is a little more work (one key press) but recommended, because you can make sure your configuration (particularly graphics plugin tabs) is correct before getting into your game.
 
 Notes:
 
@@ -306,7 +300,7 @@ If disabled, the cheat code selection is lost as soon as you load a new ROM, or 
 * default setting: disabled
 * generally recommended setting: For beginners this maybe should be enabled, but advanced users should leave it disabled.
 
-This is a very important control and new in v1.5. When enabled, most of Project64's other controls are hidden from the user. This is because casual fiddling by inexperienced users tends to result in people getting themselves into a mess. It is therefore highly recommended that new users, people with low technical/emulator expertise, and young children, to give a few examples, use the application with this option enabled - the emulator runs just as well with this on or off!Although somewhat limited!
+This is a very important control and was new in v1.5. When enabled, most of Project64's other controls are hidden from the user. This is because casual fiddling by inexperienced users tends to result in people getting themselves into a mess. It is therefore highly recommended that new users, people with low technical/emulator expertise, and young children, to give a few examples, use the application with this option enabled - the emulator runs just as well with this on or off.
 
 # Configuration: ROM Selection
 
@@ -316,17 +310,17 @@ This tab is only available when [Hide Advanced Settings](https://github.com/pj64
 
 Options > Settings > ROM Selection
 
-* Max # of Roms Remembered (Max 10) - These are shown in File>Recent Roms.
-* Max # of Rom Dirs Remembered (Max 10) - These are shown in File>Recent Rom Directories.
+* Max # of ROMs Remembered (Max 10) - These are shown in File > Recent ROMs.
+* Max # of ROM Dirs Remembered (Max 10) - These are shown in File > Recent Rom Directories.
 * Enable/Disable the Browser completely by toggling the Use ROM Browser checkbox
 * Enable/Disable Directory Recursion by toggling the Directory Recursion checkbox
 * Add or Remove fields from the Browser by selecting (click on) the field you want to add or remove and clicking the Add or Remove button.
 * Change the order of fields by clicking the field you want to move and clicking Up or Down. Top to bottom in the window represent Left to Right in the browser.
 
-The following customisations can be made from within the browser itself:
+The following customizations can be made from within the browser itself:
 
 * Resize the browser window by dragging the window edges
-* Maximise/Restore the browser window with the maximise/restore button
+* Maximize/Restore the browser window with the maximize/restore button
 * Resize the width of any column by dragging the edge of the column header
 * Sort by any column by clicking inside the column header. You can sort in either direction by repeated clicking.
 
@@ -347,9 +341,9 @@ Options > Settings > Advanced
 
 [Advanced Lower Tab](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#advanced-lower-tab)
 
-1. [Start emulation when ROM is opened](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#start-emulation-when-rom-is-opened)  (checkboxe)
-2. [Overwrite default settings with ones from RDB?](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#overwrite-default-settings-with-ones-from-rdb?)  (checkboxe)
-3. [Automatically compress instant saves](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#automatically-compress-instant-saves)  (checkboxe)
+1. [Start emulation when ROM is opened](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#start-emulation-when-rom-is-opened)  (checkbox)
+2. [Overwrite default settings with ones from RDB?](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#overwrite-default-settings-with-ones-from-rdb?)  (checkbox)
+3. [Automatically compress instant saves](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#automatically-compress-instant-saves)  (checkbox)
 
 ## Advanced Upper Tab
 
@@ -358,7 +352,7 @@ Options > Settings > Advanced
 * default setting: Recompiler
 * generally recommended setting: Recompiler (should not matter if using RDS)
 
-Setting explained under [ROM Settings](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#configuration-rom-settings). This setting can be overriden on a per-ROM basis (by the RDS, see [ROM settings](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#configuration-rom-settings), if [Overwrite default settings with ones from RDB?](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#) is enabled and a value is set in the RDS - this control will then be ignored.
+Setting explained under [ROM Settings](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#configuration-rom-settings). This setting can be overridden on a per-ROM basis (by the RDS, see [ROM settings](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#configuration-rom-settings), if [Overwrite default settings with ones from RDB?](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#) is enabled and a value is set in the RDS - this control will then be ignored.
 
 Notes:
 
@@ -371,27 +365,27 @@ This is almost always set by the RDS, therefore this control is not normally use
 * default setting: Check Memory Advance
 * generally recommended setting: Check Memory Advance (should not matter if using RDS)
 
-Setting explained under [ROM Settings](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#configuration-rom-settings). This setting can be overriden on a per-ROM basis (by the RDB, see [ROM settings](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#configuration-rom-settings)), if [Overwrite default settings with ones from RDB?](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#) is enabled and a value is set in the RDS - this control will then be ignored.
+Setting explained under [ROM Settings](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#configuration-rom-settings). This setting can be overridden on a per-ROM basis (by the RDB, see [ROM settings](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#configuration-rom-settings)), if [Overwrite default settings with ones from RDB?](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#) is enabled and a value is set in the RDS - this control will then be ignored.
 
-Self.-mod code method is almost always set by the RDB because the optimal value should be known by the RDB author. It won't be set (in Official files) if the RDB author couldn't determine the correct value (prompting you to find it yourself). Therefore it should not matter what you set this control to.
+Self-mod code method is almost always set by the RDB because the optimal value should be known by the RDB author. It won't be set (in Official files) if the RDB author couldn't determine the correct value (prompting you to find it yourself). Therefore it should not matter what you set this control to.
 
 ### Advanced Block Linking
 
 * default setting: On
 * generally recommended setting: Off, unless you need the speed (see below)
 
-Advanced Block Linking is one of Project64 Legacy's speed optimisation techniques, although this is available in [ROM Settings](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#), the setting on this tab will be in effect most of the time. Where this is the case (i.e. where ABL is not being forced by the RDB) this control is a performance option for the recompiler, where setting On gives more speed (higher maximum and overall average speed) and setting Off gives better "smoothness" (higher consistency of speed, less variation from one part of a game to another, fewer jerks and slowdowns, but a lower overall speed). The effect of having ABL on vs. off is probably most noticeable in fast moving racing games such as Didddy Kong Racing and Mario Kart.
+Advanced Block Linking is one of Project64 Legacy's speed optimization techniques, although this is available in [ROM Settings](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#), the setting on this tab will be in effect most of the time. Where this is the case (i.e. where ABL is not being forced by the RDB) this control is a performance option for the recompiler, where setting On gives more speed (higher maximum and overall average speed) and setting Off gives better "smoothness" (higher consistency of speed, less variation from one part of a game to another, fewer hitches and slowdowns, but a lower overall speed). The effect of having ABL on vs. off is probably most noticeable in fast moving racing games such as Diddy Kong Racing and Mario Kart.
 
-This setting can be overriden on a per-ROM basis (by the RDB, see [ROM settings](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#)), if [Overwrite default settings with ones from RDB?](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#) is enabled and a value is set in the RDB - this control will then be ignored.
+This setting can be overridden on a per-ROM basis (by the RDB, see [ROM settings](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#)), if [Overwrite default settings with ones from RDB?](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#) is enabled and a value is set in the RDB - this control will then be ignored.
 
 Notes:
 
 * Project64 1.6 Plus game compatibility was only thoroughly tested with ABL enabled, due to time constraints. If you turn ABL off, there is a possibility that some ROMs may need their settings adjusted - occasionally a higher self-mod code method is needed. There is also a chance that some games will not work at all with ABL turned off, so be prepared to turn it back on [on a per-ROM basis](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#l).
 * Some background info: ABL is not new to Project64 1.4+. The emulator was always using ABL, what is new in 1.4+ is the ability for you to turn it off! During the early stages of Project64 development performance was a major concern, but we expect Project64 to perform better on future PCs without ABL.
 
-This is NOT normally set by the RDS, therecore this control IS normally used! (unlike all the other controls on Advanced tab)
+This is NOT normally set by the RDS, therefore this control IS normally used (unlike all the other controls on Advanced tab).
 
-### Advaned Lower Tab
+### Advanced Lower Tab
 
 ### Start emulation after ROMs are opened"
 
@@ -400,7 +394,7 @@ This is NOT normally set by the RDS, therecore this control IS normally used! (u
 
 If enabled, Project64 Legacy will (always) begin emulation immediately after a ROM has finished loading. This is usually what you would want to happen, it saves you having to press "Start Emulation" in the file menu every time you want to play a new game.
 
-If disabled, the emulator will wait, with the ROM loaded, until you press Start Emulation to boot the ROM, or do something else. This is to allow you to edit ROM settings before booting the ROM (otherwise you would need to edit settings while the ROM is running and then reset it, which is normally OK but creates a catch-22 if, with the current settings, the ROM is not bootable!).
+If disabled, the emulator will wait, with the ROM loaded, until you press Start Emulation to boot the ROM, or do something else. This is to allow you to edit ROM settings before booting the ROM (otherwise you would need to edit settings while the ROM is running and then reset it, which is normally OK but creates a catch 22 if, with the current settings, the ROM is not bootable!).
 
 Changes take effect at next ROM boot.
 
@@ -416,7 +410,7 @@ If disabled, the core settings defined in the RDB will be ignored, and all the d
 Notes:
 
 * If you want to see which value is actually being used at any particular time, check the ROM Settings tab while the game is running.
-*There is little reason why you should ever turn this option off - Project64 requires carefully considered per-game settings for good results, and many important options (e.g. Register Caching) can only be set by the RDB file. This option is included mainly for the developers and advanced users testing games.Changes take effect on the next ROM boot, or when current ROM is reset.
+*There is little reason why you should ever turn this option off - Project64 requires carefully considered per-game settings for good results, and many important options (e.g. Register Caching) can only be set by the RDB file. This option is included mainly for the developers and advanced users testing games. Changes take effect on the next ROM boot, or when current ROM is reset.
 
 ### Automatically compress instant saves
 
@@ -425,7 +419,7 @@ Notes:
 
 If enabled, Project64 Legacy will zip compress state save files (Slots and Save As...). This may increase the time taken to complete save operations, but the advantage is the reduced hard drive space usage per save (typically half to a third the space).
 
-If disabled, Project64 Legacy will write normal (uncompressed) state save files. This may be quicker, depending on your system, but will definately use more storage space (files will be 4MB or 8MB depending on whether or not the Expansion Pak is enabled).
+If disabled, Project64 Legacy will write normal (uncompressed) state save files. This may be quicker, depending on your system, but will definitely use more storage space (files will be 4MB or 8MB depending on whether or not the Expansion Pak is enabled).
 
 Notes
 
@@ -434,7 +428,6 @@ Notes
 * there is no compression for native saves, the files are so small the authors decided it wasn't worth the extra hassle for them or the user.
 
 Changes take effect immediately, or when the next state save is made.
-
 
 # Configuration: ROM Settings
 
@@ -455,10 +448,10 @@ This page covers configuration of the core for each individual ROM. Some of thes
 5. [Vertical Interrupts per Second](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#)
 6. [Emulate AI](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#)
 7. [Use TLB](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#)
-8. [RSP Audo Signal](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#)
+8. [RSP Audio Signal](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#)
 9. [Delay SI interrupt](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#)
 
-[Settings Lower Tab](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#settings-lower-tab) (Recopiler)
+[Settings Lower Tab](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#settings-lower-tab) (Recompiler)
 
 1. [Self-mod code method](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#)
 2. [Advanced Block Linking](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#)
@@ -483,7 +476,7 @@ Points
 * default setting: Recompiler
 * generally recommended setting: Recompiler if it works (Some Rom Hacks and Prototypes may be Interpreter)
 
-The Recompiler and Interpreter are two seperate cores in the emulator (although the Recompiler implementation is based on the Interpreter). Generally, any game that works on the Recompiler will also work on the Interpreter, but not always vice-versa. Explaining the difference between a Recompiler and an Interpreter in a general sense is beyond the scope of this document, suffficient to say that the Recompiler is (usually much) faster but (a little) less compatible, the Interpreter (usually much) slower but (a little) more compatible. If you have a fast enough PC that peformance is not an issue for you, you can probably use the Interpreter all the time, but i wouldn't recommend it since it generally shouldn't offer much advantage.
+The Recompiler and Interpreter are two separate cores in the emulator (although the Recompiler implementation is based on the Interpreter). Generally, any game that works on the Recompiler will also work on the Interpreter, but not always vice-versa. Explaining the difference between a Recompiler and an Interpreter in a general sense is beyond the scope of this document, sufficient to say that the Recompiler is (usually much) faster but (a little) less compatible, the Interpreter (usually much) slower but (a little) more compatible. If you have a fast enough PC that performance is not an issue for you, you can probably use the Interpreter all the time, but I wouldn't recommend it since it generally shouldn't offer much advantage.
 
 Note that if you are using the Interpreter, the following settings are ignored (they are only relevant to the recompiler):
 
@@ -498,19 +491,19 @@ Note that if you are using the Interpreter, the following settings are ignored (
 2. 4MB
 3. 8MB
 
-* default setting: 8MB (This is needed for ROM Hacks & Some Prototypes)
+* default setting: 8MB (this is needed for some games to function, as well as ROM hacks & some prototypes)
 * generally recommended setting: 4MB, unless needed.
 
 An emulated RDRAM size of 4MB is the standard amount of memory an N64 console has.
 
-An emulated RDRAM size of 8MB represents an N64 console with the 4MB memory expansion accessory installed, plus the original 4MB. This results in larger state saves and can lower performance. Most games do not benefit at all from the Expansion Pak. Some games require the Expansion Pak (e.g. Zelda2), some games give you more with it (e.g. Perfect Dark), some games just use it to raise resolution (in which case we recommend you don't use the Expansion Pak since graphics are HLE anyway, see below).
+An emulated RDRAM size of 8MB represents an N64 console with the 4MB memory expansion accessory installed, plus the original 4MB. This results in larger state saves and can lower performance. Most games do not benefit at all from the Expansion Pak. Some games require the Expansion Pak (e.g. Legend of Zelda: Majora's Mask), some games give you more with it (e.g. Perfect Dark), some games just use it to raise resolution (in which case we recommend you don't use the Expansion Pak since graphics are HLE anyway, see below).
 
 Notes:
 
 * if a game supports the Expansion Pak as an option it will usually tell you in its introduction screens (usually two lines, like "Expansion Pak supported, Expansion Pak detected"). If a game doesn't support the Pak, or absolutely requires it, it probably won't say anything.
 * you gain nothing by using the Expansion Pak on a game that doesn't support it - you just waste resources.
-* further, if a game has optional Expansion Pak support where the Pak is used only to raise screen resolution, it is generally recommended you set this to No, because there's no point wasting resources on higher native resolutions when the graphics are high level emulated (hence largely resolution independant) anyway, also it can often cause severe aspect ratio problems in the video plugin.
-* in rare cases, for reasons unkown to me, the Project64 video plugin requires the Expansion Pak to avoid an Access Violation (even in games that don't use the Expansion Pak). The RDS is already set up for this for all known cases.
+* further, if a game has optional Expansion Pak support where the Pak is used only to raise screen resolution, it is generally recommended you set this to 'No', because there's no point wasting resources on higher native resolutions when the graphics are high level emulated (hence largely resolution independent) anyway, also it can often cause severe aspect ratio problems in the video plugin.
+* in rare cases, for reasons unknown to me, the Project64 video plugin requires the Expansion Pak to avoid an Access Violation (even in games that don't use the Expansion Pak). The RDS is already set up for this for all known cases.
 * the above two points explain why the setting may sometimes appear to be logically incorrect - it has been set that way for a good reason!
 * this setting should already be correctly configured for every game by the RDS, don't change it unless you know what you're doing!
 
@@ -525,7 +518,7 @@ Notes:
  * default setting: * detect first used type
 * generally recommended setting: * detect first used type, unless game uses 16kbit EEPROM or a copy protection system that tries to trick the emulator into using the wrong save type.
 
-You can set any of the four possible native cartridge save types here, but the only one that should be needed is 16kbit EEPROM, because it is not possible for the emulator to detect the difference between a game asking for 16kbit and a game asking for 4kbit - Project64 assumes 4kbit, the more common size. If a game actually needs 16kbit it will either fail to save or not boot unless set to 16kbit EEPROM. The other settings are included for the rare possibility that the autodetect goes wrong - generally, don't set them. Note that MemPak is treated seperately and will work in addition to whatever is selected here.
+You can set any of the four possible native cartridge save types here, but the only one that should be needed is 16kbit EEPROM, because it is not possible for the emulator to detect the difference between a game asking for 16kbit and a game asking for 4kbit - Project64 assumes 4kbit, the more common size. If a game actually needs 16kbit it will either fail to save or not boot unless set to 16kbit EEPROM. The other settings are included for the rare possibility that the autodetect goes wrong - generally, don't set them. Note that Memory Pak is treated separately and will work in addition to whatever is selected here.
 
 ### Counter Factor"
 
@@ -554,9 +547,9 @@ This option was added in v1.6.1 to help a small number of games that had issues 
 * default setting: checked
 * generally recommended setting: unchecked if not needed, checked if needed.
 
-This is another highly technical core feature, it's part of the N64 CPU, used extensively by some games (Goldeneye, Mario etc) and not at all by others (Zelda, Banjo etc). If a game uses the TLB (end user can't tell this without knowing or by trial and error) then this must be enabled or the game will fail with various error messages, usually soon after boot. TLB is an option mainly because you can gain some performance by turning it off where not needed.
+This is another highly technical core feature, it's part of the N64 CPU, used extensively by some games (Goldeneye, Mario etc.) and not at all by others (Zelda, Banjo etc.). If a game uses the TLB (end user can't tell this without knowing or by trial and error) then this must be enabled or the game will fail with various error messages, usually soon after boot. TLB is an option mainly because you can gain some performance by turning it off where not needed.
 
-### RSP Audo Signal
+### RSP Audio Signal
 
 * default setting: unchecked
 * generally recommended setting: unchecked for most, but enabled for certain specific games.
@@ -581,13 +574,13 @@ This option was added in v1.5 to help a small number of games that were broken i
 * Protect Memory
 
 * default setting: Cache
-* generally recommended settings: highly game dependant! (see below)
+* generally recommended settings: highly game dependent! (see below)
 
-Many games use "self modifying code". In a nutshell, this makes them harder to keep running during play. Project64 has several methods of dealing with these situations, which range from fast at one end to more secure (stable) at the other. In order from fastest to most secure these are:
+Many games use "self-modifying code". In a nutshell, this makes them harder to keep running during play. Project64 has several methods of dealing with these situations, which range from fast at one end to more secure (stable) at the other. In order from fastest to most secure these are:
 
 None > Cache > Check Memory and Cache > Check Memory Advance > Change Memory and Cache > Protect Memory
 
-If a game does not use self modifying code (e.g. Mario64) this can be set to None (but read notes below). A typical self modifying code game such as Zelda (and many others) are optimal on "check memory and cache" or "change memory and cache" or "check memory advance" (depends on game). Some games will only run stable on "protect memory", which is a very secure method. Some trial and error is needed for you to find out which setting is best - you are looking for the fastest method that doesn't crash.
+If a game does not use self modifying code (e.g. Super Mario 64) this can be set to None (but read notes below). A typical self modifying code game such as Zelda (and many others) are optimal on "check memory and cache" or "change memory and cache" or "check memory advance" (depends on game). Some games will only run stable on "protect memory", which is a very secure method. Some trial and error is needed for you to find out which setting is best - you are looking for the fastest method that doesn't crash.
 
 Notes:
 
@@ -604,30 +597,30 @@ Notes:
 * On
 
 * default setting: On
-* enerally recommended setting: highly game dependant! (see below)
+* generally recommended setting: highly game dependent! (see below)
 
-Advanced Block Linking is one of Project64's speed optimisation techniques - it usually provides a speed vs. smoothness tradeoff that you'd want to set globally (for all games) under the [General](https://www.project64-legacy.com/manual/Manual/html/4%20configuration/app_options.htm) tab, according to whether you have a fast or slow PC. On is usually (often significantly) faster than Off but may be less smooth. This depends on the game. Afew games run particularly badly with this On, or may require this to be On or Off, which is why the RDS sometimes does set this control.
+Advanced Block Linking is one of Project64's speed optimization techniques - it usually provides a speed vs. smoothness tradeoff that you'd want to set globally (for all games) under the [General](https://www.project64-legacy.com/manual/Manual/html/4%20configuration/app_options.htm) tab, according to whether you have a fast or slow PC. On is usually (often significantly) faster than Off but may be less smooth. This depends on the game. A few games run particularly badly with this On, or may require this to be On or Off, which is why the RDS sometimes does set this control.
 
 ### Larger Compiler Buffer
 
 * default setting:  unchecked
-* enerally recommended setting: unchecked unless it helps
+* generally recommended setting: unchecked unless it helps
 
-Some games generate particularly complex code structures which tend to overlow the default 20MB compiler buffer and temporarily stall the system, causing a pause in gameplay. By enabling this a game will be given a 50MB buffer, which obviously increases resource usage but may help reduce occurence of overflows and thus improve performance. Most games do not need more than 20MB hence this will usually only waste resources 
+Some games generate particularly complex code structures which tend to overflow the default 20MB compiler buffer and temporarily stall the system, causing a pause in gameplay. By enabling this a game will be given a 50MB buffer, which obviously increases resource usage but may help reduce occurrence of overflows and thus improve performance. Most games do not need more than 20MB hence this will usually only waste resources 
 
 ### SP hack
 
 * default setting: unchecked
 * generally recommended setting: checked unless it causes failure
 
-This option was added in v1.5 simply as a performance feature - enabling it gives typically 5% more speed from the core, however a large numbe of games will not be stable with it enabled, therefore it's not set often. Try it if you are desperate for speed, but for most people most of the time it's recommended you leave it off.
+This option was added in v1.5 simply as a performance feature - enabling it gives typically 5% more speed from the core, however a large number of games will not be stable with it enabled, therefore it's not set often. Try it if you are desperate for speed, but for most people most of the time it's recommended you leave it off.
 
 ### Register Caching
 
 * default setting: checked
 * generally recommended setting: checked, unless it causes a failure.
 
-Probably the recompiler's most significant optimisation technique, register caching usually dramatically improves the efficiency of the recompiler, and usually without side effects. The reason this is included as an option is that sometimes register caching will produce an error in a game. Register caching can cause many kinds of obscure errors, such as events in a game not triggering, or a game becoming stuck in a loop, or graphics being messed up, aswell as obvious errors such as a crash. If you find you are having stability problems with the recompiler and not the interpreter, try disabling register caching to see if you can get past the point/game with at least some of the performance of the recompiler.
+Probably the recompiler's most significant optimization technique, register caching usually dramatically improves the efficiency of the recompiler, and usually without side effects. The reason this is included as an option is that sometimes register caching will produce an error in a game. Register caching can cause many kinds of obscure errors, such as events in a game not triggering, or a game becoming stuck in a loop, or graphics being messed up, as well as obvious errors such as a crash. If you find you are having stability problems with the recompiler and not the interpreter, try disabling register caching to see if you can get past the point/game with at least some of the performance of the recompiler.
 
 # Configuring ROM Notes
 
@@ -639,7 +632,7 @@ Options > Settings > ROM Notes
 
 Controls available:
 
-1. [Rom Status](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#rom-status) (menu)
+1. [ROM Status](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#rom-status) (menu)
 2. [Core Note](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#core-note) (text box)
 3. [Plugin Note](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#plugin-note) (text box)	
 
@@ -647,7 +640,7 @@ Points
 
 1. When you make changes here, you are actually editing the Project64 ROM Database Settings (the file Project64.rds). You can also edit this file directly in a text editor - advanced users only! If you get in a mess, the only way to go back to the supplied settings is to replace Project64.rdb (from the original downloaded archive). There is no "reset to defaults" button or similar.
 
-## Rom Status
+## ROM Status
 
 This menu shows a list of all the status categories found in the RDS. You may choose any of these. To add or edit categories, you must edit the RDS in a text editor.
 
@@ -675,8 +668,7 @@ Associating your ROM files with Project64 1.6 Plus
 In Windows 10 and higher, Make sure you right click on Project64 1.6 Plus.exe and start as Administrator. You will now be able to use the function as intended.
 
 1. Go Options menu > choose Settings > Shell Integration tab.
-2. Check each box that has a file extension your would like associated with Project64.
-    Press OK.
+2. Check each box that has a file extension your would like associated with Project64. Press OK.
 3. All your file icons may flash a few times - this is normal.
 4. In Windows, you will see your ROM icons change to the Project64 1.6 Plus icon.
 5. You can now start a game by double clicking a ROM in Windows.
@@ -696,7 +688,7 @@ Removing ROM file associations from Project64 1.6 Plus
 
 File > Language
 
-The first time Project64 is started, it asks you to choose a language. The choices available depend on the contents of the \Lang folder. You can find them in Lang_Files folder provided. (Rename to Lang if you wish to use languages)
+The first time Project64 is started, it asks you to choose a language. The choices available depend on the contents of the \Lang folder. You can find them in Lang_Files folder provided. (Rename to Lang if you wish to use languages).
 
 To change languages at a later date, use the Language menu under the File menu in Project64. Simply click an entry in the list and you should see the GUI text update immediately.
 
@@ -710,7 +702,7 @@ Options > Settings > Plugins > Input (controller) plugins:
 
 Here you can select between Jabo or icepir8 Video  Plugins.
 
-# Jabo's Direct3D8 Grapichs plugin
+# Jabo's Direct3D8 Graphics plugin
 
 
 ![](https://www.project64-legacy.com/data/uploads/user_guide/config_gfx2.png)  ![](https://www.project64-legacy.com/data/uploads/user_guide/jabo_d3d8_Plus_small3.png)
@@ -723,7 +715,7 @@ Because the video plugin has so many options, I have divided the topic by the ta
 
 [Jabo D3D8 Settings](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#jabo-d3d8-settings) | [Jabo-D3D8-Advanced](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#jabo-d3d8-advanced) | [Jabo D3D8 ROM Settings](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#jabo-d3d8-settings) | [Jabo D3D8 Troubleshooting](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#jabo-d3d8-troubleshooting)
 
-Below all the tabs are three buttons, OK, Cancel and Apply. Hopefully the first two are self-explanatory - cancel closes discarding changes, OK closes keeping changes (but they aren't acutally written to registry (disk) until you close Project64. The Apply button (new in v1.4) is to allow you to see the effects of changes to graphics configuration in real time, while a game is running (only for controls which take effect instantly, which is most of them in 1.4; this is detailed with every control), without the awkwardness of having to go back to the dialogue every time. This button does not save changes to the registry - saving to the registry is done on application exit. Therefore its a good idea to restart Project64 once after making a lot of changes that you want to keep, just in case anything crashes.
+Below all the tabs are three buttons, OK, Cancel and Apply. Hopefully the first two are self-explanatory - cancel closes discarding changes, OK closes keeping changes (but they aren't actually written to registry (disk) until you close Project64. The Apply button (new in v1.4) is to allow you to see the effects of changes to graphics configuration in real time, while a game is running (only for controls which take effect instantly, which is most of them in 1.4; this is detailed with every control), without the awkwardness of having to go back to the dialogue every time. This button does not save changes to the registry - saving to the registry is done on application exit. Therefore its a good idea to restart Project64 once after making a lot of changes that you want to keep, just in case anything crashes.
 
 ## Jabo D3D8 Settings
 
@@ -757,9 +749,8 @@ This control sets the resolution of the window, or to put it another way (since 
 
 Notes:
 
-* plugin window resolution and position is independant of the Project64 ROM Browser window resolution and position. This is by design, it may seem strange to you at first.
-* large windowed resolutions can reduce performance, it's usually better to go fullscreen.
-: see points at top about resolution choices.
+* plugin window resolution and position is independent of the Project64 ROM Browser window resolution and position. This is by design, it may seem strange to you at first.
+* large windowed resolutions can reduce performance, it's usually better to go fullscreen. See points at top about resolution choices.
 
 About resolution selection:
 
@@ -768,9 +759,9 @@ About resolution selection:
 
 Changes take effect immediately.
 
-Wide-Screen Window Resolutions
+Widescreen Window Resolutions
 
-848x480, 1024x576 and 1380x768 (depending on your desktop full screen resolution) will make pj64 GUI act like a WS view for a delightful new gaming concept and although still in its experimental stage! try playing Zelda OOT or MM without loving it.
+848x480, 1024x576 and 1380x768 (depending on your desktop full screen resolution) will make Project64 GUI act like a widescreen view for a delightful new gaming concept and although still in its experimental stage! Try playing Zelda Ocarina of Time or Majora's Mask without loving it.
 
 ### Fullscreen Resolution
 
@@ -779,13 +770,13 @@ What is available in this menu depends on what is detected on your system. If a 
 * default setting 640x480 16-bit 60 Hz (Refresh Rate)
 * generally recommended setting: 640x480 32-bit, 1280x960 32-bit or your desktop resolution (see below)
 
-The plugin enumerates and lists all available modes on your system in this menu, in the format: (Horizontal Resolution) x (Vertical Resolution) x (Colour Bit Depth)
+The plugin enumerates and lists all available modes on your system in this menu, in the format: (Horizontal Resolution) x (Vertical Resolution) x (Color Bit Depth)
 
 Notes:
 
-* If 24 bit colour modes are listed, do not select them. Most graphics cards cannot render 3D in 24 bit colour, or they are slower - choose a 32 bit colour mode instead.
-* Do not select a mode that you know your graphics card cannot render 3D in (as a limitation of your graphics card) - for example any 32 bit colour mode on a 3dfx Voodoo3.
-* if you match the fullscreen resolution to your Windows desktop resolution and colour depth, you will be able to switch the emulator quickly between windowed and fullscreen mode without your monitor having to re-synchronise. However, your desktop resolution may not be a good choice... I happen to use 1280x960x32 as my normal windows resolution :)
+* If 24 bit color modes are listed, do not select them. Most graphics cards cannot render 3D in 24-bit color, or they are slower - choose a 32-bit color mode instead.
+* Do not select a mode that you know your graphics card cannot render 3D in (as a limitation of your graphics card) - for example any 32 bit color mode on a 3dfx Voodoo3.
+* if you match the fullscreen resolution to your Windows desktop resolution and color depth, you will be able to switch the emulator quickly between windowed and fullscreen mode without your monitor having to re-synchronize. However, your desktop resolution may not be a good choice...I happen to use 1280x960x32 as my normal windows resolution.
 * see points at top about resolution choices.
 
 Changes take effect next time you go fullscreen.
@@ -797,13 +788,13 @@ See points under "Windowed Resolution" above!
 What is available in this menu depends on what is detected on your system, out of a maximum 5 possible settings. If you want to use a setting not available, consult you graphics card documentation.
 
 1. Transfer Memory
-2. Double Buffer Vsync
-3. Triple Buffer Vsync
+2. Double Buffer V-sync
+3. Triple Buffer V-sync
 
 * default setting: Transfer Memory
 * generally recommended setting: Triple Buffer
 
-Transfer memory means use no extra buffering. This saves video card memory and may be the best option on cards with limited memory. However, all modern cards should be able to buffer without penalty, I suggest you try triple buffering. The other choice is whether you want Vsync or not (see Glossary), I personally prefer not to use Vsync. Note that use of Vsync also depends on your graphics card driver settings, it may already be forced on or off there.
+Transfer memory means use no extra buffering. This saves video card memory and may be the best option on cards with limited memory. However, all modern cards should be able to buffer without penalty, I suggest you try triple buffering. The other choice is whether you want V-sync or not (see Glossary), I personally prefer not to use V-sync. Note that use of V-sync also depends on your graphics card driver settings, it may already be forced on or off there.
 
 Changes take effect next time you go fullscreen. This control does not apply to windowed modes.
 
@@ -814,7 +805,7 @@ If the checkbox is greyed out, the plugin has detected that your system (hardwar
 * default setting: Off
 * generally recommended setting: enabled and as high as possible without losing performance.
 
-If enabled, the plugin instructs your graphics card drivers to use anisotopic filtering. This can improve texture filtering quality dramatically, with a possible performance cost. (A good place to see this difference is e.g. on the grass in Zelda, looking in the mid to far distance).
+If enabled, the plugin instructs your graphics card drivers to use anisotropic filtering. This can improve texture filtering quality dramatically, with a possible performance cost. (A good place to see this difference is e.g. on the grass in Zelda, looking in the mid to far distance).
 
 If disabled, you will get standard bilinear texture filtering from your graphics card.
 
@@ -825,11 +816,11 @@ If this option is greyed out, the plugin has detected that your system (hardware
 * default setting: Off
 * generally recommended setting: enabled
 
-Usually referred to as "FSAA" (Full Scene Anti-Aliasing), this option simply instructs your video card drivers to enable anti-aliasing. The results (performance and quality effects) depend on your ardware capabilities, drivers and configuration. Consult your system documentation for further information.
+Usually referred to as "FSAA" (Full Scene Anti-Aliasing), this option simply instructs your video card drivers to enable anti-aliasing. The results (performance and quality effects) depend on your hardware capabilities, drivers and configuration. Consult your system documentation for further information.
 
 Notes:
 
-* nVidia's drivers appear not to suppport this function in DX6. If you have nVidia hardware you will probably need to force anti-aliasing using via your driver controls or a driver tweak utility.
+* Nvidia's drivers appear not to support this function in DX6. If you have Nvidia hardware you will probably need to force anti-aliasing using via your driver controls or a driver tweak utility.
 * This control will work both windowed and fullscreen, provided your graphics card is capable of both.
 * Some graphics cards may require a particular Buffer Display Mode selected for FSAA to work when in fullscreen (e.g. the Voodoo5 probably won't give you FSAA if set to Transfer Memory).
 
@@ -838,7 +829,7 @@ Setting may require restart of ROM or App for changes to take effect
 ### Brightness
 
 * default setting: Off (100% game default)
-* generally recommended setting: user preference (ideal for dark games likes Doom64, Quake II etc) GF2 cards or lower are not supported on this function.
+* generally recommended setting: user preference (ideal for dark games likes Doom64, Quake II etc.) GF2 cards or lower are not supported on this function.
 
 ### Super2xSaI textures
 
@@ -881,7 +872,7 @@ Rendering:
 
 Points
 
-1. As the tab name suggests, these options have some quite difficult to understand effects. Do not turn any of these option on unless you've first read and understoof the explanations below.
+1. As the tab name suggests, these options have some quite difficult to understand effects. Do not turn any of these option on unless you've first read and understood the explanations below.
 2. These options are all OFF by default for a good reason - in general they cause more problems than they fix!
 3. If you turn any of these things on, don't forget that you've done it! What works in one game may cause problems in another.
 
@@ -933,7 +924,7 @@ If checked, the plugin will use standard DirectX transforms. This could be faste
 * default setting: disabled
 * generally recommended setting: disabled
 
-This forces the relevant depth buffer operation to execute even if the N64 turns them off. This can solve some game or system compatibility issues. It is highly game and situation dependant, refer to browser notes for any games or situations that require this enabled (they are sometimes referred to as FDE/FDC). Try enabling if you notice depth problems, i.e. objects being front of objects that they should be hidden behind. Do not leave these controls enabled generally however, they are known to cause complications with many games.
+This forces the relevant depth buffer operation to execute even if the N64 turns them off. This can solve some game or system compatibility issues. It is highly game and situation dependent, refer to browser notes for any games or situations that require this enabled (they are sometimes referred to as FDE/FDC). Try enabling if you notice depth problems, i.e. objects being front of objects that they should be hidden behind. Do not leave these controls enabled generally however, they are known to cause complications with many games.
 
 ### Copy framebuffer to RDRAM
 
@@ -952,7 +943,7 @@ All settings on this tab are saved in the RDB and are specific to each ROM. The 
 2. [Emulated Height](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#emulated-height) (text box)
 3. [Direct3D Clear Mode](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#direct3d-clear-mode) (menu)
 
-Note that there is one further setting that you should be aware of that cannot be controlled from this tab, because it works not on a per-ROM basis but on a per-calculated-uCode-CRC basis: this is detection of the RSP code simulation, or uCode detect for short , i'll cover it [here](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#ucode) this page.
+Note that there is one further setting that you should be aware of that cannot be controlled from this tab, because it works not on a per-ROM basis but on a per-calculated-uCode-CRC basis: this is detection of the RSP code simulation, or uCode detect for short , I'll cover it [here](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#ucode) this page.
 
 ### Emulated Width
 
@@ -986,7 +977,7 @@ Setting up microcode detect references
 
 Microcodes are nearly always detected correctly internally by the plugin and therefore it should not be something a user has to think about. However, the database is probably not complete and in v1.6 games can switch microcodes at any time during execution, thus the probability of a detect failure somewhere is rather high. We cannot force a particular microcode per ROM, so now the RDB file header is used. If you suffer a uCode detection failure, please refer to the RDB for an example of how to set this up.
 
-### UCode 
+### uCode 
 
 uCode ID | uCode | example(s)
 -- | -- | --
@@ -1030,7 +1021,7 @@ Before you ask for help, please take yourself through the following questions:
 
 Remember graphics problems are not necessarily the fault of the video plugin, they could also, though it less usual, be caused by faults in the core or RSP of the emulator you are using. If you are using Jabo's plugin with the core of another emulator, try with the complete Project64 package first.
 
-# Icepir8's Legacy LLE Grapichs plugin
+# Icepir8's Legacy LLE Graphics plugin
 
 ![](https://www.project64-legacy.com/data/uploads/user_guide/config_gfx2.png) ![](https://www.project64-legacy.com/data/uploads/user_guide/Icepir8sLegacyLLE_small3.png)
 
@@ -1061,7 +1052,7 @@ If Multithread rendering is unchecked, the rendering speed will be very slow. Wh
 * default setting: 0 =auto
 * generally recommended setting: 0
 
-If 0 is used, it will automatically select the best amount of threads for your system to handle.will use multiple thread. You can also select your own amount that you input yourself to decide on the best for your system. Manually you can choose between 0-128.
+If 0 is used, it will automatically select the best amount of threads for your system to handle . You can also select your own amount that you input yourself to decide on the best for your system. Manually you can choose between 0-128.
 
 ## Compatibility
 
@@ -1078,8 +1069,8 @@ Compatibility lets you select to trade compatibility for speed of rendering. If 
 
 ## Capture Format
 
-* default setting: Png
-* generally recommended setting: Users choice.
+* default setting: PNG
+* generally recommended setting: User's choice.
 
 There are three options to choose from:
 
@@ -1093,7 +1084,7 @@ It is really up to the user to decide which format they prefer for Screenshots, 
 
 ## PNG
 
-PNG (.png) PNG or Portable Network Graphics files are a lossless image format. It was designed to replace gif format as gif supported 256 colors unlike PNG which support 16 million colors.
+PNG (.png) or Portable Network Graphics files are a lossless image format. It was designed to replace gif format as gif supported 256 colors unlike PNG which support 16 million colors.
 
 ## Bitmap
 
@@ -1136,9 +1127,9 @@ There are three settings to choose from:
 3. [Depth](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#depth)
 4. [Coverage](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#coverage)
 
-Filtered, uses Interpolation when rendering to screen. Unfiltered don't use
+Filtered, uses Interpolation when rendering to screen.
 
-Unfiltered, is basically the same as nearest Neighbor Interpolation.
+Unfiltered, is basically the same as nearest neighbor.
 
 Depth, outputs the depth buffer to the screen. closer objects are darker and further objects are lighter. Interesting but not useful for game play. This could be very useful if you are making a homebrew rom and are having perspective issues.
 
@@ -1146,7 +1137,7 @@ Coverage, shows what areas have been rendered to. It is interesting to see but i
 
 ## Interpolation
 
-* default setting: Nearest-neighbour
+* default setting: Nearest-neighbor
 * generally recommended setting: default.
 
 This the method your video card will use to resize the image when resizing.
@@ -1156,7 +1147,7 @@ There are two settings to choose from:
 1. [Nearest-neighbour](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#nearest-neighbour) (default)
 2. [Linear](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#linear)
 
-Nearest-neighbour (default), is the fastest. Unless you are using a very low power video card it will not be noticeable.
+Nearest-neighbor (default), is the fastest. Unless you are using a very low power video card it will not be noticeable.
 
 Linear, uses bi-linear scaling to smooth the image as it resizes the output image. This looks better and is the recommended setting.
 
@@ -1183,16 +1174,16 @@ This does what it says on the tin to coin  a phrase. To hide or not to hide? To 
 
 Ice can explain this option in detail for advantages and benefits.
 
-## Enable VSync
+## Enable V-Sync
 
 * default setting: enabled
 * generally recommended setting: Users choice.
 
-What is VSync? To help you we have described it below for for you to add up the Pro and Cons so you can decide.
+What is V-Sync? To help you we have described it below for for you to add up the Pro and Cons so you can decide.
 
-VSync (Vertical Synchronisation), Is the process of timing a graphics card sends each frame to wait until the monitor is ready to start drawing the next frame (this is not necessary - the graphics card can updated frames at any stage during the cycle, which causes image tearing as two consecutive frames are shown at once, the top of one and the bottom of the other). A Project64 video plugin option (display tab), also system dependant. There are advantages and disadvantages to using Vertical Sync. 
+V-Sync (Vertical Synchronization), Is the process of timing a graphics card sends each frame to wait until the monitor is ready to start drawing the next frame (this is not necessary - the graphics card can updated frames at any stage during the cycle, which causes image tearing as two consecutive frames are shown at once, the top of one and the bottom of the other). A Project64 video plugin option (display tab), also system dependent. There are advantages and disadvantages to using Vertical Sync. 
 
-When Enable VSync is checked, rendering speed can be impacted. If a frame finishes just after VSync occurs the plugin has to wait for the next VSync to display the frame. This adds time to render frames. Some roms this is very noticeable effect.
+When Enable V-Sync is checked, rendering speed can be impacted. If a frame finishes just after V-Sync occurs the plugin has to wait for the next V-Sync to display the frame. This adds time to render frames. With some ROMs this is very noticeable effect.
 
 Settings from the plugin are saved globally, in the Icepir8LLE-config.ini file.
 
@@ -1206,7 +1197,7 @@ Options > Configure Audio Plugin
 
 [Jabo Direct Sound Plugin](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#jabos-directsound-plugin) | [Azimer's Legacy Audio](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#azimers-legacy-audio)
 
-Here you can select between Jabo or Azïmer Audio Plugins. (No sound is for no audio at all)
+Here you can select between Jabo or Azimer Audio Plugins. (No sound is for no audio at all).
 
 
 # Jabo's DirectSound plugin
@@ -1223,7 +1214,7 @@ This page covers configuration of Jabo's DirectSound v1.6 Plus
 
 Points
 
-1. The audio plugin does not include an audio emulator! It must be used in conjunction with the RSP plugin. The RSP plugin must be configured with "send Audio Lists to Audio Plugin" disabled or the audio plugin will recieve no audio data and hence you will hear no sound!
+1. The audio plugin does not include an audio emulator! It must be used in conjunction with the RSP plugin. The RSP plugin must be configured with "send Audio Lists to Audio Plugin" disabled or the audio plugin will receive no audio data and hence you will hear no sound!
 2. The audio plugin uses a fixed audio buffer, size chosen carefully by the author.
 
 ## Volume
@@ -1231,7 +1222,7 @@ Points
 * default setting: 100%
 * generally recommended setting: user preference!
 
-This control was added in v1.5 mainly as a way to balance Project64 against other applications. It's function should be fairly obvious. You can use the Up and Down arrows and Page Up and Page Down keys and Mousewheel as shortcuts. Setting all the way down is equivalent to muting the emulator.
+This control was added in v1.5 mainly as a way to balance Project64 against other applications. It's function should be fairly obvious. You can use the Up and Down arrows and Page Up and Page Down keys and mouse wheel as shortcuts. Setting all the way down is equivalent to muting the emulator.
 
 This setting is global (applies to all ROMs), takes effect instantly, and is saved in the registry.
 
@@ -1245,7 +1236,7 @@ Notes:
 
 * You can record for as long as you have hard drive space available.
 * You cannot record particular parts of the audio (background music, sound effects etc.)
-* Note that the file written is a simple waveform (datarate similar to a CD), so it uses a large amount of hard drive space.
+* Note that the file written is a simple waveform (data rate similar to a CD), so it uses a large amount of hard drive space.
 * You could edit the resulting file in any standard waveform editor, compress it to MP3 format, etc., as you wish.
 
 ## Sync game to Audio
@@ -1257,9 +1248,9 @@ If disabled, the audio plugin will output the audio stream as it is supplied. Th
 
 If enabled, the audio plugin will stall (momentarily stop) the emulator when audio data is being supplied faster than it can output cleanly. This will prevent some artifacts, but will have a slight to severe effect on the performance of the whole system. There are three degrees of severity to the side effects that enabling Sync can produce, which applies depends entirely on the game:
 
-1. slight (I would think noticeable to most people) loss of smoothness of the whole system* (e.g. Mario64, Zelda, most games)
+1. slight (I would think noticeable to most people) loss of smoothness of the whole system* (e.g. Super Mario 64, Zelda, most games)
 2. lowering in VI/s (reduction in speed of whole system*) from the normal value (e.g. 60FPS) to a new value (e.g. 45FPS) (e.g. Ridge Racer, Mario Party 2)
-3. complete stall of the whole system* (e.g. Turok2) (whole system" means the whole emulator, not your PC!)
+3. complete stall of the whole system* (e.g. Turok 2) (whole system" means the whole emulator, not your PC!)
 
 Notes:
 
@@ -1330,7 +1321,7 @@ By default the XAudio2 Driver is selected. But the user can use any option via a
 * default setting: 100%
 * generally recommended setting: user preference!
 
- It's function should be fairly obvious. You can use the Up and Down arrows and Page Up and Page Down keys and Mousewheel as shortcuts. Setting all the way down is equivalent to muting the emulator.
+ It's function should be fairly obvious. You can use the Up and Down arrows and Page Up and Page Down keys and mouse wheel as shortcuts. Setting all the way down is equivalent to muting the emulator.
 
 This setting is global (applies to all ROMs), takes effect instantly, and is saved in the AzimersLegacyAudio.ini.
 
@@ -1418,7 +1409,7 @@ Options > Settings > Plugins > Input (controller) plugins:
 
 ![](https://www.project64-legacy.com/data/uploads/user_guide/Jabo_DInput_small.png)  ![](https://www.project64-legacy.com/data/uploads/user_guide/NRage_Legacy_Input_Controls_small.png)
 
-Here you can select between Jabo or NRage Legacy Input  Plugins.
+Here you can select between Jabo or N-Rage Legacy Input  Plugins.
 
 ## Jabo's LegacyInput plugin
 
@@ -1430,7 +1421,7 @@ This page covers configuration of Jabo's Legacy DirectInput 1.6 Plus plugin.
 
 1. [Player1|Player2|Player3|Player4](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#player1player2player3player4) (tabs)
 2. [Game Device](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#game-device) (drop down box)
-3. [deadzone of X%](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#deadzone-of-x) (slider)
+3. [dead zone of X%](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#deadzone-of-x) (slider)
 4. [Plugged In](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#plugged-in) (checkbox)
 5. [Controller Pak](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#controller-pak) (drop down box)
 6. [Range](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#range) (drop down box)
@@ -1441,25 +1432,25 @@ This page covers configuration of Jabo's Legacy DirectInput 1.6 Plus plugin.
 
 ### Player1|Player2|Player3|Player4
 
-The system supports four independant simultaneous sets of input, select the one you wish to configure by clicking the appropriate tab. Each is identical, but the four players correspond to the four physical ports on an N64 system, so you usually must use Player1 for a single player game, Player1 and Player2 for a two player game and so on.
+The system supports four independent simultaneous sets of input, select the one you wish to configure by clicking the appropriate tab. Each is identical, but the four players correspond to the four physical ports on an N64 system, so you usually must use Player1 for a single player game, Player1 and Player2 for a two player game and so on.
 
 ### Game Device
 
 * default setting: None
 * generally recommended setting: whichever input device (gamepad etc.) you wish the current player to use!
 
-### deadzone of X%
+### dead zone of X%
 
 * default setting: 25
 * generally recommended setting: as low as is possible with your input device
 
-This slider allows you to set the deadzone in 1% increments from 0 to 100.
+This slider allows you to set the dead zone in 1% increments from 0 to 100.
 
 A sensible range would be from 5% (a good quality controller) to 25% (a poor quality) controller.
 
-The lower the deadzone, the potentially better your fine control, but the more likely you are to suffer from "ghost" movements and other input errors that arise from the less than perfectly accurate physical reading mechanism your device employs. A device read optically (such as a genuine N64 controller, on a USB port adapter) is likely to be more accurate (so you can use a smaller deadzone) than a device read by potentiometer (such as most current low-cost PC gamepads).
+The lower the dead zone, the potentially better your fine control, but the more likely you are to suffer from "ghost" movements and other input errors that arise from the less than perfectly accurate physical reading mechanism your device employs. A device read optically (such as a genuine N64 controller, on a USB port adapter) is likely to be more accurate (so you can use a smaller dead zone) than a device read by potentiometer (such as most current low-cost PC gamepads).
 
-Deadzone only applies to analogue input devices! Leave it at default for digital devices.
+Dead zone only applies to analogue input devices! Leave it at default for digital devices.
 
 ### Plugged In
 
@@ -1475,17 +1466,16 @@ If disabled, the game will not find a controller present on the relevant port an
 * default setting: Memory Pak
 * recommended setting: enabled
 
-If  None is selected, the plugin indicates that there is no Controller or Rumble Pak present (an empty controller slot). You will not be able to save a game that uses MemPaks.
+If  None is selected, the plugin indicates that there is no Controller or Rumble Pak present (an empty controller slot). You will not be able to save a game that uses Memory Paks.
 
-If Rumble Pak is Selected, the plugin indicates to the application that there is a rumble pak present. This enables the use of Rumble (Force Feedback) for games and Controllers that support this, but it also means that you will not be able to save a game that uses MemPaks until you change the setting back.
-
+If Rumble Pak is Selected, the plugin indicates to the application that there is a rumble pak present. This enables the use of Rumble (Force Feedback) for games and Controllers that support this, but it also means that you will not be able to save a game that uses Memory Paks until you change the setting back.
 
 ### Range
 
 * default setting: 100
 * generally recommended setting: around 65% (see below)
 
-New in v1.5, this sets the outer limit of your analogue movement, but like Deadzone, a smaller value gives better control. If you set this too low you will find that e.g. you cannot run fast in Mario64, if you set it too high, you will use up all your available range too early in the stick's travel (so you would find it harder to walk slow). This control is probably easiest to understand by experimentation. I have found values around 65% seem to be best, so that may be a good starting point.
+New in v1.5, this sets the outer limit of your analogue movement, but like dead zone, a smaller value gives better control. If you set this too low you will find that e.g. you cannot run fast in Mario64, if you set it too high, you will use up all your available range too early in the stick's travel (so you would find it harder to walk slow). This control is probably easiest to understand by experimentation. I have found values around 65% seem to be best, so that may be a good starting point.
 
 ### Load Profile
 
@@ -1566,7 +1556,7 @@ The remaining 6 controls correspond the remaining 6 buttons on the N64 controlle
 
 * A and B are the main (blue and green) buttons.
 * L and R are the two "shoulder" buttons, on the top of the controller.
-* S is the recessed red START button in the centre of the controller.
+* S is the recessed red START button in the center of the controller.
 * Z is the grey "trigger" button underneath the controller.
 
 ## N-Rage Legacy Input 1.6.2 plugin
@@ -1593,7 +1583,7 @@ Most important are the three buttons at the bottom marked "Save", "Use", and "Ca
 Next to those is a drop-down list at the bottom where you can select your language, if you've installed a language pack. Just pick the language from the list, click Save, and then open up the configuration screen again. The language won't change until you save and open up the configuration screen, but you don't have to restart the emulator.
 Controllers support both DirectInput and XInput
 
-By defualt, DirectInput is selected for configuration.
+By default, DirectInput is selected for configuration.
 
 You'll notice in the above example that we've got Controller 1 selected, and that the Controls tab is selected. Each Controller tab has a few buttons and doodads to play with.
 
@@ -1607,7 +1597,7 @@ N64 Mouse allows the use of an N64 mouse control.
 
 Clear Controller lets you clear out all the controls, modifiers, and other settings that may have gotten set. It will "unbind" all keys and buttons, and is useful if you want to start your button assignments from scratch.
 
-Default Config restores all the default button assignments as shown above. It also resets controller pak assignments, modifiers, and all the sliders to defaults. It won't erase any mempak games or anything, but it's helpful if you just want a reasonable set of default keys.
+Default Config restores all the default button assignments as shown above. It also resets controller pak assignments, modifiers, and all the sliders to defaults. It won't erase any Memory Pak games or anything, but it's helpful if you just want a reasonable set of default keys.
 
 Load Profile loads a controller configuration (.cpf) file. Unfortunately, it won't load controller profiles from 1.83 or earlier. Also a bit of warning: if you had assigned controls to a gamepad or other device and try to load a file without that device plugged in, the buttons will not be bound properly. So make sure you leave your gamepads plugged in when you click Load Profile.
 
@@ -1645,7 +1635,7 @@ Absolute: an imaginary "center point" is chosen. Moving the mouse away from this
 
 Keyboard Absolute X and Y are a different way of handling N64 analog stick inputs. Normally, the joystick is held in a direction as long as you press the keyboard key. Using Absolute Keyboard settings, the keys will control the absolute position of the joystick. This means if you hold the "right" key for a while, the virtual N64 joystick moves to the right. When you let go, it stays there. To move it back to the center, you have to press and hold the "left" key for a short time (but if you hold it too long, the joystick will be pressed left).
 
-Finally, Gamepad Deadzone controls how far you can move a gamepad control before it registers as having moved. If you're using a high quality gamepad, you can theoretically move this to 0%. If your character is having spasms without you touching the controller, set this higher. Setting it too high sacrifices fine grain control, making it harder to sneak around in games that require you to press the joystick just a little bit.
+Finally, Gamepad dead zone controls how far you can move a gamepad control before it registers as having moved. If you're using a high quality gamepad, you can theoretically move this to 0%. If your character is having spasms without you touching the controller, set this higher. Setting it too high sacrifices fine grain control, making it harder to sneak around in games that require you to press the joystick just a little bit.
 
 ## N-Rage Legacy Input Modifiers Tab
 
@@ -1693,9 +1683,9 @@ Modifiers let you do things like bind a keyboard key AND a gamepad button to the
 
 ### Controller Paks Configuration
 
-One of the coolest features on the original N64 was the addition of modules that plugged into a port on the bottom of each controller. NRage DirectInput natively supports Memory Paks, the Rumble Pak, and the Transfer Pak; it also should support any pak through a real N64 controller hooked up to your computer through an Adaptoid. You can select the type of controller pak you want the emulator to see as plugged in to your controller.
+One of the coolest features on the original N64 was the addition of modules that plugged into a port on the bottom of each controller. N-Rage DirectInput natively supports Memory Paks, the Rumble Pak, and the Transfer Pak; it also should support any pak through a real N64 controller hooked up to your computer through an Adaptoid. You can select the type of controller pak you want the emulator to see as plugged in to your controller.
 
-There is one setting common to all controller paks, and that is the "RawMode " checkbox. If this is checked, it means that the NRage plugin will handle all controller pak data. If it is not checked, it means that your N64 emulator is responsible for handling all controller pak data. Most people will want to leave this checked. It is also probably a very bad idea to toggle this while a game is running, so if you do want to change it, use a save state, stop emulation, and then change it.
+There is one setting common to all controller paks, and that is the "RawMode" checkbox. If this is checked, it means that the N-Rage plugin will handle all controller pak data. If it is not checked, it means that your N64 emulator is responsible for handling all controller pak data. Most people will want to leave this checked. It is also probably a very bad idea to toggle this while a game is running, so if you do want to change it, use a save state, stop emulation, and then change it.
 
 If "RawMode" is unchecked, you won't be able to set anything here besides the pak type. If it's checked, you'll see some options for the pak type you've selected (if you've selected one).
 
@@ -1705,19 +1695,19 @@ None means that no pak will be plugged in. The N64 will see that there is no per
 
 #### Mem Pak
 
-Mem Pak lets you choose a memory pak directory, choose a mempak (by clicking on it in the list), create new mempaks in the selected directory, and delete mempaks. If you select a mempak in the box on the left, the box on the right will show what savegames are present on that pak, as well as how many blocks each one uses (out of a maximum 123 blocks) and the region of the game that saved it. In the example above, I've selected a mempak with Japanese savegames; as you can see, the names still show up properly. Format MemPak will completely erase the mempak, so be careful. The other three buttons allow you to export and import "notes" in a64 format, and also delete them. A "note" is like a game save file on a mempak; each mempak can have at most 16 notes. Be aware that a few games have certain expectations about their savegames being stored in a certain order or in a set. Messing around with individual notes shouldn't cause problems in most cases, but has the potential to crash games and at worst delete your savegames; to be safe, make a backup of your mempak file before you try to modify it.
+Mem Pak lets you choose a memory pak directory, choose a memory pak (by clicking on it in the list), create new memory paks in the selected directory, and delete memory paks. If you select a memory pak in the box on the left, the box on the right will show what save games are present on that pak, as well as how many blocks each one uses (out of a maximum 123 blocks) and the region of the game that saved it. In the example above, I've selected a memory pak with Japanese save games; as you can see, the names still show up properly. Format Memory Pak will completely erase the memory pak, so be careful. The other three buttons allow you to export and import "notes" in a64 format, and also delete them. A "note" is like a game save file on a memory pak; each memory pak can have at most 16 notes. Be aware that a few games have certain expectations about their save games being stored in a certain order or in a set. Messing around with individual notes shouldn't cause problems in most cases, but has the potential to crash games and at worst delete your save games; to be safe, make a backup of your memory pak file before you try to modify it.
 
 ![](https://www.project64-legacy.com/data/uploads/user_guide/NRage_Legacy_Input_Controller_Pak_3.png)
 
 #### Rumble Pak
 
-Rumble Pak lets you set options for force feedback, if you have a device that supports it. The drop-down list will show any detected force feedback devices compatible with DirectInput. As you can see from the picture, if you haven't selected a compatible device then only Visual Rumble can be toggled. After selecting a device, the relevant options will become available. Constant Force uses one fixed value for the rumble strength, while Ramp Force starts with a fixed value and quickly drops off. "Constant Force" is closer to the original N64 controller, but some people like the feel of "Ramp Force" better. Direct Rumble will only be enabled if you have an Adaptoid plugged in, and sends rumble commands directly to the Adaptoid driver; if you're using a real N64 controller, you should use this or set the pak type to Adaptoid. The "Visual Rumble" tickbox flashes the LEDs on your keyboard if possible when a rumble command is sent by the N64. Rumble Strength sets the relative strength of the controller rumble, and Test Rumble tries to send a rumble command to make sure your controller is set up properly. DirectInput force feedback can be a bit quirky, so if you have trouble please see the separate troubleshooting section
+Rumble Pak lets you set options for force feedback, if you have a device that supports it. The drop-down list will show any detected force feedback devices compatible with DirectInput. As you can see from the picture, if you haven't selected a compatible device then only Visual Rumble can be toggled. After selecting a device, the relevant options will become available. Constant Force uses one fixed value for the rumble strength, while Ramp Force starts with a fixed value and quickly drops off. "Constant Force" is closer to the original N64 controller, but some people like the feel of "Ramp Force" better. Direct Rumble will only be enabled if you have an Adaptoid plugged in, and sends rumble commands directly to the Adaptoid driver; if you're using a real N64 controller, you should use this or set the pak type to Adaptoid. The "Visual Rumble" check box flashes the LEDs on your keyboard if possible when a rumble command is sent by the N64. Rumble Strength sets the relative strength of the controller rumble, and Test Rumble tries to send a rumble command to make sure your controller is set up properly. DirectInput force feedback can be a bit quirky, so if you have trouble please see the separate troubleshooting section
 
 ![](https://www.project64-legacy.com/data/uploads/user_guide/NRage_Legacy_Input_Controller_Pak_4.png)
 
 #### Transfer Pak
 
-Transfer Pak lets you choose Gameboy files for transfer pak emulation. The transfer pak is used to allow you to load character data or enable special features in certain N64 games. Select matching ROM (Gameboy cart) and RAM (savedata) files. For some games, like Perfect Dark, you only need the ROM, but for games that read character data you will need both, because the N64 game reads from the ROM header to figure out what game pak you have plugged in. You will need to use a separate Gameboy emulator to play the Gameboy games (and they should create the RAM files when they first run.) Transfer pak emulation works quite well, but as with memory pak files you should always keep backups, just in case.
+Transfer Pak lets you choose Gameboy files for transfer pak emulation. The transfer pak is used to allow you to load character data or enable special features in certain N64 games. Select matching ROM (Gameboy cart) and RAM (save data) files. For some games, like Perfect Dark, you only need the ROM, but for games that read character data you will need both, because the N64 game reads from the ROM header to figure out what game pak you have plugged in. You will need to use a separate Gameboy emulator to play the Gameboy games (and they should create the RAM files when they first run.) Transfer pak emulation works quite well, but as with memory pak files you should always keep backups, just in case.
 
 Adaptoid Pak will only appear if you have an Adaptoid plugged in when the configuration screen is opened. It lets you use your real N64 controller with real native paks. Why wouldn't you just use the Adaptoid plugin built into your emulator? Well, because with NRage you can use an Adaptoid on controller 1, a PC gamepad on controller 2, and a keyboard and mouse on controller 3.
 
@@ -1728,7 +1718,7 @@ Adaptoid Pak will only appear if you have an Adaptoid plugged in when the config
 
 ### Shortcuts Configuration
 
-To the right of the four controller tabs is a tab labelled "Shortcuts ". Shortcuts are generic buttons you can use for changing pak types on the fly, and for "locking" the mouse. The former are pretty self-explanatory; they change the paktype to the indicated type. For the buttons that "switch" between mempak and another type of pak, pressing the button while a mempak is plugged in will switch to that other pak; if any other pak is plugged in, the key will switch to the mempak. Mouse locking is set whenever any control is assigned to the mouse; it ensures that when you're clicking madly in windowed mode you won't inadvertently click on any menus. However, to turn it off to select from the menus in your emulator you'll need to use it, defaulted to the TAB key. Finally, there's a tickbox labelled "Show messages ". If it is on, a message box will overlay on top of the emulator window when a shortcut is used. It can cause graphical anomalies and crashes with some graphics plugins, so if this happens turn it off.
+To the right of the four controller tabs is a tab labelled "Shortcuts ". Shortcuts are generic buttons you can use for changing pak types on the fly, and for "locking" the mouse. The former are pretty self-explanatory; they change the pak type to the indicated type. For the buttons that "switch" between memory pak and another type of pak, pressing the button while a memory pak is plugged in will switch to that other pak; if any other pak is plugged in, the key will switch to the memory pak. Mouse locking is set whenever any control is assigned to the mouse; it ensures that when you're clicking madly in windowed mode you won't inadvertently click on any menus. However, to turn it off to select from the menus in your emulator you'll need to use it, defaulted to the TAB key. Finally, there's a check box labelled "Show messages". If it is on, a message box will overlay on top of the emulator window when a shortcut is used. It can cause graphical anomalies and crashes with some graphics plugins, so if this happens turn it off.
 
 You can also save and load your shortcuts to files, as well as restore their defaults, just like controller configurations. 
 
@@ -1750,9 +1740,9 @@ Options > Configure RSP Plugin
 
 This page covers configuration of Jabo's Project64 1.6  Reality Signal Processor plugin.
 
-1. [send Audio Lists to Audio Plugin](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#send-audio-lists-to-audio-plugin)
-2. [send Display Lists to Display Plugin](send Audio Lists to Audio Plugin)
-3. [CPU core style](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#cpu-core-style-2)
+1. [send Audio Lists to Audio Plugin](https://www.project64-legacy.com/manual/config_jabo_rsp.html#o1)
+2. [send Display Lists to Display Plugin](https://www.project64-legacy.com/manual/config_jabo_rsp.html#o2)
+3. [CPU core style](https://www.project64-legacy.com/manual/config_jabo_rsp.html#o3)
 
 Points:
 
@@ -1768,7 +1758,7 @@ Open the RSP plugin configuration dialogue from the Options menu in the Project6
 
 If disabled, the RSP will process Alists (provide low level emulated audio output). This generally provides good compatibility and quality.
 
-If enabled, ALists are passed to the audio plugin (for high level emulation). This may provide better performance or extended capabilities, depending on your [choice of audio plugin](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#audio-sound-plugins).
+If enabled, Alists are passed to the audio plugin (for high level emulation). This may provide better performance or extended capabilities, depending on your [choice of audio plugin](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#audio-sound-plugins).
 
 Changes take effect instantly.
 
@@ -1792,9 +1782,9 @@ This setting is NOT saved between sessions.
  * default setting: Recompiler
 * generally recommended setting: Recompiler
 
-If Recompiler selected, the RSP will use a seperate (low level) recompiling core. This provides far superior performance. In theory the recompiler is slightly less compatible than the interpreter but it has been improved in v1.5 to the point where there are no known limitations, so you should never need to use the interpreter!
+If Recompiler selected, the RSP will use a separate (low level) recompiling core. This provides far superior performance. In theory the recompiler is slightly less compatible than the interpreter but it has been improved in v1.5 to the point where there are no known limitations, so you should never need to use the interpreter!
 
-If Interpreter selected, the RSP will use a seperate (low level) interpretive core. Peformance is generally significantly lower. See above about compatibility.
+If Interpreter selected, the RSP will use a separate (low level) interpretive core. Performance is generally significantly lower. See above about compatibility.
 
 Tip: It follows that any time you do use the RSP interpreter for any reason, you are probably also going to want to use HLE audio to avoid such a severe speed penalty.
 
@@ -1827,9 +1817,9 @@ Open the RSP plugin configuration dialogue from the Options menu in the Project6
 * default setting: Interpreter
 * generally recommended setting: Recompiler
 
-If Recompiler selected, the RSP will use a seperate (low level) recompiling core. This provides far superior performance. In theory the recompiler is slightly less compatible than the interpreter, so you should never need to use the interpreter!
+If Recompiler selected, the RSP will use a separate (low level) recompiling core. This provides far superior performance. In theory the recompiler is slightly less compatible than the interpreter, so you should never need to use the interpreter!
 
-If Interpreter selected, the RSP will use a seperate (low level) interpretive core. Peformance is generally significantly lower. See above about compatibility.
+If Interpreter selected, the RSP will use a separate (low level) interpretive core. Performance is generally significantly lower. See above about compatibility.
 
 Tip: It follows that any time you do use the RSP interpreter for any reason, you are probably also going to want to use HLE audio to avoid such a severe speed penalty.
 
@@ -1840,7 +1830,7 @@ Tip: It follows that any time you do use the RSP interpreter for any reason, you
 
 If enabled, Dlists will be passed to the video plugin (for high level emulation). This is almost always the preferred solution, for speed and quality with the default plugins. This is also to be enabled if using Jabo D3D video plugins, as they are not LLE and will not work correctly without it.
 
-If disabled, the RSP will process Dlists (provide low level emulated graphics ouput). This is not usually successful with the default plugins.
+If disabled, the RSP will process Dlists (provide low level emulated graphics output). This is not usually successful with the default plugins.
 
 Changes take effect instantly.
 
@@ -1851,7 +1841,7 @@ Changes take effect instantly.
 
 If disabled, the RSP will process Alists (provide low level emulated audio output). This generally provides good compatibility and quality.
 
-If enabled, ALists are passed to the audio plugin (for high level emulation). This may provide better performance or extended capabilities, depending on your [choice of audio plugin](https://www.project64-legacy.com/manual/config_audio.html)
+If enabled, Alists are passed to the audio plugin (for high level emulation). This may provide better performance or extended capabilities, depending on your [choice of audio plugin](https://www.project64-legacy.com/manual/config_audio.html)
 
 ### Enable Cycle Count
 
@@ -1880,9 +1870,9 @@ This section will take you through using Project64 1.6 Plus.
 
 ## Main window
 
-Should be straightforward enough - starting fom the top:
+Should be straightforward enough - starting from the top:
 
-Title bar, showing the internal name of the loaded ROM, followed by the app title and version number. A minimise button and maximise button (only available in the ROM Browser) and exit button.
+Title bar, showing the internal name of the loaded ROM, followed by the app title and version number. A minimize button and maximize button (only available in the ROM Browser) and exit button.
 
 File menu - deals with all ROM loading tasks, Start/End emulation and language selection.
 
@@ -1898,7 +1888,7 @@ At the bottom right, the FPS counter.. note that this displays current VI/s or y
 
 ## Using the ROM Browser
 
-1. [Status and colour coding](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#status-and-colour-coding)
+1. [Status and color coding](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#status-and-colour-coding)
 2. [Notes fields](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#notes-fields)
 3. [Navigation, Sorting, Configuration](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#navigation-sorting-configuration)
 4. [Shortcut keys](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#shortcut-keys) 
@@ -1907,13 +1897,13 @@ Points:
 
 * Games that are not in the RDS (Rom Database), will be displayed as it's "File Name" And a Status of "Unknown" in the ROM Browser. It is up to the user to add the game settings for these New (ROM Hacks) or Prototypes, by checking the retail versions in the Browser and adding them to the new ROM. Remember if it is a ROM Hack it will need to have a RDRAM memory size of 8MB. You can also just leave the settings as default as it will probably play the game straight off but may a few tweaks for optimum performance.
 * ROMs are identified in the Browser by a pair of CRCs in their header and a country code, which references a pair of CRCs and a country code in the RDS. This means that bad ROMs, ROM Hacks with codes that match good ROMS will be identified as their good counterparts! See point 1.
-    Status categories, colours and notes come from the RDS file. This is supplied with Project64 but you may edit or change it (advanced users only).
-* Any ROM with status "Unknown" Means 1. It is not in the RDS and you need to add it or 2. It has not been tested and varified as working.
+    Status categories, colors and notes come from the RDS file. This is supplied with Project64 but you may edit or change it (advanced users only).
+* Any ROM with status "Unknown" Means 1. It is not in the RDS and you need to add it or 2. It has not been tested and verified as working.
 * The Browser uses a cache (it creates a file in the Project64 1.6 Plus Config folder) to speed loading between sessions. Don't forget to refresh if the ROM folder contents have changed! Project64 does not do this for you.
 
-## Status and colour coding
+## Status and color coding
 
-You are probably familiar with the terms "Playable" and "Not playable" from other emulators. Although these words are easy for beginners, they have limitations which the authors of Project64 wanted to avoid (such as being open to a very large degree of personal opinion). Project64 uses the term "Status". "Status" is a category (the categories are explained below) giving a summary judgement about the compatibility of particular game with Project64 as a whole. Normally this is accompanied with notes if needed in the core notes and plugin notes field. Status is a field in the RDS which the RDS author defines based on his and other peoples' experience of the compatibility of each game (this is where some human error inevitably comes in). Project64 uses the Status field to define a colour for each row in the ROM Browser. By default (with the RDS supplied) you will come across some or all of the following colours (depending, of course, on which games you actually have!):
+You are probably familiar with the terms "Playable" and "Not playable" from other emulators. Although these words are easy for beginners, they have limitations which the authors of Project64 wanted to avoid (such as being open to a very large degree of personal opinion). Project64 uses the term "Status". "Status" is a category (the categories are explained below) giving a summary judgement about the compatibility of particular game with Project64 as a whole. Normally this is accompanied with notes if needed in the core notes and plugin notes field. Status is a field in the RDS which the RDS author defines based on his and other peoples' experience of the compatibility of each game (this is where some human error inevitably comes in). Project64 uses the Status field to define a color for each row in the ROM Browser. By default (with the RDS supplied) you will come across some or all of the following colors (depending, of course, on which games you actually have!):
 
 ## Compatible (green)
 
@@ -1923,7 +1913,7 @@ The game is, to the best of our knowledge, fully playable, with no issues severe
 These games can be played, but they have moderate to severe issues that may effect your enjoyment of the game. If a game is marked "Issues (plugin)" then switching to another more suitable plugin could resolve the issue. If a game is marked "Issue (core)" then you can't do anything about the problem short of rewriting parts of the core (out of the question for most people!) or looking for a newer/different version or a different emulator altogether. "Issues (mixed)", as you might guess, means that the game shows both core and plugin issues.
 
 ## Needs video plugin (turquoise)
-These games are (we believe) supported on the core of the emulator, but are known to have serious enough problems with the default plugins that they cannot be considered playable (although often it's just the menu portion of the game that's missing, and if you can get past this you might be OK). Because of this, and the obvious problems in testing a game we cannot see properly, you should consider core status on these games as being somewhat uncertain also. You need to find a suitable 3rd party video plugin to be able to play this game - one may or may not exist. Check your favourite emulation news sites.
+These games are (we believe) supported on the core of the emulator, but are known to have serious enough problems with the default plugins that they cannot be considered playable (although often it's just the menu portion of the game that's missing, and if you can get past this you might be OK). Because of this, and the obvious problems in testing a game we cannot see properly, you should consider core status on these games as being somewhat uncertain also. You need to find a suitable 3rd party video plugin to be able to play this game - one may or may not exist. Check your favorite emulation news sites.
 
 ## Needs audio plugin (turquoise)
 As for "Needs video plugin"(see above) but the issue is with the audio plugin rather than the video plugin. This situation is very rare.
@@ -1953,11 +1943,11 @@ This is to let you know that although this ROM works, it only runs on Interprete
 It could not be determined before release exactly what the status of this game was... you'll have to try it and see for yourself how well it works... check for an updated RDS.
 
 ## Unknown (grey)
-This ROM has not been found in the RDS, OR there is no status defined in the RDS by the RDS author. A ROM is marked Unknown probably because it is not a known good GoodN64 ROM, and hence hasn't been included. There is also a chance that the reason you are seeing Unknown status is that you have a New Prototype or Hack etc that the RDS at the time was not aware of. If the ROM is still marked Unknown, you are advised to check it is a good rom or add it yourself.
+This ROM has not been found in the RDS, OR there is no status defined in the RDS by the RDS author. A ROM is marked Unknown probably because it is not a known good GoodN64 ROM, and hence hasn't been included. There is also a chance that the reason you are seeing Unknown status is that you have a New Prototype or Hack etc. that the RDS at the time was not aware of. If the ROM is still marked Unknown, you are advised to check it is a good rom or add it yourself.
 
 ## Notes fields
 
-Notes (sometimes called "Comments" in other emulators ) are split into two fields in Project64 to reflect the fact that the core and the plugins are seperate and have seperate compatibility. (Each game's [status](https://www.project64-legacy.com/manual/using_pj64.html#status) is derived from both the core and the default plugin compatibility considered together).
+Notes (sometimes called "Comments" in other emulators ) are split into two fields in Project64 to reflect the fact that the core and the plugins are separate and have separate compatibility. (Each game's [status](https://www.project64-legacy.com/manual/using_pj64.html#status) is derived from both the core and the default plugin compatibility considered together).
 
 When reading both Notes fields it will help you to keep this in mind:
 
@@ -1975,7 +1965,7 @@ some common abbreviations:
 * "res." = resolution
 * "v." or "ver" = version
 * (E), (U) etc. are standard GoodN64 country codes.
-* "NTSC" means US, Jap etc
+* "NTSC" means US, Jap etc.
 * "PAL" means Europe, Australia etc.
 * ? = RDS author was not sure about something!
 
@@ -2019,7 +2009,7 @@ Notes:
 * Always on top toggle | CTRL+A
 * Cheat dialog | CTRL+C
 * Edit cheats | right mouse button*
-* Gameshark button | F9
+* GameShark button | F9
 
 ### Available in ROM Browser
 
@@ -2072,7 +2062,7 @@ If you are finished playing and want to leave Project64 you can simply close the
 
 Project64 does not prompt you to save and does not save automatically on exit, so do not forget to make a [state save](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#state-save) if you want to be able to pick up exactly where you left off. You'll probably want to make a named save, so go System > Save As [shortcut](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#shortcut-keys) to open the dialogue and type in a path and name you'll remember.
 
-If you want to play a different game,you can go back to the ROM browser to make your selection by choosing File > End Emulation, or you can go ahead and load it directly from File > Open or the Recent ROM menu, even while the old game is running. Project64 will automatically End Emulation of the old game and load and start the new one (without any prompts, be careful!).
+If you want to play a different game, you can go back to the ROM browser to make your selection by choosing File > End Emulation, or you can go ahead and load it directly from File > Open or the Recent ROM menu, even while the old game is running. Project64 will automatically End Emulation of the old game and load and start the new one (without any prompts, be careful!).
 Resetting games
 
 In case you are not familiar with the N64 console, it has a reset button. Pressing this is equivalent to turning the power off and back on - it's just smoother and quicker. Of course there is no direct power button equivalent on Project64, but the reset is emulated - go System > Reset ROM.
@@ -2096,7 +2086,7 @@ Points
 
 1. It is highly recommended that you make regular native saves. Although state saves usually work OK, this is not guaranteed due to many things that can go wrong in the core and memory of the emulator. Native saves are more reliable (and smaller!) than state saves. By using both methods (rather than just state saves) you have a backup if anything goes wrong.
 2. For state saving to work the ROMs must be identical - that is, the ROM that the game was saved from must match exactly the one that the state is loaded into. You may be able to share native saves between different versions of a game, but you cannot ever do this with state saves. Project64 tags state files with ROM header information and will check for and prompt you on violation of this rule.
-3. Native save files must not be Read Only, games need to be able to read/write at any time. for example if you back up your save files to a CDR, when you copy them back to your harddrive they may still be marked read-only - you must change the attributes with Windows Explorer. Project64 does not do this automatically, in case you don't want your file to be updated for any reason.
+3. Native save files must not be Read Only, games need to be able to read/write at any time. for example if you back up your save files to a CDR, when you copy them back to your hard drive they may still be marked read-only - you must change the attributes with Windows Explorer. Project64 does not do this automatically, in case you don't want your file to be updated for any reason.
 
 ### Native Saves
 
@@ -2113,14 +2103,14 @@ There are four types of save system used on the N64...
 
 which we will call the "native" N64 save systems (to differentiate them state saving, which is something entirely different, see below).
 
-The cartridge save types use either non-volatile memory (EEPROM, FlashRAM) or a battery (SRAM) to keep a small amount of writeable memory intact inside the actual game cartridge, when the power to the console is off. Although it is on the same PCB, this save memory is physically seperate from the game ROM chips - Project64 does not write to the ROM file or anything like that. You don't have to worry about the difference between EEPROM, SRAM and FlashRAM, because all three are handled the same from your point of view. You should be aware that MemPaks, unlike that other save types, can be handled by input plugins, which is logical if you consider the original system again.
+The cartridge save types use either non-volatile memory (EEPROM, FlashRAM) or a battery (SRAM) to keep a small amount of writeable memory intact inside the actual game cartridge, when the power to the console is off. Although it is on the same PCB, this save memory is physically separate from the game ROM chips - Project64 does not write to the ROM file or anything like that. You don't have to worry about the difference between EEPROM, SRAM and FlashRAM, because all three are handled the same from your point of view. You should be aware that MemPaks, unlike that other save types, can be handled by input plugins, which is logical if you consider the original system again.
 
 1. Whenever an N64 game would save to or load from its game cartridge, Project64 automatically updates a file called {internal ROM name}.{type} on your hard drive (you can [configure folders](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#configuration-directories) to choose the location). If this file does not exist, it is created as soon as the ROM is first booted, and is the only file Project64 will use for this game.
-2. Whenever the N64 game would save to a Controller Pack (MemPak), either Project64 creates a file on your hard drive, or the input plugin manages the saving process, depending on the capabilties and configuration of the input plugin (see [plugin selection](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#selecting-plugins).
+2. Whenever the N64 game would save to a Controller Pack (MemPak), either Project64 creates a file on your hard drive, or the input plugin manages the saving process, depending on the capabilities and configuration of the input plugin (see [plugin selection](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#selecting-plugins).
 
 The resulting save files will be compatible with both other N64 emulators and a real N64 system (if you possess the means to insert and extract them (see importing and exporting).
 
-Mempak is required by some games to save, is an optional extra in some games, is not used at all in some games. Any particular game can use any one cartridge save type, and/or the Controller Pak. This is normally handled transparently by the emulator.
+Memory pak is required by some games to save, is an optional extra in some games, is not used at all in some games. Any particular game can use any one cartridge save type, and/or the Controller Pak. This is normally handled transparently by the emulator.
 
 for example, you are playing the game Mario64. Mario 64 uses the EEPROM save type, and your ROM has the internal name "SUPER MARIO 64". Therefore the save file automatically created and managed by Project64 will be called "SUPER MARIO 64.eep" in your [configured folder](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#configuration-directories).
 
@@ -2162,9 +2152,9 @@ It is normal for the system to pause for a short while while generating, compres
 
 Project64 is compatible with the N64 saves (not necessarily state saves) from other N64 emulators and a real N64 system, but you may need to byteswapp the files (use e.g. [Azimer's saveswapper utility](http://www.apollo64.com/files/saveswap.zip)) and you will definitely need to rename the files to what Project64 expects (see your existing save folder for the correct file name - if you are not sure what the filename should be, save in the game anywhere a file will be created and you can use that name). The format is also explained under "native saves" above.
 
-## Taking Screenhots
+## Taking Screenshots
 
-This section will take you through taking screenhots in Project64 1.6 Plus
+This section will take you through taking screenshots in Project64 1.6 Plus
 
 There are two ways to capture screenshots from Project64:
 
@@ -2179,7 +2169,7 @@ What's the difference?
 Points:
 
 1. There is no included way to capture a video clip or animation sequence from Project64. You could try an external capture utility such as is provided by Microsoft.
-2. Bitmap and JPEG Image files written from the internal function will have the same colour depth as Project64 is currently running in.
+2. Bitmap and JPEG Image files written from the internal function will have the same color depth as Project64 is currently running in.
 3. All screenshots from Project64 or the video plugin(s) published should credit Project64 and contain a link to the [Project64 1.6 Plus GitHub page](https://github.com/pj64team/Project64-1.6-Plus)
 
 ## Multiple instances
@@ -2195,8 +2185,8 @@ Points:
 
 1. Only one instance can have access to a particular save file at a time. So if you try to open the same game twice, you can expect the second instance to be denied access to the save data.
 2. Plugins could act in unexpected ways, depending on how they are written, for example, an audio plugin may only give sound from the first instance, or an input plugin may only send keypresses to the instance that has focus. The default plugins should work with all instances.
-3. Following on from the point above, this could also be complicated by your DirectX and hardware and driver capabilties, for example, the number of 3D rendering surfaces your graphics card can manage, or the number of audio streams your sound card can handle. These may or may not be issues on your system.
-4. Because the application uses a centralised database, you cannot keep configurations seperate for multiple instances of the same version of Project64. (This was partly an intended effect).
+3. Following on from the point above, this could also be complicated by your DirectX and hardware and driver capabilities, for example, the number of 3D rendering surfaces your graphics card can manage, or the number of audio streams your sound card can handle. These may or may not be issues on your system.
+4. Because the application uses a centralized database, you cannot keep configurations separate for multiple instances of the same version of Project64. (This was partly an intended effect).
 5. Clearly, running more than one instance of Project64 increases the system requirements dramatically. Don't expect any instance to run as well as it would on its own, unless you pause the others (if you only have one instance actually running at a time, and have sufficient memory, you shouldn't notice performance problems).
 
 ## Using Cheats
@@ -2318,7 +2308,7 @@ Check problem is not being caused by one of your plugins - plugins can stall the
 
 #### Application level
 
-* don't run[ multiple instances](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#multiple-instances) of Project64
+* don't run [multiple instances](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#multiple-instances) of Project64
 * fullscreen modes may be considerably faster than windowed modes*
 
 #### Emulator core
@@ -2339,8 +2329,8 @@ Check problem is not being caused by one of your plugins - plugins can stall the
 * don't use any form of Framebuffer emulation
 * don't enable Audio Sync on either audio plugin
 * use a lower resolution
-* use 16 bit colour modes rather than 24/32
-* if you want true colour, use 32 bit rather than 24*
+* use 16 bit color modes rather than 24/32
+* if you want true color, use 32 bit rather than 24*
 
 * '*' effectiveness depends on system (hardware)
 * '**' effectiveness depends on game
