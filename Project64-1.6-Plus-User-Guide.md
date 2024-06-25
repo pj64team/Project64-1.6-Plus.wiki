@@ -1740,9 +1740,9 @@ Options > Configure RSP Plugin
 
 This page covers configuration of Jabo's Project64 1.6  Reality Signal Processor plugin.
 
-1. [send Audio Lists to Audio Plugin](https://www.project64-legacy.com/manual/config_jabo_rsp.html#o1)
-2. [send Display Lists to Display Plugin](https://www.project64-legacy.com/manual/config_jabo_rsp.html#o2)
-3. [CPU core style](https://www.project64-legacy.com/manual/config_jabo_rsp.html#o3)
+1. [send Audio Lists to Audio Plugin](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#send-audio-lists-to-audio-plugin)
+2. [send Display Lists to Display Plugin](send Audio Lists to Audio Plugin)
+3. [CPU core style](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#cpu-core-style-2)
 
 Points:
 
