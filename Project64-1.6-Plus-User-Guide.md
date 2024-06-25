@@ -85,8 +85,9 @@ If you want to backup your Project64 installation (before formatting your hard d
 
 The Windows Registry is used for most application settings and plugin settings. You could save this data if you wanted to (although its probably easier and quicker just to set up the application and plugins again) by exporting the relevant registry keys (function of Windows built in Registry Editor).
 
-- [-HKEY_CURRENT_USER\Software\JaboSoft\Project64 DLL]
+- [-HKEY_CURRENT_USER\Software\JaboSoft\PJ64 DLL\PLUS]
 - [-HKEY_CURRENT_USER\Software\N64 Emulation]
+
 
 Changes to ROM Settings are saved in the ROM Database (Project64.rdb) This applies to you if you have added any ROMs to the file or changed any entries for existing ROMs.
 
