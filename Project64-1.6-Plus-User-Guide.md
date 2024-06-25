@@ -463,7 +463,7 @@ This tab is only available when [Hide Advanced Settings](https://github.com/pj64
 
 Options > Settings > ROM Settings
 
-This page covers configuration of the core for each individual ROM. Some of these settings are also available under the General tab, and although the settings have the same meaning there, they have a slightly different purpose.
+This page covers configuration of ROM Settings for each individual ROM. 
 
 [Settings Upper Tab](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide#settings-upper-tab)
 
@@ -570,7 +570,7 @@ Notes:
 * default setting: On
 * generally recommended setting: highly game dependant! (see below)
 
-Advanced Block Linking is one of Project64's speed optimisation techniques - it usually provides a speed vs. smoothness tradeoff that you'd want to set globally (for all games) under the [General](https://github.com/pj64team/Project64-1.6-Plus/wiki/Project64-1.6-Plus-User-Guide/app_options.htm) tab, according to whether you have a fast or slow PC. On is usually (often significantly) faster than Off but may be less smooth. This depends on the game. Afew games run particularly badly with this On, or may require this to be On or Off, which is why the RDB sometimes does set this control.
+Advanced Block Linking is one of Project64's speed optimisation techniques - it usually provides a speed vs. smoothness tradeoff that you'd want to set globally (for all games), according to whether you have a fast or slow PC. On is usually (often significantly) faster than Off but may be less smooth. This depends on the game. Afew games run particularly badly with this On, or may require this to be On or Off, which is why the RDB sometimes does set this control.
 
 ### Game Save type
 
