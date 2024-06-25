@@ -22,26 +22,26 @@ In simple terms, you get:
 - The application (Project64 1.6 Plus.exe)
 - The settings files in Config Folder:
   - Jabo.ini (Jabo video plugin-specific settings)
-  - Jabo's Direct3D8 1.7.0.47a Hide Advance Settings.reg (this puts the plugin in Basic Mode)
-  - Jabo's Direct3D8 1.7.0.47a Unhide Advance Settings.reg (this puts the plugin in Advanced Mode)
+  - Jabo's Direct3D8 1.7.0.47c Hide Advance Settings.reg (this puts the plugin in Basic Mode)
+  - Jabo's Direct3D8 1.7.0.47c Unhide Advance Settings.reg (this puts the plugin in Advanced Mode)
   - PlusBasicDInput.chm
-  - Project64.cdb (Cheat Database)
-  - Project64.rdi (Rom Database Information)
-  - Project64.rds (Rom Database Settings)
+  - Project64.cht (Cheat Database)
+  - Project64.rdx (Rom Database Xtra)
+  - Project64.rdb (Rom Database)
 - The plugins in the Plugin folder
   - AziAudio Legacy.dll (Default Audio plugin)
   - Icepir8sLegacyLLE.dll (Default Video plugin)
   - Icepir8sLegacyRSP.dll (Default RSP plugin)
-  - Jabo DInput.dll (Jabo's Direct Input plugin)
-  - Jabo Direct3D6.dll (Jabo's Direct3D6 Video plugin)
-  - Jabo Direct3D8.dll (Jabo's Direct3D8 Video plugin)
-  - Jabo Dsound.dll (Jabo's Direct Sound Audio plugin)
-  - Jabo's Direct3D8 1.7.0.47a.dll (Created for Project64 1.7 with Texture Pack Support)
+  - Jabo_Input_1.6_Plus.dll (Jabo's Direct Input plugin)
+  - Jabo_Direct3D6_1.5.2c_Plus.dll (Jabo's Direct3D6 Video plugin)
+  - Jabo_Direct3D8_1.6_Plus.dll (Jabo's Direct3D8 Video plugin)
+  - Jabo_Dsound_1.6_Plus.dll (Jabo's Direct Sound Audio plugin)
+  - Jabo's Direct3D8 1.7.0.47c.dll (Created for Project64 1.7 with Texture Pack Support)
      - Also note that this was an early beta, and has problems with any Legend of Zelda MM Games/Hacks. Use Jabo's D3D8 V1.6 Plus or Icepir8's LegacyLLE (Final) Ver. 0.3.2a
   - No audio.dll (A dummy audio plugin for use if you wish to use without any audio)
   - NRage Legacy Input.dll (NRage's Input plugin that supports both DirectInput and XInput)
   - PlusBasic_DInput.dll (This is very basic DirectInput plugin with no mempak/rumble pak support)
-  - RSP.dll (Jabo & Zilmar's Reality Signal Processor)
+  - RSP_1.6_Plus.dll (Jabo & Zilmar's Reality Signal Processor)
 - ReadMe text file
 
 You do not get any games/ROMs included! Please do not ask us for games/ROMs!
@@ -478,7 +478,7 @@ Points
 
 1. It is highly recommended that you do not make any changes here unless you understand exactly what you are doing. Understanding what you are doing takes experience that cannot be obtained from this manual alone. You are likely to reduce performance and/or stability.
 2. The emulator is (hopefully!) supplied with the optimal configuration for (almost) every game!
-3. When you make changes here, you are actually editing the Project64 ROM Database (the file Project64.rds). You can also edit this file directly in a text editor - advanced users only! If you get in a mess, the only way to go back to the supplied settings is to replace Project64.rds (from the original downloaded archive). There is no "reset to defaults" button or similar.
+3. When you make changes here, you are actually editing the Project64 ROM Database (the file Project64.rdb). You can also edit this file directly in a text editor - advanced users only! If you get in a mess, the only way to go back to the supplied settings is to replace Project64.rdb (from the original downloaded archive). There is no "reset to defaults" button or similar.
 
 ## Settings Upper Tab
 
@@ -518,9 +518,9 @@ Notes:
 * if a game supports the Expansion Pak as an option it will usually tell you in its introduction screens (usually two lines, like "Expansion Pak supported, Expansion Pak detected"). If a game doesn't support the Pak, or absolutely requires it, it probably won't say anything.
 * you gain nothing by using the Expansion Pak on a game that doesn't support it - you just waste resources.
 * further, if a game has optional Expansion Pak support where the Pak is used only to raise screen resolution, it is generally recommended you set this to 'No', because there's no point wasting resources on higher native resolutions when the graphics are high level emulated (hence largely resolution independent) anyway, also it can often cause severe aspect ratio problems in the video plugin.
-* in rare cases, for reasons unknown to me, the Project64 video plugin requires the Expansion Pak to avoid an Access Violation (even in games that don't use the Expansion Pak). The RDS is already set up for this for all known cases.
+* in rare cases, for reasons unknown to me, the Project64 video plugin requires the Expansion Pak to avoid an Access Violation (even in games that don't use the Expansion Pak). The RDB is already set up for this for all known cases.
 * the above two points explain why the setting may sometimes appear to be logically incorrect - it has been set that way for a good reason!
-* this setting should already be correctly configured for every game by the RDS, don't change it unless you know what you're doing!
+* this setting should already be correctly configured for every game by the RDB, don't change it unless you know what you're doing!
 
 ### Default save type
 
@@ -602,7 +602,7 @@ Notes:
 * Which is most secure out of Check Memory Advance and Change Memory & Cache depends very much on the particular game, sometimes one is more secure, sometimes the other.
 * In general, Check Memory (either variant) and Change Memory & Cache are the most useful self. mod code methods, offering a good balance of performance and stability.
 * Unfortunately sometimes a game will be fine on one method (e.g. Check Memory & Cache) except for one single point where it fails, and Protect Memory is needed. If you find this is the case, and Protect Memory is significantly slower, try changing back to Check Memory and Cache after you have passed the point.
-* For reasons unknown to me, if you aren't using Advanced Block Linking, some games that don't use self mod. code need a self mod code method set. Cache is sufficient. This should already be set by RDS, this is just a warning.
+* For reasons unknown to me, if you aren't using Advanced Block Linking, some games that don't use self mod. code need a self mod code method set. Cache is sufficient. This should already be set by RDB, this is just a warning.
 * Protect Memory can cause severe slowdown, either all the time a game is running, or during particular periods, and in rare cases a game will not work at all with it. Only use Protect Memory when necessary.
 
 ### Advanced Block Linking
@@ -614,7 +614,7 @@ Notes:
 * default setting: On
 * generally recommended setting: highly game dependent! (see below)
 
-Advanced Block Linking is one of Project64's speed optimization techniques - it usually provides a speed vs. smoothness tradeoff that you'd want to set globally (for all games) under the [General](https://www.project64-legacy.com/manual/Manual/html/4%20configuration/app_options.htm) tab, according to whether you have a fast or slow PC. On is usually (often significantly) faster than Off but may be less smooth. This depends on the game. A few games run particularly badly with this On, or may require this to be On or Off, which is why the RDS sometimes does set this control.
+Advanced Block Linking is one of Project64's speed optimization techniques - it usually provides a speed vs. smoothness tradeoff that you'd want to set globally (for all games) under the [General](https://www.project64-legacy.com/manual/Manual/html/4%20configuration/app_options.htm) tab, according to whether you have a fast or slow PC. On is usually (often significantly) faster than Off but may be less smooth. This depends on the game. A few games run particularly badly with this On, or may require this to be On or Off, which is why the RDB sometimes does set this control.
 
 ### Larger Compiler Buffer
 
@@ -653,19 +653,19 @@ Controls available:
 
 Points
 
-1. When you make changes here, you are actually editing the Project64 ROM Database Settings (the file Project64.rds). You can also edit this file directly in a text editor - advanced users only! If you get in a mess, the only way to go back to the supplied settings is to replace Project64.rdb (from the original downloaded archive). There is no "reset to defaults" button or similar.
+1. When you make changes here, you are actually editing the Project64 ROM Database Settings (the file Project64.rdb). You can also edit this file directly in a text editor - advanced users only! If you get in a mess, the only way to go back to the supplied settings is to replace Project64.rdb (from the original downloaded archive). There is no "reset to defaults" button or similar.
 
 ## ROM Status
 
-This menu shows a list of all the status categories found in the RDS. You may choose any of these. To add or edit categories, you must edit the RDS in a text editor.
+This menu shows a list of all the status categories found in the RDB. You may choose any of these. To add or edit categories, you must edit the RDB in a text editor.
 
 ## Core Note
 
-This is simply a text field which edits the line Core Note= for the current ROM in the RDS.
+This is simply a text field which edits the line Core Note= for the current ROM in the RDB.
 
 ## Plugin Note
 
-This is simply a text field which edits the line Plugin Note= for the current ROM in the RDS.
+This is simply a text field which edits the line Plugin Note= for the current ROM in the RDB.
 
 You must refresh the ROM Browser for any changes to any of these fields to take effect.
 
@@ -1910,15 +1910,15 @@ At the bottom right, the FPS counter.. note that this displays current VI/s or y
 
 Points:
 
-* Games that are not in the RDS (Rom Database), will be displayed as it's "File Name" And a Status of "Unknown" in the ROM Browser. It is up to the user to add the game settings for these New (ROM Hacks) or Prototypes, by checking the retail versions in the Browser and adding them to the new ROM. Remember if it is a ROM Hack it will need to have a RDRAM memory size of 8MB. You can also just leave the settings as default as it will probably play the game straight off but may a few tweaks for optimum performance.
-* ROMs are identified in the Browser by a pair of CRCs in their header and a country code, which references a pair of CRCs and a country code in the RDS. This means that bad ROMs, ROM Hacks with codes that match good ROMS will be identified as their good counterparts! See point 1.
-    Status categories, colors and notes come from the RDS file. This is supplied with Project64 but you may edit or change it (advanced users only).
-* Any ROM with status "Unknown" Means 1. It is not in the RDS and you need to add it or 2. It has not been tested and verified as working.
+* Games that are not in the RDB (Rom Database), will be displayed as it's "File Name" And a Status of "Unknown" in the ROM Browser. It is up to the user to add the game settings for these New (ROM Hacks) or Prototypes, by checking the retail versions in the Browser and adding them to the new ROM. Remember if it is a ROM Hack it will need to have a RDRAM memory size of 8MB. You can also just leave the settings as default as it will probably play the game straight off but may a few tweaks for optimum performance.
+* ROMs are identified in the Browser by a pair of CRCs in their header and a country code, which references a pair of CRCs and a country code in the RDB. This means that bad ROMs, ROM Hacks with codes that match good ROMS will be identified as their good counterparts! See point 1.
+    Status categories, colors and notes come from the RDB file. This is supplied with Project64 but you may edit or change it (advanced users only).
+* Any ROM with status "Unknown" Means 1. It is not in the RDB and you need to add it or 2. It has not been tested and verified as working.
 * The Browser uses a cache (it creates a file in the Project64 1.6 Plus Config folder) to speed loading between sessions. Don't forget to refresh if the ROM folder contents have changed! Project64 does not do this for you.
 
 ## Status and color coding
 
-You are probably familiar with the terms "Playable" and "Not playable" from other emulators. Although these words are easy for beginners, they have limitations which the authors of Project64 wanted to avoid (such as being open to a very large degree of personal opinion). Project64 uses the term "Status". "Status" is a category (the categories are explained below) giving a summary judgement about the compatibility of particular game with Project64 as a whole. Normally this is accompanied with notes if needed in the core notes and plugin notes field. Status is a field in the RDS which the RDS author defines based on his and other peoples' experience of the compatibility of each game (this is where some human error inevitably comes in). Project64 uses the Status field to define a color for each row in the ROM Browser. By default (with the RDS supplied) you will come across some or all of the following colors (depending, of course, on which games you actually have!):
+You are probably familiar with the terms "Playable" and "Not playable" from other emulators. Although these words are easy for beginners, they have limitations which the authors of Project64 wanted to avoid (such as being open to a very large degree of personal opinion). Project64 uses the term "Status". "Status" is a category (the categories are explained below) giving a summary judgement about the compatibility of particular game with Project64 as a whole. Normally this is accompanied with notes if needed in the core notes and plugin notes field. Status is a field in the RDB which the RDB author defines based on his and other peoples' experience of the compatibility of each game (this is where some human error inevitably comes in). Project64 uses the Status field to define a color for each row in the ROM Browser. By default (with the RDB supplied) you will come across some or all of the following colors (depending, of course, on which games you actually have!):
 
 ## Compatible (green)
 
@@ -1955,10 +1955,10 @@ This is to let you know that although this ROM doesn't work properly, there is a
 This is to let you know that although this ROM works, it only runs on Interpreter core.
 
 ## Uncertain (black)
-It could not be determined before release exactly what the status of this game was... you'll have to try it and see for yourself how well it works... check for an updated RDS.
+It could not be determined before release exactly what the status of this game was... you'll have to try it and see for yourself how well it works... check for an updated RDB.
 
 ## Unknown (grey)
-This ROM has not been found in the RDS, OR there is no status defined in the RDS by the RDS author. A ROM is marked Unknown probably because it is not a known good GoodN64 ROM, and hence hasn't been included. There is also a chance that the reason you are seeing Unknown status is that you have a New Prototype or Hack etc. that the RDS at the time was not aware of. If the ROM is still marked Unknown, you are advised to check it is a good rom or add it yourself.
+This ROM has not been found in the RDB, OR there is no status defined in the RDB by the RDB author. A ROM is marked Unknown probably because it is not a known good GoodN64 ROM, and hence hasn't been included. There is also a chance that the reason you are seeing Unknown status is that you have a New Prototype or Hack etc. that the RDB at the time was not aware of. If the ROM is still marked Unknown, you are advised to check it is a good rom or add it yourself.
 
 ## Notes fields
 
@@ -1982,7 +1982,7 @@ some common abbreviations:
 * (E), (U) etc. are standard GoodN64 country codes.
 * "NTSC" means US, Jap etc.
 * "PAL" means Europe, Australia etc.
-* ? = RDS author was not sure about something!
+* ? = RDB author was not sure about something!
 
 ## Navigation, Sorting, Configuration
 
