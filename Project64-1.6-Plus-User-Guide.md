@@ -2279,11 +2279,12 @@ There are no known bugs in Project64 (we cannot vouch for 3rd party plugins, of 
 * Check that other applications are not leaving your system (particularly video and DirectX) in an unusable state, by starting the OS with no other applications.
 * Check that the problem is not bad drivers, for example we have seen STOP errors being caused by drivers froma specific hardware company - use Project64 on any other company's hardware and in the same situation it works fine. Contact the appropriate organisation for technical support.
 
-### Why has the app been flagged as Malware/Virus and blocked by Windows Defender, SmartScreen, or Antivirus?
+#### Why has the app been flagged as Malware/Virus and blocked by Windows Defender, SmartScreen, or Antivirus?
 
-One of the reasons for this false alarm is that the application adds entries to the registry and task scheduler to run the application at startup. Windows doesn't “like” applications with administrator privileges running at startup. I understand that, but this is the way to do it. I apologize, but the application cannot deep clean memory without administrator privileges.
+* One of the reasons for this false alarm is that the application adds entries to the registry. Windows doesn't “like” this.
+* Another reasons for this false alarm is that Project64 1.6 Plus has an embeeded manifest for ulimate UI look and experience on you system.
 
-That's a common issue that persists every time a new app version is released. I constantly submit the executable to Microsoft. Usually, it takes up to 72 hours for Microsoft to remove the detection. It helps if more users [submit the app for malware analysis](https://www.microsoft.com/en-us/wdsi/filesubmission)
+This is also a common issue that persists every time a new app is released that Microsoft is unaware of. You can however submit the executable to Microsoft. Usually, it takes up to 72 hours for Microsoft to remove the detection. It helps if more users [submit the app for malware analysis](https://www.microsoft.com/en-us/wdsi/filesubmission)
 
 Meanwhile, as a workaround, you can [add an exclusion to Windows Security](https://support.microsoft.com/en-us/windows/add-an-exclusion-to-windows-security-811816c0-4dfd-af4a-47e4-c301afe13b26)
 
