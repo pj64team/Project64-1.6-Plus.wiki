@@ -2,8 +2,7 @@
 
 Welcome to the Project64-1.6-Plus wiki!
 
-At the moment the main reason for this wiki is to provide a User Guide for the Project
-to be integrated from Help Tab on the Project64 1.6 Plus.exe.
+At the moment the main reason for this wiki is to provide a User Guide integrated from Help Tab on Project64 1.6 Plus.
 
 For the full User Guide, please see below.
 
