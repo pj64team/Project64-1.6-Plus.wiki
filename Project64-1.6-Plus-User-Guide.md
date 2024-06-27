@@ -43,6 +43,7 @@ In simple terms, you get:
   - PlusBasic_DInput.dll (This is very basic DirectInput plugin with no mempak/rumble pak support)
   - RSP_1.6_Plus.dll (Jabo & Zilmar's Reality Signal Processor)
 - The language files in the Lang_Files folder (These were originally created for Project64 1.6)
+
 The English.pj.Lang & English_alternative.pj.Lang have been updated for Project64 1.6 Plus, the others are a wee bit outdated, so if you would like to update any language please feel free to do so. Just use the new updated English.pj.Lang as your template to add any new items added since 1.6. To use Langauge files, simply rename this folder to Lang in the root folder with the main exe. If you wish a new Langauge update for the project, you can submit it via the GitHub PUll Request.
 - ReadMe text file (This explains all about the project in some detail and some useful information)
 
