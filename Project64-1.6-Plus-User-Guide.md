@@ -44,7 +44,7 @@ In simple terms, you get:
   - RSP_1.6_Plus.dll (Jabo & Zilmar's Reality Signal Processor)
 - The language files in the Lang_Files folder (These were originally created for Project64 1.6)
 
-The English.pj.Lang & English_alternative.pj.Lang have been updated for Project64 1.6 Plus, the others are a wee bit outdated, so if you would like to update any language please feel free to do so. Just use the new updated English.pj.Lang as your template to add any new items added since 1.6. To use language files, simply rename this folder to Lang in the root folder with the main exe. If you wish a new language update for the project, you can submit it via the GitHub Pull Request.
+TThe English, English_alternative and Swedish .pj.Lang files have been updated for Project64 1.6 Plus, the others are a wee bit outdated, so if you would like to update any language please feel free to do so. Just use the new updated English.pj.Lang as your template to add any new items added since 1.6. To use language files, simply rename this folder to Lang in the root folder with the main exe. If you wish a new language update for the project, you can submit it via the GitHub Pull Request.
 - ReadMe text file (This explains all about the project in some detail and some useful information)
 
 You do not get any games/ROMs included! Please do not ask us for games/ROMs!
